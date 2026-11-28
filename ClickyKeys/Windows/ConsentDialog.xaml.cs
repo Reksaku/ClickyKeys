@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Diagnostics;
 using System.Windows;
 using System.Windows.Navigation;
@@ -36,6 +36,10 @@ namespace ClickyKeys.Windows
         public ConsentDialog()
         {
             InitializeComponent();
+
+            // Shown on first launch, when CenterOwner placed it off-screen
+            // (see WindowPlacement); re-centre once the main window settles.
+            WindowPlacement.CenterOverOwnerWhenSettled(this);
         }
 
         private void Full_Click(object sender, RoutedEventArgs e) => Finish(TelemetryLevel.Full);
