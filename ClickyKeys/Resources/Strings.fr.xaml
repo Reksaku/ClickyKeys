@@ -269,4 +269,28 @@
     <sys:String x:Key="Inbox_CountMany">{0} messages</sys:String>
     <sys:String x:Key="Inbox_Read">Affiché</sys:String>
     <sys:String x:Key="Inbox_Delete">Supprimer</sys:String>
+
+    <!-- Template gallery -->
+    <sys:String x:Key="Main_Templates">Modèles</sys:String>
+    <sys:String x:Key="Templates_Title">Choisissez une disposition de départ</sys:String>
+    <sys:String x:Key="Templates_Subtitle">Choisissez un ensemble de panneaux prêt à l'emploi. Vous pourrez modifier chaque panneau plus tard : cliquez dessus et appuyez sur la touche à compter.</sys:String>
+    <sys:String x:Key="Templates_Apply">Utiliser le modèle</sys:String>
+    <sys:String x:Key="Templates_Skip">Pas maintenant</sys:String>
+    <sys:String x:Key="Templates_Hint">Vos profils actuels restent enregistrés — rechargez-les à tout moment dans Apparence.</sys:String>
+    <sys:String x:Key="Templates_NewBadge">1 AN</sys:String>
+    <sys:String x:Key="Templates_CloseAppearanceFirst">Fermez la fenêtre Apparence avant d'appliquer un modèle.</sys:String>
+    <sys:String x:Key="Templates_Anniversary_Name">ClickyKeys fête ses 1 an</sys:String>
+    <sys:String x:Key="Templates_Anniversary_Desc">Notre thème anniversaire : or sur bleu nuit avec WASD, Espace, Maj et les deux boutons de la souris.</sys:String>
+    <sys:String x:Key="Templates_Shooter_Name">Tir</sys:String>
+    <sys:String x:Key="Templates_Shooter_Desc">Déplacement, saut, rechargement, tir et visée.</sys:String>
+    <sys:String x:Key="Templates_Moba_Name">MOBA</sys:String>
+    <sys:String x:Key="Templates_Moba_Desc">Compétences Q W E R, sorts D F et clics de souris.</sys:String>
+    <sys:String x:Key="Templates_Rhythm_Name">Rythme</sys:String>
+    <sys:String x:Key="Templates_Rhythm_Desc">Quatre pistes sur D F J K.</sys:String>
+    <sys:String x:Key="Templates_Mouse_Name">Souris</sys:String>
+    <sys:String x:Key="Templates_Mouse_Desc">Boutons gauche, droit et central, plus molette haut et bas.</sys:String>
+    <sys:String x:Key="Templates_Gamepad_Name">Manette</sys:String>
+    <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, gâchettes hautes et basses sur n'importe quelle manette.</sys:String>
+    <sys:String x:Key="Templates_Classic_Name">Classique</sys:String>
+    <sys:String x:Key="Templates_Classic_Desc">La disposition W S A D d'origine.</sys:String>
 </ResourceDictionary>

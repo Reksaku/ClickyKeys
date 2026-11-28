@@ -268,4 +268,28 @@
     <sys:String x:Key="Inbox_CountMany">{0} wiadomości</sys:String>
     <sys:String x:Key="Inbox_Read">Wyświetlona</sys:String>
     <sys:String x:Key="Inbox_Delete">Usuń</sys:String>
+
+    <!-- Template gallery -->
+    <sys:String x:Key="Main_Templates">Szablony</sys:String>
+    <sys:String x:Key="Templates_Title">Wybierz układ na start</sys:String>
+    <sys:String x:Key="Templates_Subtitle">Wybierz gotowy zestaw paneli. Każdy panel możesz później zmienić — kliknij go i naciśnij klawisz, który chcesz liczyć.</sys:String>
+    <sys:String x:Key="Templates_Apply">Użyj szablonu</sys:String>
+    <sys:String x:Key="Templates_Skip">Nie teraz</sys:String>
+    <sys:String x:Key="Templates_Hint">Twoje obecne profile zostają zapisane — możesz je wczytać w oknie Wygląd.</sys:String>
+    <sys:String x:Key="Templates_NewBadge">1 ROK</sys:String>
+    <sys:String x:Key="Templates_CloseAppearanceFirst">Zamknij okno Wygląd przed zastosowaniem szablonu.</sys:String>
+    <sys:String x:Key="Templates_Anniversary_Name">ClickyKeys kończy rok</sys:String>
+    <sys:String x:Key="Templates_Anniversary_Desc">Motyw rocznicowy: złoto na granacie z WASD, spacją, Shiftem i oboma przyciskami myszy.</sys:String>
+    <sys:String x:Key="Templates_Shooter_Name">Strzelanka</sys:String>
+    <sys:String x:Key="Templates_Shooter_Desc">Ruch, skok, przeładowanie, strzał i celowanie.</sys:String>
+    <sys:String x:Key="Templates_Moba_Name">MOBA</sys:String>
+    <sys:String x:Key="Templates_Moba_Desc">Umiejętności Q W E R, czary D F i kliknięcia myszy.</sys:String>
+    <sys:String x:Key="Templates_Rhythm_Name">Rytm</sys:String>
+    <sys:String x:Key="Templates_Rhythm_Desc">Cztery tory na D F J K.</sys:String>
+    <sys:String x:Key="Templates_Mouse_Name">Mysz</sys:String>
+    <sys:String x:Key="Templates_Mouse_Desc">Lewy, prawy i środkowy przycisk oraz kółko w górę i w dół.</sys:String>
+    <sys:String x:Key="Templates_Gamepad_Name">Pad</sys:String>
+    <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, bumpery i spusty na dowolnym kontrolerze.</sys:String>
+    <sys:String x:Key="Templates_Classic_Name">Klasyczny</sys:String>
+    <sys:String x:Key="Templates_Classic_Desc">Oryginalny układ W S A D.</sys:String>
 </ResourceDictionary>

@@ -269,4 +269,28 @@
     <sys:String x:Key="Inbox_CountMany">{0} μηνύματα</sys:String>
     <sys:String x:Key="Inbox_Read">Εμφανίστηκε</sys:String>
     <sys:String x:Key="Inbox_Delete">Διαγραφή</sys:String>
+
+    <!-- Template gallery -->
+    <sys:String x:Key="Main_Templates">Πρότυπα</sys:String>
+    <sys:String x:Key="Templates_Title">Επιλέξτε αρχική διάταξη</sys:String>
+    <sys:String x:Key="Templates_Subtitle">Επιλέξτε ένα έτοιμο σύνολο πάνελ. Μπορείτε να αλλάξετε οποιοδήποτε πάνελ αργότερα — κάντε κλικ σε αυτό και πατήστε το πλήκτρο που θέλετε να μετράτε.</sys:String>
+    <sys:String x:Key="Templates_Apply">Χρήση προτύπου</sys:String>
+    <sys:String x:Key="Templates_Skip">Όχι τώρα</sys:String>
+    <sys:String x:Key="Templates_Hint">Τα τρέχοντα προφίλ σας παραμένουν αποθηκευμένα — φορτώστε τα οποιαδήποτε στιγμή από την Εμφάνιση.</sys:String>
+    <sys:String x:Key="Templates_NewBadge">1 ΧΡΟΝΟΣ</sys:String>
+    <sys:String x:Key="Templates_CloseAppearanceFirst">Κλείστε το παράθυρο Εμφάνιση πριν εφαρμόσετε ένα πρότυπο.</sys:String>
+    <sys:String x:Key="Templates_Anniversary_Name">Το ClickyKeys κλείνει 1 χρόνο</sys:String>
+    <sys:String x:Key="Templates_Anniversary_Desc">Το επετειακό μας θέμα: χρυσό σε σκούρο μπλε με WASD, Space, Shift και τα δύο κουμπιά του ποντικιού.</sys:String>
+    <sys:String x:Key="Templates_Shooter_Name">Shooter</sys:String>
+    <sys:String x:Key="Templates_Shooter_Desc">Κίνηση, άλμα, γέμισμα, βολή και σημάδι.</sys:String>
+    <sys:String x:Key="Templates_Moba_Name">MOBA</sys:String>
+    <sys:String x:Key="Templates_Moba_Desc">Ικανότητες Q W E R, ξόρκια D F και κλικ ποντικιού.</sys:String>
+    <sys:String x:Key="Templates_Rhythm_Name">Ρυθμός</sys:String>
+    <sys:String x:Key="Templates_Rhythm_Desc">Τέσσερις λωρίδες στα D F J K.</sys:String>
+    <sys:String x:Key="Templates_Mouse_Name">Ποντίκι</sys:String>
+    <sys:String x:Key="Templates_Mouse_Desc">Αριστερό, δεξί και μεσαίο κουμπί, συν κύλιση πάνω και κάτω.</sys:String>
+    <sys:String x:Key="Templates_Gamepad_Name">Χειριστήριο</sys:String>
+    <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, bumpers και σκανδάλες σε οποιοδήποτε χειριστήριο.</sys:String>
+    <sys:String x:Key="Templates_Classic_Name">Κλασικό</sys:String>
+    <sys:String x:Key="Templates_Classic_Desc">Η αρχική διάταξη W S A D.</sys:String>
 </ResourceDictionary>

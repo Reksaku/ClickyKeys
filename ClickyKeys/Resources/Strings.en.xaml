@@ -268,4 +268,28 @@
     <sys:String x:Key="Inbox_CountMany">{0} messages</sys:String>
     <sys:String x:Key="Inbox_Read">Displayed</sys:String>
     <sys:String x:Key="Inbox_Delete">Delete</sys:String>
+
+    <!-- Template gallery -->
+    <sys:String x:Key="Main_Templates">Templates</sys:String>
+    <sys:String x:Key="Templates_Title">Pick a starting layout</sys:String>
+    <sys:String x:Key="Templates_Subtitle">Choose a ready-made set of panels. You can change any panel later — click it and press the key you want to count.</sys:String>
+    <sys:String x:Key="Templates_Apply">Use template</sys:String>
+    <sys:String x:Key="Templates_Skip">Not now</sys:String>
+    <sys:String x:Key="Templates_Hint">Your current profiles stay saved — reload them anytime in Appearance.</sys:String>
+    <sys:String x:Key="Templates_NewBadge">1 YEAR</sys:String>
+    <sys:String x:Key="Templates_CloseAppearanceFirst">Close the Appearance window before applying a template.</sys:String>
+    <sys:String x:Key="Templates_Anniversary_Name">ClickyKeys turns 1</sys:String>
+    <sys:String x:Key="Templates_Anniversary_Desc">Our anniversary theme: gold on deep navy with WASD, Space, Shift and both mouse buttons.</sys:String>
+    <sys:String x:Key="Templates_Shooter_Name">Shooter</sys:String>
+    <sys:String x:Key="Templates_Shooter_Desc">Movement, jump, reload, shoot and aim.</sys:String>
+    <sys:String x:Key="Templates_Moba_Name">MOBA</sys:String>
+    <sys:String x:Key="Templates_Moba_Desc">Q W E R abilities, D F spells and mouse clicks.</sys:String>
+    <sys:String x:Key="Templates_Rhythm_Name">Rhythm</sys:String>
+    <sys:String x:Key="Templates_Rhythm_Desc">Four lanes on D F J K.</sys:String>
+    <sys:String x:Key="Templates_Mouse_Name">Mouse</sys:String>
+    <sys:String x:Key="Templates_Mouse_Desc">Left, right and middle buttons plus scroll up and down.</sys:String>
+    <sys:String x:Key="Templates_Gamepad_Name">Gamepad</sys:String>
+    <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, bumpers and triggers on any controller.</sys:String>
+    <sys:String x:Key="Templates_Classic_Name">Classic</sys:String>
+    <sys:String x:Key="Templates_Classic_Desc">The original W S A D layout.</sys:String>
 </ResourceDictionary>

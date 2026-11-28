@@ -269,4 +269,28 @@
     <sys:String x:Key="Inbox_CountMany">{0} meddelanden</sys:String>
     <sys:String x:Key="Inbox_Read">Visad</sys:String>
     <sys:String x:Key="Inbox_Delete">Ta bort</sys:String>
+
+    <!-- Template gallery -->
+    <sys:String x:Key="Main_Templates">Mallar</sys:String>
+    <sys:String x:Key="Templates_Title">Välj en startlayout</sys:String>
+    <sys:String x:Key="Templates_Subtitle">Välj en färdig uppsättning paneler. Du kan ändra varje panel senare — klicka på den och tryck på tangenten du vill räkna.</sys:String>
+    <sys:String x:Key="Templates_Apply">Använd mall</sys:String>
+    <sys:String x:Key="Templates_Skip">Inte nu</sys:String>
+    <sys:String x:Key="Templates_Hint">Dina nuvarande profiler finns kvar — ladda dem när som helst under Utseende.</sys:String>
+    <sys:String x:Key="Templates_NewBadge">1 ÅR</sys:String>
+    <sys:String x:Key="Templates_CloseAppearanceFirst">Stäng fönstret Utseende innan du använder en mall.</sys:String>
+    <sys:String x:Key="Templates_Anniversary_Name">ClickyKeys fyller 1</sys:String>
+    <sys:String x:Key="Templates_Anniversary_Desc">Vårt jubileumstema: guld på mörkblått med WASD, Mellanslag, Shift och båda musknapparna.</sys:String>
+    <sys:String x:Key="Templates_Shooter_Name">Skjutspel</sys:String>
+    <sys:String x:Key="Templates_Shooter_Desc">Rörelse, hopp, omladdning, skjuta och sikta.</sys:String>
+    <sys:String x:Key="Templates_Moba_Name">MOBA</sys:String>
+    <sys:String x:Key="Templates_Moba_Desc">Förmågor Q W E R, besvärjelser D F och musklick.</sys:String>
+    <sys:String x:Key="Templates_Rhythm_Name">Rytm</sys:String>
+    <sys:String x:Key="Templates_Rhythm_Desc">Fyra banor på D F J K.</sys:String>
+    <sys:String x:Key="Templates_Mouse_Name">Mus</sys:String>
+    <sys:String x:Key="Templates_Mouse_Desc">Vänster-, höger- och mittenknapp samt scroll upp och ner.</sys:String>
+    <sys:String x:Key="Templates_Gamepad_Name">Handkontroll</sys:String>
+    <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, axelknappar och avtryckare på valfri handkontroll.</sys:String>
+    <sys:String x:Key="Templates_Classic_Name">Klassisk</sys:String>
+    <sys:String x:Key="Templates_Classic_Desc">Den ursprungliga W S A D-layouten.</sys:String>
 </ResourceDictionary>

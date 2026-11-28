@@ -269,4 +269,28 @@
     <sys:String x:Key="Inbox_CountMany">{0} meldinger</sys:String>
     <sys:String x:Key="Inbox_Read">Vist</sys:String>
     <sys:String x:Key="Inbox_Delete">Slett</sys:String>
+
+    <!-- Template gallery -->
+    <sys:String x:Key="Main_Templates">Maler</sys:String>
+    <sys:String x:Key="Templates_Title">Velg et startoppsett</sys:String>
+    <sys:String x:Key="Templates_Subtitle">Velg et ferdig sett med paneler. Du kan endre hvert panel senere — klikk på det og trykk tasten du vil telle.</sys:String>
+    <sys:String x:Key="Templates_Apply">Bruk mal</sys:String>
+    <sys:String x:Key="Templates_Skip">Ikke nå</sys:String>
+    <sys:String x:Key="Templates_Hint">De nåværende profilene dine er fortsatt lagret — last dem inn når som helst under Utseende.</sys:String>
+    <sys:String x:Key="Templates_NewBadge">1 ÅR</sys:String>
+    <sys:String x:Key="Templates_CloseAppearanceFirst">Lukk Utseende-vinduet før du bruker en mal.</sys:String>
+    <sys:String x:Key="Templates_Anniversary_Name">ClickyKeys fyller 1</sys:String>
+    <sys:String x:Key="Templates_Anniversary_Desc">Jubileumstemaet vårt: gull på mørkeblått med WASD, Mellomrom, Shift og begge museknappene.</sys:String>
+    <sys:String x:Key="Templates_Shooter_Name">Skytespill</sys:String>
+    <sys:String x:Key="Templates_Shooter_Desc">Bevegelse, hopp, lading, skyting og sikting.</sys:String>
+    <sys:String x:Key="Templates_Moba_Name">MOBA</sys:String>
+    <sys:String x:Key="Templates_Moba_Desc">Evner Q W E R, trylleformler D F og museklikk.</sys:String>
+    <sys:String x:Key="Templates_Rhythm_Name">Rytme</sys:String>
+    <sys:String x:Key="Templates_Rhythm_Desc">Fire baner på D F J K.</sys:String>
+    <sys:String x:Key="Templates_Mouse_Name">Mus</sys:String>
+    <sys:String x:Key="Templates_Mouse_Desc">Venstre-, høyre- og midtknapp, pluss rulling opp og ned.</sys:String>
+    <sys:String x:Key="Templates_Gamepad_Name">Håndkontroll</sys:String>
+    <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, skulderknapper og avtrekkere på hvilken som helst kontroller.</sys:String>
+    <sys:String x:Key="Templates_Classic_Name">Klassisk</sys:String>
+    <sys:String x:Key="Templates_Classic_Desc">Det opprinnelige W S A D-oppsettet.</sys:String>
 </ResourceDictionary>

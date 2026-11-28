@@ -269,4 +269,28 @@
     <sys:String x:Key="Inbox_CountMany">{0} Nachrichten</sys:String>
     <sys:String x:Key="Inbox_Read">Angezeigt</sys:String>
     <sys:String x:Key="Inbox_Delete">Löschen</sys:String>
+
+    <!-- Template gallery -->
+    <sys:String x:Key="Main_Templates">Vorlagen</sys:String>
+    <sys:String x:Key="Templates_Title">Wähle ein Start-Layout</sys:String>
+    <sys:String x:Key="Templates_Subtitle">Wähle ein fertiges Panel-Set. Jedes Panel lässt sich später ändern — klicke es an und drücke die Taste, die gezählt werden soll.</sys:String>
+    <sys:String x:Key="Templates_Apply">Vorlage verwenden</sys:String>
+    <sys:String x:Key="Templates_Skip">Nicht jetzt</sys:String>
+    <sys:String x:Key="Templates_Hint">Deine aktuellen Profile bleiben gespeichert — du kannst sie jederzeit unter Darstellung laden.</sys:String>
+    <sys:String x:Key="Templates_NewBadge">1 JAHR</sys:String>
+    <sys:String x:Key="Templates_CloseAppearanceFirst">Schließe das Darstellungsfenster, bevor du eine Vorlage anwendest.</sys:String>
+    <sys:String x:Key="Templates_Anniversary_Name">ClickyKeys wird 1</sys:String>
+    <sys:String x:Key="Templates_Anniversary_Desc">Unser Jubiläums-Theme: Gold auf Dunkelblau mit WASD, Leertaste, Shift und beiden Maustasten.</sys:String>
+    <sys:String x:Key="Templates_Shooter_Name">Shooter</sys:String>
+    <sys:String x:Key="Templates_Shooter_Desc">Bewegung, Springen, Nachladen, Schießen und Zielen.</sys:String>
+    <sys:String x:Key="Templates_Moba_Name">MOBA</sys:String>
+    <sys:String x:Key="Templates_Moba_Desc">Fähigkeiten Q W E R, Zauber D F und Mausklicks.</sys:String>
+    <sys:String x:Key="Templates_Rhythm_Name">Rhythmus</sys:String>
+    <sys:String x:Key="Templates_Rhythm_Desc">Vier Spuren auf D F J K.</sys:String>
+    <sys:String x:Key="Templates_Mouse_Name">Maus</sys:String>
+    <sys:String x:Key="Templates_Mouse_Desc">Linke, rechte und mittlere Taste sowie Scrollen hoch und runter.</sys:String>
+    <sys:String x:Key="Templates_Gamepad_Name">Gamepad</sys:String>
+    <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, Schultertasten und Trigger auf jedem Controller.</sys:String>
+    <sys:String x:Key="Templates_Classic_Name">Klassisch</sys:String>
+    <sys:String x:Key="Templates_Classic_Desc">Das ursprüngliche W-S-A-D-Layout.</sys:String>
 </ResourceDictionary>

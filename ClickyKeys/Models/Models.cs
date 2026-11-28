@@ -60,6 +60,12 @@ namespace ClickyKeys
         [JsonPropertyName("show_tutorial")]
         public bool ShowTutorial { get; set; } = true;
 
+        // True once the first-run template gallery (TemplatesWindow) has been
+        // offered. Only new users (ShowTutorial still true) see it
+        // automatically; everyone can reopen it from More ▸ Templates.
+        [JsonPropertyName("templates_offered")]
+        public bool TemplatesOffered { get; set; } = false;
+
         // When true the app realizes its window and then immediately tucks it
         // away to the system tray on launch (see App.OnStartup +
         // MainWindow.MinimizeToTaskbarAtStartup). Persisted here so the choice is

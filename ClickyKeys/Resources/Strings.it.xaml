@@ -269,4 +269,28 @@
     <sys:String x:Key="Inbox_CountMany">{0} messaggi</sys:String>
     <sys:String x:Key="Inbox_Read">Visualizzato</sys:String>
     <sys:String x:Key="Inbox_Delete">Elimina</sys:String>
+
+    <!-- Template gallery -->
+    <sys:String x:Key="Main_Templates">Modelli</sys:String>
+    <sys:String x:Key="Templates_Title">Scegli un layout iniziale</sys:String>
+    <sys:String x:Key="Templates_Subtitle">Scegli un set di pannelli già pronto. Potrai cambiare ogni pannello in seguito: cliccalo e premi il tasto da contare.</sys:String>
+    <sys:String x:Key="Templates_Apply">Usa modello</sys:String>
+    <sys:String x:Key="Templates_Skip">Non ora</sys:String>
+    <sys:String x:Key="Templates_Hint">I tuoi profili attuali restano salvati: puoi ricaricarli quando vuoi in Aspetto.</sys:String>
+    <sys:String x:Key="Templates_NewBadge">1 ANNO</sys:String>
+    <sys:String x:Key="Templates_CloseAppearanceFirst">Chiudi la finestra Aspetto prima di applicare un modello.</sys:String>
+    <sys:String x:Key="Templates_Anniversary_Name">ClickyKeys compie 1 anno</sys:String>
+    <sys:String x:Key="Templates_Anniversary_Desc">Il nostro tema per l'anniversario: oro su blu notte con WASD, Spazio, Shift ed entrambi i tasti del mouse.</sys:String>
+    <sys:String x:Key="Templates_Shooter_Name">Sparatutto</sys:String>
+    <sys:String x:Key="Templates_Shooter_Desc">Movimento, salto, ricarica, sparo e mira.</sys:String>
+    <sys:String x:Key="Templates_Moba_Name">MOBA</sys:String>
+    <sys:String x:Key="Templates_Moba_Desc">Abilità Q W E R, incantesimi D F e clic del mouse.</sys:String>
+    <sys:String x:Key="Templates_Rhythm_Name">Ritmo</sys:String>
+    <sys:String x:Key="Templates_Rhythm_Desc">Quattro corsie su D F J K.</sys:String>
+    <sys:String x:Key="Templates_Mouse_Name">Mouse</sys:String>
+    <sys:String x:Key="Templates_Mouse_Desc">Tasti sinistro, destro e centrale, più rotellina su e giù.</sys:String>
+    <sys:String x:Key="Templates_Gamepad_Name">Controller</sys:String>
+    <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, dorsali e grilletti su qualsiasi controller.</sys:String>
+    <sys:String x:Key="Templates_Classic_Name">Classico</sys:String>
+    <sys:String x:Key="Templates_Classic_Desc">Il layout W S A D originale.</sys:String>
 </ResourceDictionary>

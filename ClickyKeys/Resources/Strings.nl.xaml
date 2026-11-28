@@ -269,4 +269,28 @@
     <sys:String x:Key="Inbox_CountMany">{0} berichten</sys:String>
     <sys:String x:Key="Inbox_Read">Weergegeven</sys:String>
     <sys:String x:Key="Inbox_Delete">Verwijderen</sys:String>
+
+    <!-- Template gallery -->
+    <sys:String x:Key="Main_Templates">Sjablonen</sys:String>
+    <sys:String x:Key="Templates_Title">Kies een startindeling</sys:String>
+    <sys:String x:Key="Templates_Subtitle">Kies een kant-en-klare set panelen. Je kunt elk paneel later wijzigen — klik erop en druk op de toets die je wilt tellen.</sys:String>
+    <sys:String x:Key="Templates_Apply">Sjabloon gebruiken</sys:String>
+    <sys:String x:Key="Templates_Skip">Niet nu</sys:String>
+    <sys:String x:Key="Templates_Hint">Je huidige profielen blijven bewaard — laad ze op elk moment via Uiterlijk.</sys:String>
+    <sys:String x:Key="Templates_NewBadge">1 JAAR</sys:String>
+    <sys:String x:Key="Templates_CloseAppearanceFirst">Sluit het venster Uiterlijk voordat je een sjabloon toepast.</sys:String>
+    <sys:String x:Key="Templates_Anniversary_Name">ClickyKeys wordt 1</sys:String>
+    <sys:String x:Key="Templates_Anniversary_Desc">Ons jubileumthema: goud op donkerblauw met WASD, Spatie, Shift en beide muisknoppen.</sys:String>
+    <sys:String x:Key="Templates_Shooter_Name">Shooter</sys:String>
+    <sys:String x:Key="Templates_Shooter_Desc">Bewegen, springen, herladen, schieten en richten.</sys:String>
+    <sys:String x:Key="Templates_Moba_Name">MOBA</sys:String>
+    <sys:String x:Key="Templates_Moba_Desc">Vaardigheden Q W E R, spreuken D F en muisklikken.</sys:String>
+    <sys:String x:Key="Templates_Rhythm_Name">Ritme</sys:String>
+    <sys:String x:Key="Templates_Rhythm_Desc">Vier banen op D F J K.</sys:String>
+    <sys:String x:Key="Templates_Mouse_Name">Muis</sys:String>
+    <sys:String x:Key="Templates_Mouse_Desc">Linker-, rechter- en middelste knop, plus scrollen omhoog en omlaag.</sys:String>
+    <sys:String x:Key="Templates_Gamepad_Name">Gamepad</sys:String>
+    <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, bumpers en triggers op elke controller.</sys:String>
+    <sys:String x:Key="Templates_Classic_Name">Klassiek</sys:String>
+    <sys:String x:Key="Templates_Classic_Desc">De oorspronkelijke W S A D-indeling.</sys:String>
 </ResourceDictionary>

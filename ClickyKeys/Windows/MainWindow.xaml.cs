@@ -78,7 +78,7 @@ namespace ClickyKeys
             => throw new NotImplementedException();
     }
 
-    public partial class MainWindow : Window, IOverlay, PanelOverlay
+    public partial class MainWindow : Window, IOverlay, PanelOverlay, ITemplateHost
     {
         private readonly InputCounter _counter;
 
@@ -487,7 +487,12 @@ namespace ClickyKeys
             {
                 // Defer until the window is fully rendered so ActualWidth/Height
                 // and panel positions are available for spotlight calculations.
-                Loaded += OnShowTutorialLoaded;
+                // New users first get the template gallery; the tutorial
+                // follows once it closes, so it spotlights the chosen layout.
+                if (!ConfigSettings.TemplatesOffered)
+                    Loaded += OnShowTemplatesLoaded;
+                else
+                    Loaded += OnShowTutorialLoaded;
             }
 
             // DRAFT — first-run telemetry consent. null means "never asked";
@@ -1052,8 +1057,10 @@ namespace ClickyKeys
                 this, TutorialWindow.DefaultSteps(ResetKeyLabel, ToggleToolbarKeyLabel, afterUpdate));
 
             // Pass named elements the tutorial needs to spotlight.
-            // _panelsById[4] is a representative panel (centre of a 2×2 grid).
-            if (_panelsById.TryGetValue(4, out var samplePanel))
+            // _panelsById[4] is a representative panel (centre of a 2×2 grid);
+            // smaller layouts (e.g. a 1×4 template) fall back to the first one.
+            if (_panelsById.TryGetValue(4, out var samplePanel)
+                || _panelsById.TryGetValue(0, out samplePanel))
                 tutorial.SetTargets(
                     panelGrid:        myGrid,
                     singlePanel:      samplePanel,
@@ -1067,6 +1074,87 @@ namespace ClickyKeys
             tutorial.Closed += (_, _) => SetTutorialAsMarked();
 
             tutorial.Show();
+        }
+
+        //-------------------------
+        // Templates section
+        //-------------------------
+
+        private void OnShowTemplatesLoaded(object sender, RoutedEventArgs e)
+        {
+            Loaded -= OnShowTemplatesLoaded;
+
+            // Persist right away so a crash or kill while the gallery is open
+            // doesn't offer it again on every launch.
+            ConfigStore.Update(c => c.TemplatesOffered = true);
+
+            ShowTemplates(onClosed: () => ShowTutorialWindow());
+        }
+
+        private void Templates_Click(object sender, RoutedEventArgs e)
+        {
+            MorePopup.IsOpen = false;
+            ShowTemplates();
+        }
+
+        /// <summary>Opens the template gallery. While the Appearance window is
+        /// open it would overwrite the template's grid on save, so ask the user
+        /// to close it first.</summary>
+        public void ShowTemplates(Action? onClosed = null)
+        {
+            if (OpenedAppearance)
+            {
+                MessageBox.Show(this,
+                    (string)FindResource("Templates_CloseAppearanceFirst"),
+                    (string)FindResource("Templates_Title"),
+                    MessageBoxButton.OK, MessageBoxImage.Information);
+                onClosed?.Invoke();
+                return;
+            }
+
+            var gallery = new TemplatesWindow(this, _appearanceConfiguration) { Owner = this };
+            if (onClosed != null)
+                gallery.Closed += (_, _) => onClosed();
+            gallery.Show();
+        }
+
+        /// <summary>
+        /// Applies a built-in template by writing it as ordinary profiles and
+        /// selecting them, so the result behaves exactly like a profile the
+        /// user saved: editable, reloadable from the Appearance window, and the
+        /// previously active profiles stay on disk untouched.
+        /// </summary>
+        public void ApplyTemplate(PanelTemplate template)
+        {
+            try
+            {
+                if (template.Theme != null)
+                {
+                    // Themed template: its own appearance profile (colours + grid).
+                    var themePath = Path.Combine(
+                        Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData),
+                        "ClickyKeys", "settings", template.ThemeFileName);
+                    new AppearanceService(template.ThemeFileName).Save(template.Theme);
+                    ApplyAppearanceProfile(themePath);
+                }
+                else
+                {
+                    // Layout-only template: keep the user's colours and fonts,
+                    // change only the grid of the active appearance profile.
+                    _appearanceConfiguration.GridRows = template.Rows;
+                    _appearanceConfiguration.GridColumns = template.Columns;
+                    _appearanceService.Save(_appearanceConfiguration);
+                    _transparentWindow?.ApplyAppearanceFromMaster(_appearanceConfiguration);
+                }
+
+                var panelsPath = Path.Combine(PanelsService.PanelsDirectory, template.PanelsFileName);
+                _panelsService.SaveToPath(template.BuildPanelState(), panelsPath);
+                SelectPanelsFile(panelsPath);
+            }
+            catch (Exception ex)
+            {
+                Debug.WriteLine($"ApplyTemplate({template.Id}) failed: {ex}");
+            }
         }
 
         //-------------------------
@@ -1233,6 +1321,14 @@ namespace ClickyKeys
         }
         public void OnAppearanceClose(string appearancePath)
         {
+            ApplyAppearanceProfile(appearancePath);
+            OpenedAppearance = false;
+        }
+
+        /// <summary>Makes <paramref name="appearancePath"/> the active
+        /// appearance profile, persists the choice and applies it live.</summary>
+        private void ApplyAppearanceProfile(string appearancePath)
+        {
             _appearanceService = new(appearancePath);
             appearanceFileName = appearancePath;
             SaveProfileToConfig(appearanceFileName);
@@ -1244,7 +1340,6 @@ namespace ClickyKeys
             UpdateButtonLayout();
             // Push the freshly-loaded profile onto the open transparent overlay.
             _transparentWindow?.ApplyAppearanceFromMaster(_appearanceConfiguration);
-            OpenedAppearance = false;
         }
 
         public void ToggleToolStrip()

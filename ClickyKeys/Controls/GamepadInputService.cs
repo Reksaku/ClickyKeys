@@ -168,7 +168,7 @@ namespace ClickyKeys
 
         // Stable button codes (kept equal to the previous values so saved
         // bindings/stats still match).
-        private const int CodeMenu = 1, CodeView = 2, CodeA = 4, CodeB = 8,
+        public const int CodeMenu = 1, CodeView = 2, CodeA = 4, CodeB = 8,
             CodeX = 16, CodeY = 32, CodeDPadUp = 64, CodeDPadDown = 128,
             CodeDPadLeft = 256, CodeDPadRight = 512, CodeLB = 1024, CodeRB = 2048,
             CodeLS = 4096, CodeRS = 8192, CodeGuide = 16384,

@@ -269,4 +269,28 @@
     <sys:String x:Key="Inbox_CountMany">{0} mensajes</sys:String>
     <sys:String x:Key="Inbox_Read">Mostrado</sys:String>
     <sys:String x:Key="Inbox_Delete">Eliminar</sys:String>
+
+    <!-- Template gallery -->
+    <sys:String x:Key="Main_Templates">Plantillas</sys:String>
+    <sys:String x:Key="Templates_Title">Elige un diseño inicial</sys:String>
+    <sys:String x:Key="Templates_Subtitle">Elige un conjunto de paneles listo para usar. Puedes cambiar cualquier panel después: haz clic en él y pulsa la tecla que quieras contar.</sys:String>
+    <sys:String x:Key="Templates_Apply">Usar plantilla</sys:String>
+    <sys:String x:Key="Templates_Skip">Ahora no</sys:String>
+    <sys:String x:Key="Templates_Hint">Tus perfiles actuales siguen guardados; cárgalos cuando quieras en Apariencia.</sys:String>
+    <sys:String x:Key="Templates_NewBadge">1 AÑO</sys:String>
+    <sys:String x:Key="Templates_CloseAppearanceFirst">Cierra la ventana Apariencia antes de aplicar una plantilla.</sys:String>
+    <sys:String x:Key="Templates_Anniversary_Name">ClickyKeys cumple 1 año</sys:String>
+    <sys:String x:Key="Templates_Anniversary_Desc">Nuestro tema de aniversario: dorado sobre azul marino con WASD, Espacio, Shift y ambos botones del ratón.</sys:String>
+    <sys:String x:Key="Templates_Shooter_Name">Shooter</sys:String>
+    <sys:String x:Key="Templates_Shooter_Desc">Movimiento, salto, recarga, disparo y apuntado.</sys:String>
+    <sys:String x:Key="Templates_Moba_Name">MOBA</sys:String>
+    <sys:String x:Key="Templates_Moba_Desc">Habilidades Q W E R, hechizos D F y clics del ratón.</sys:String>
+    <sys:String x:Key="Templates_Rhythm_Name">Ritmo</sys:String>
+    <sys:String x:Key="Templates_Rhythm_Desc">Cuatro carriles en D F J K.</sys:String>
+    <sys:String x:Key="Templates_Mouse_Name">Ratón</sys:String>
+    <sys:String x:Key="Templates_Mouse_Desc">Botones izquierdo, derecho y central, más rueda arriba y abajo.</sys:String>
+    <sys:String x:Key="Templates_Gamepad_Name">Mando</sys:String>
+    <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, botones superiores y gatillos en cualquier mando.</sys:String>
+    <sys:String x:Key="Templates_Classic_Name">Clásico</sys:String>
+    <sys:String x:Key="Templates_Classic_Desc">La distribución W S A D original.</sys:String>
 </ResourceDictionary>
