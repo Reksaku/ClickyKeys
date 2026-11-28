@@ -24,7 +24,7 @@
             <StackPanel Orientation="Horizontal"
                         HorizontalAlignment="Center"
                         Margin="0,0,0,16">
-                <Image Source="/Resources/Icon.ico"
+                <Image Source="/Resources/Icon.png"
                        Width="28" Height="28"
                        VerticalAlignment="Center"
                        Margin="0,0,8,0"/>
