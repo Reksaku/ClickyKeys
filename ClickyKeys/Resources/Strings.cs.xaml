@@ -1,0 +1,352 @@
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <!-- ============================================================
+         Czech (cs) UI strings for ClickyKeys.
+         Keys are shared by every language file; see Strings.en.xaml.
+         "ClickyKeys" is a product name and is left untranslated.
+         ============================================================ -->
+
+    <!-- Common -->
+    <sys:String x:Key="Common_Close">Zavřít</sys:String>
+    <sys:String x:Key="Common_Set">Nastavit</sys:String>
+    <sys:String x:Key="Common_Load">Načíst</sys:String>
+    <sys:String x:Key="Common_Save">Uložit</sys:String>
+    <sys:String x:Key="Common_SaveAs">Uložit jako</sys:String>
+    <sys:String x:Key="Common_Exit">Konec</sys:String>
+    <sys:String x:Key="Common_Input">Vstup</sys:String>
+    <sys:String x:Key="Common_Description">Popis</sys:String>
+    <sys:String x:Key="Common_Cancel">Zrušit</sys:String>
+
+    <!-- Already-running toast -->
+    <sys:String x:Key="Toast_AlreadyRunning">Aplikace už běží.</sys:String>
+
+    <!-- Consent dialog -->
+    <sys:String x:Key="Consent_Title">Pomůžete vylepšit ClickyKeys?</sys:String>
+    <sys:String x:Key="Consent_Header">Pomůžete vylepšit ClickyKeys?</sys:String>
+    <sys:String x:Key="Consent_Body">Rádi bychom sbírali anonymní statistiky používání, abychom pochopili, jak se ClickyKeys používá, a rozhodli, co vyvíjet dál. Je to zcela dobrovolné, nikdy to neovlivní fungování aplikace a svou volbu můžete kdykoli změnit.</sys:String>
+    <sys:String x:Key="Consent_KeyloggerAssurance">ClickyKeys není keylogger. Ať níže zvolíte kteroukoli možnost — i Úplnou —, nikdy nezaznamenává, co píšete, vaše hesla, obsah schránky ani to, které konkrétní klávesy mačkáte nebo kam klikáte. Vaše bezpečí je pro tento projekt důležité a zdrojový kód je zcela otevřený, takže si to vy (nebo kdokoli jiný) můžete ověřit sami — nemusíte nám jen věřit. Podívejte se na GitHub:</sys:String>
+    <sys:String x:Key="Consent_FullTitle">Úplné — statistiky používání a funkcí</sys:String>
+    <sys:String x:Key="Consent_FullBody">Vše ze Základní, navíc jak jsou funkce nastaveny a používány: rozložení panelů a velikost mřížky, které režimy zobrazení jsou zapnuté (průhledný, duhové pozadí), zda byly upraveny barvy/písma/zkratky, nastavení gamepadu a souhrnné počty kláves, myši a doby běhu. Nikdy vaše popisky panelů, přesné barvy, přesné klávesové zkratky ani nic, co jste napsali.</sys:String>
+    <sys:String x:Key="Consent_BasicTitle">Základní — základní používání a anonymní identita</sys:String>
+    <sys:String x:Key="Consent_BasicBody">Náhodně vygenerované ID (nesouvisí s vámi ani s vaším PC), verze aplikace, verze OS, jazyk rozhraní a k tomu celkový počet stisků kláves a celková doba běhu.</sys:String>
+    <sys:String x:Key="Consent_NoneTitle">Žádné — nic nesbírat</sys:String>
+    <sys:String x:Key="Consent_NoneBody">Na žádný server se nic neodesílá. Pokud si to rozmyslíte, statistiky můžete zapnout později v Nastavení → Sběr dat.</sys:String>
+    <sys:String x:Key="Consent_Footnote">Svou volbu můžete kdykoli změnit v Nastavení → Sběr dat.</sys:String>
+    <sys:String x:Key="Consent_PrivacyPolicyLink">Přečíst úplné zásady ochrany osobních údajů</sys:String>
+
+    <!-- Appearance window -->
+    <sys:String x:Key="Appearance_Title">Vzhled</sys:String>
+    <sys:String x:Key="Appearance_Profile">Profil:</sys:String>
+    <sys:String x:Key="Appearance_GridRows">Řádky mřížky</sys:String>
+    <sys:String x:Key="Appearance_GridColumns">Sloupce mřížky</sys:String>
+    <sys:String x:Key="Appearance_PanelWidth">Šířka panelu</sys:String>
+    <sys:String x:Key="Appearance_PanelHeight">Výška panelu</sys:String>
+    <sys:String x:Key="Appearance_WindowOpacity">Neprůhlednost překryvu</sys:String>
+    <sys:String x:Key="Appearance_BackgroundOpacity">Neprůhlednost pozadí</sys:String>
+    <sys:String x:Key="Appearance_TransparentOptions">Možnosti průhledného režimu</sys:String>
+    <sys:String x:Key="Appearance_TransparentOptionsDesc">Neprůhlednost okna s panely při použití jako překryv.</sys:String>
+    <sys:String x:Key="Appearance_PanelOpacity">Neprůhlednost panelů</sys:String>
+    <sys:String x:Key="Appearance_GridSize">Velikost mřížky</sys:String>
+    <sys:String x:Key="Appearance_Colors">Barvy</sys:String>
+    <sys:String x:Key="Appearance_BackgroundColor">Barva pozadí</sys:String>
+    <sys:String x:Key="Appearance_PanelsColor">Barva panelů</sys:String>
+    <sys:String x:Key="Appearance_KeysTextColor">Barva textu kláves</sys:String>
+    <sys:String x:Key="Appearance_ValuesTextColor">Barva textu hodnot</sys:String>
+    <sys:String x:Key="Appearance_ExpandPallet">Rozbalit paletu</sys:String>
+    <sys:String x:Key="Appearance_SelectedColor">Vybraná barva:</sys:String>
+    <sys:String x:Key="Appearance_SaturationNote">Sytost můžete změnit v paletě barvy pozadí</sys:String>
+    <sys:String x:Key="Appearance_Fonts">Písma</sys:String>
+    <sys:String x:Key="Appearance_PanelsProfileDesc">Načtěte uložené rozložení panelů nebo uložte to současné jako nový profil.</sys:String>
+    <sys:String x:Key="Appearance_GridSizeDesc">Zvolte, kolik řádků a sloupců panelů se zobrazí.</sys:String>
+    <sys:String x:Key="Appearance_ColorsDesc">Nastavte barvy pozadí, panelů, popisků kláves a hodnot.</sys:String>
+    <sys:String x:Key="Appearance_FontsDesc">Vyberte písma pro popisky kláves a hodnoty počítadel.</sys:String>
+    <sys:String x:Key="Appearance_RainbowBackgroundDesc">Animovat pozadí v barvách duhy.</sys:String>
+    <sys:String x:Key="Appearance_KeysFont">Písmo kláves</sys:String>
+    <sys:String x:Key="Appearance_ValuesFont">Písmo hodnot</sys:String>
+    <sys:String x:Key="Appearance_RainbowBackground">Duhové pozadí</sys:String>
+    <sys:String x:Key="Appearance_RainbowBackgroundMode">Režim duhového pozadí</sys:String>
+    <sys:String x:Key="Appearance_RainbowSpeed">Délka cyklu:</sys:String>
+    <sys:String x:Key="Appearance_SaveAsTitle">Uložit jako nový profil</sys:String>
+    <sys:String x:Key="Appearance_SaveAsPlaceholder">Název profilu</sys:String>
+    <sys:String x:Key="Appearance_SaveAsEmptyError">Zadejte název profilu.</sys:String>
+    <sys:String x:Key="Appearance_PanelsProfile">Profil panelů</sys:String>
+
+    <!-- Changelog window -->
+    <sys:String x:Key="Changelog_Title">Co je nového v ClickyKeys</sys:String>
+    <sys:String x:Key="Changelog_Header">Co je nového</sys:String>
+    <sys:String x:Key="Changelog_Loading">Načítání seznamu změn…</sys:String>
+    <sys:String x:Key="Changelog_Fetching">Stahování seznamu změn…</sys:String>
+    <sys:String x:Key="Changelog_LoadError">Seznam změn se nepodařilo načíst.</sys:String>
+    <sys:String x:Key="Changelog_LoadErrorSubtitle">Seznam změn se nepodařilo načíst</sys:String>
+    <sys:String x:Key="Changelog_NoEntries">Nebyly nalezeny žádné záznamy změn.</sys:String>
+    <sys:String x:Key="Changelog_LoadErrorConn">Seznam změn se nepodařilo načíst. Zkontrolujte připojení k internetu.</sys:String>
+    <sys:String x:Key="Changelog_ChangesSinceOne">Změny od v{1}: {0}</sys:String>
+    <sys:String x:Key="Changelog_ChangesSinceMany">Změny od v{1}: {0}</sys:String>
+
+    <!-- Info window -->
+    <sys:String x:Key="Info_Title">O aplikaci ClickyKeys</sys:String>
+    <sys:String x:Key="Info_Tagline">Počítadlo kláves a kliknutí pro hráče a nadšence</sys:String>
+    <sys:String x:Key="Info_Features">Funkce</sys:String>
+    <sys:String x:Key="Info_Feature1">• Počítá každý stisk klávesy a kliknutí myší, které vás zajímá — živě, v reálném čase.</sys:String>
+    <sys:String x:Key="Info_Feature2">• Dejte klávesám skutečná jména: Skok, Přebití, Schopnost 1 — co vám dává smysl.</sys:String>
+    <sys:String x:Key="Info_Feature3">• Přizpůsobte si překryv: velikost mřížky a panelů, barvy, písma, dokonce i tlačítka gamepadu.</sys:String>
+    <sys:String x:Key="Info_Privacy">Soukromí a otevřený kód</sys:String>
+    <sys:String x:Key="Info_PrivacyText1">Vaše stisky kláves a kliknutí se počítají přímo na vašem PC a nikdy ho neopustí. Pokud chcete pomoci růstu ClickyKeys, můžete zapnout anonymní statistiky používání: Základní (anonymní ID, verze aplikace, distribuční kanál, verze OS, jazyk rozhraní a dvě průběžné hodnoty — celkový počet vstupů a doba běhu) nebo Úplné (vše výše a k tomu, jak jsou funkce nastaveny a používány). Je to vypnuté, dokud to sami nezapnete, a kdykoli to můžete vrátit v Nastavení → Sběr dat.</sys:String>
+    <sys:String x:Key="Info_PrivacyText2">Celý zdrojový kód je veřejný — nahlédněte pod kapotu, učte se z něj nebo pošlete pull request.</sys:String>
+    <sys:String x:Key="Info_Credits">Autoři a poděkování</sys:String>
+    <sys:String x:Key="Info_CreditsText1">ClickyKeys je hobby projekt jednoho člověka, který žije díky lidem, které prostě baví sledovat, jak čísla rostou.</sys:String>
+    <sys:String x:Key="Info_CreditsText2">Příjemné klikání — a díky, že jste tady.</sys:String>
+    <sys:String x:Key="Info_Links">Odkazy</sys:String>
+    <sys:String x:Key="Info_WebsiteLabel">Web: </sys:String>
+    <sys:String x:Key="Info_GitHubLabel">GitHub: </sys:String>
+    <sys:String x:Key="Info_PrivacyPolicyLabel">Zásady ochrany osobních údajů: </sys:String>
+    <sys:String x:Key="Info_Contact">Kontakt</sys:String>
+    <sys:String x:Key="Info_ContactText1">Obecný kontakt: </sys:String>
+    <sys:String x:Key="Info_CopyEmail">Kopírovat</sys:String>
+    <sys:String x:Key="Info_EmailCopied">Zkopírováno!</sys:String>
+    <sys:String x:Key="Info_ContactText2">Našli jste chybu nebo máte nápad na funkci? Založte issue na GitHubu nebo napište na contact@hobbyclickies.com</sys:String>
+    <sys:String x:Key="Info_ShowTutorial">Zobrazit průvodce</sys:String>
+
+    <!-- Main window toolbar -->
+    <sys:String x:Key="Main_Appearance">Vzhled</sys:String>
+    <sys:String x:Key="Main_Display">Zobrazení</sys:String>
+    <sys:String x:Key="Main_Reset">Vynulovat</sys:String>
+    <sys:String x:Key="Main_Stats">Statistiky</sys:String>
+    <sys:String x:Key="Main_More">Další</sys:String>
+    <sys:String x:Key="Main_Transparent">Průhledný</sys:String>
+    <sys:String x:Key="Main_Mode">režim</sys:String>
+    <sys:String x:Key="Main_HideToolbar">Skrýt panel nástrojů</sys:String>
+    <sys:String x:Key="Main_AlwaysOnTop">Vždy navrchu</sys:String>
+    <sys:String x:Key="Main_ClickThrough">Proklikávání</sys:String>
+    <sys:String x:Key="Main_On">Zap.</sys:String>
+    <sys:String x:Key="Main_Off">Vyp.</sys:String>
+    <sys:String x:Key="Main_Info">Info</sys:String>
+    <sys:String x:Key="Main_Settings">Nastavení</sys:String>
+    <sys:String x:Key="Main_UpdateAvailable">Je k dispozici nová verze ClickyKeys.</sys:String>
+    <sys:String x:Key="Main_OpenDownload">Otevřít stránku ke stažení</sys:String>
+    <sys:String x:Key="Main_RemindNextTime">Připomenout příště</sys:String>
+    <sys:String x:Key="Main_BuyMeACoffee">Buy Me a Coffee</sys:String>
+    <sys:String x:Key="Main_NoInternet">Nelze se připojit k serveru. Zkuste to prosím později.</sys:String>
+    <sys:String x:Key="Main_ErrorPrefix">Chyba: {0}</sys:String>
+
+    <!-- SetLoader window -->
+    <sys:String x:Key="SetLoader_Title">Načíst profil</sys:String>
+    <sys:String x:Key="SetLoader_SelectProfile">Vyberte profil nastavení</sys:String>
+    <sys:String x:Key="SetLoader_ConfirmDelete">Potvrďte smazání profilu</sys:String>
+    <sys:String x:Key="PanelLoader_Title">Načíst profil panelů</sys:String>
+
+    <!-- Settings window -->
+    <sys:String x:Key="Settings_Title">Nastavení ClickyKeys</sys:String>
+    <sys:String x:Key="Settings_Header">Nastavení</sys:String>
+    <sys:String x:Key="Settings_Subtitle">Konfigurace ClickyKeys</sys:String>
+    <sys:String x:Key="Settings_DataCollection">Sběr dat</sys:String>
+    <sys:String x:Key="Settings_LocalDataCollection">Místní sběr dat</sys:String>
+    <sys:String x:Key="Settings_TelemetryHeader">Telemetrie</sys:String>
+    <sys:String x:Key="Settings_CollectUptime">Zaznamenávat dobu běhu aplikace</sys:String>
+    <sys:String x:Key="Settings_CollectKeyStats">Zaznamenávat statistiky stisků kláves</sys:String>
+    <sys:String x:Key="Settings_CollectTelemetry">Anonymní statistiky používání</sys:String>
+    <sys:String x:Key="Settings_TelemetryAssurance">ClickyKeys není keylogger: žádná zdejší možnost nikdy nezaznamenává, co píšete, vaše hesla ani které klávesy mačkáte a kam klikáte. Vaše bezpečí je pro tento projekt důležité — zdrojový kód je zcela otevřený, takže nám nemusíte jen věřit:</sys:String>
+    <sys:String x:Key="Settings_TelemetryDescHeader">Popis režimů sběru statistik</sys:String>
+    <sys:String x:Key="Settings_TelemetryDescNone">Žádné - neodesílá nic.</sys:String>
+    <sys:String x:Key="Settings_TelemetryDescBasic">Základní - odesílá náhodné ID, verzi aplikace, verzi OS, jazyk rozhraní a k tomu celkový počet stisků kláves a celkovou dobu běhu.</sys:String>
+    <sys:String x:Key="Settings_TelemetryDescFull">Úplné - navíc odesílá, jak jsou funkce nastaveny a používány (rozložení panelů, režimy zobrazení, přizpůsobení, souhrnné počty) — nikdy ne stisky kláves, kliknutí myší, popisky panelů ani nic, co napíšete.</sys:String>
+    <sys:String x:Key="Settings_TelemetryFull">Úplné</sys:String>
+    <sys:String x:Key="Settings_TelemetryBasic">Základní</sys:String>
+    <sys:String x:Key="Settings_TelemetryNone">Žádné</sys:String>
+    <sys:String x:Key="Settings_Usage">Používání</sys:String>
+    <sys:String x:Key="Settings_LaunchOnStartup">Spustit při startu systému</sys:String>
+    <sys:String x:Key="Settings_StartMinimized">Spouštět minimalizovaně</sys:String>
+    <sys:String x:Key="Settings_Language">Jazyk</sys:String>
+    <sys:String x:Key="Settings_AutostartError">Nepodařilo se změnit nastavení spouštění Windows. Může to blokovat bezpečnostní software nebo zásady účtu.</sys:String>
+    <sys:String x:Key="Settings_Shortcuts">Klávesové zkratky</sys:String>
+    <sys:String x:Key="Settings_ResetShortcut">Vynulovat počítadla</sys:String>
+    <sys:String x:Key="Settings_ToggleToolbarShortcut">Skrýt / zobrazit panel nástrojů</sys:String>
+    <sys:String x:Key="Settings_PressKey">Stiskněte klávesu…</sys:String>
+    <sys:String x:Key="Settings_ShortcutConflict">Tato klávesa je už přiřazena druhé zkratce.</sys:String>
+    <sys:String x:Key="Settings_Gamepad">Gamepad</sys:String>
+    <sys:String x:Key="Settings_TriggerThreshold">Práh stisku LT/RT:</sys:String>
+
+    <!-- Splash window -->
+    <sys:String x:Key="Splash_Starting">Spouštění…</sys:String>
+    <sys:String x:Key="Splash_StartingKeyStats">Spouštění služby statistik kláves…</sys:String>
+
+    <!-- Stats window -->
+    <sys:String x:Key="Stats_Title">Statistiky ClickyKeys</sys:String>
+    <sys:String x:Key="Stats_Header">Statistiky</sys:String>
+    <sys:String x:Key="Stats_Subtitle">Souhrnná počítadla od prvního spuštění</sys:String>
+    <sys:String x:Key="Stats_Uptime">Doba běhu</sys:String>
+    <sys:String x:Key="Stats_UptimeOff">Sledování doby běhu je vypnuté. Znovu ho zapnete v Nastavení → Sběr dat.</sys:String>
+    <sys:String x:Key="Stats_CollectionOff">Sběr statistik je vypnutý</sys:String>
+    <sys:String x:Key="Stats_CollectionOffBody">Statistiky stisků kláves se teď nezaznamenávají. Sběr znovu zapnete v Nastavení → Sběr dat.</sys:String>
+    <sys:String x:Key="Stats_Totals">Souhrn</sys:String>
+    <sys:String x:Key="Stats_TotalMouseClicks">Celkem kliknutí myší</sys:String>
+    <sys:String x:Key="Stats_TotalKeyPresses">Celkem stisků kláves</sys:String>
+    <sys:String x:Key="Stats_TotalWheelTicks">Celkem kroků kolečka</sys:String>
+    <sys:String x:Key="Stats_TotalGamepadPresses">Celkem stisků gamepadu</sys:String>
+    <sys:String x:Key="Stats_Combined">Dohromady</sys:String>
+    <sys:String x:Key="Stats_Keys">Klávesy</sys:String>
+    <sys:String x:Key="Stats_NoKeys">Zatím nebyly zaznamenány žádné stisky kláves.</sys:String>
+    <sys:String x:Key="Stats_MouseButtons">Tlačítka myši</sys:String>
+    <sys:String x:Key="Stats_NoMouse">Zatím nebyla zaznamenána žádná kliknutí myší.</sys:String>
+    <sys:String x:Key="Stats_MouseWheel">Kolečko myši</sys:String>
+    <sys:String x:Key="Stats_NoWheel">Zatím nebyl zaznamenán žádný pohyb kolečkem.</sys:String>
+    <sys:String x:Key="Stats_Gamepad">Gamepad</sys:String>
+    <sys:String x:Key="Stats_NoGamepad">Zatím nebyly zaznamenány žádné stisky gamepadu.</sys:String>
+    <sys:String x:Key="Stats_KeyStatsDisabled">Sběr statistik kláves je vypnutý.</sys:String>
+    <sys:String x:Key="Stats_NoData">Zatím nebyla zaznamenána žádná data.</sys:String>
+    <sys:String x:Key="Stats_LastUpdated">Naposledy aktualizováno: {0}</sys:String>
+
+    <!-- Tutorial window -->
+    <sys:String x:Key="Tutorial_Title">Průvodce ClickyKeys</sys:String>
+    <sys:String x:Key="Tutorial_Skip">Přeskočit</sys:String>
+    <sys:String x:Key="Tutorial_SkipStep">Přeskočit krok</sys:String>
+    <sys:String x:Key="Tutorial_ActionDone">✓ Hotovo — můžete pokračovat</sys:String>
+    <sys:String x:Key="Tutorial_Back">◀ Zpět</sys:String>
+    <sys:String x:Key="Tutorial_Next">Další ▶</sys:String>
+    <sys:String x:Key="Tutorial_Finish">Dokončit</sys:String>
+    <sys:String x:Key="Tutorial_StepFormat">{0} / {1}</sys:String>
+
+    <sys:String x:Key="Tutorial_S1_Title">Vítejte v ClickyKeys!</sys:String>
+    <sys:String x:Key="Tutorial_S1_Body">Provedu vás krátkým průvodcem.\nAplikaci můžete kdykoli volně používat — pokračujte kliknutím na Další.</sys:String>
+    <sys:String x:Key="Tutorial_UpdateIntro_Title">ClickyKeys byl aktualizován</sys:String>
+    <sys:String x:Key="Tutorial_UpdateIntro_Body">Tato verze mění fungování některých funkcí, takže stojí za to projít průvodce znovu.\nAplikaci můžete kdykoli používat — pokračujte kliknutím na Další.</sys:String>
+    <sys:String x:Key="Tutorial_S2_Title">Panely</sys:String>
+    <sys:String x:Key="Tutorial_S2_Body">Toto jsou vaše zobrazovací panely — hlavní funkce ClickyKeys.\nKaždý panel počítá stisky přiřazené klávesy.</sys:String>
+    <sys:String x:Key="Tutorial_S3_Title">Úprava panelu</sys:String>
+    <sys:String x:Key="Tutorial_S3_Body">Klikněte levým tlačítkem na libovolný panel, otevře se editor a můžete mu přiřadit klávesu.</sys:String>
+    <sys:String x:Key="Tutorial_S3_Hint">👆 Zkuste kliknout na panel</sys:String>
+    <sys:String x:Key="Tutorial_S4_Title">Popis a klávesa</sys:String>
+    <sys:String x:Key="Tutorial_S4_Body">Do pole Popis napište název.\nPotom klikněte na Vstup a stiskněte klávesu, kterou chcete sledovat.</sys:String>
+    <sys:String x:Key="Tutorial_S5_Title">Uložení změn</sys:String>
+    <sys:String x:Key="Tutorial_S5_Body">Potvrďte změny zeleným tlačítkem ✔ nebo je zahoďte červeným ✖.</sys:String>
+    <sys:String x:Key="Tutorial_S6_Title">Vzhled</sys:String>
+    <sys:String x:Key="Tutorial_S6_Body">Otevřete kartu Vzhled a přizpůsobte si barvy, velikost mřížky, velikost panelů, písma a další.</sys:String>
+    <sys:String x:Key="Tutorial_S6_Hint">👆 Tlačítko Vzhled</sys:String>
+    <sys:String x:Key="Tutorial_S7_Title">Použití změn</sys:String>
+    <sys:String x:Key="Tutorial_S7_Body">Změny rozložení (panely a mřížka) se ukládají hned. Změny stylu se uloží po kliknutí na Uložit dole v okně Vzhled.\nNeuložené změny stylu se po zavření okna Vzhled zahodí.</sys:String>
+    <sys:String x:Key="Tutorial_S8_Title">Vytvoření nového rozložení</sys:String>
+    <sys:String x:Key="Tutorial_S8_Body">Chcete-li si verzi ponechat pod novým názvem, klikněte na kartě Rozložení nebo Styl na Uložit jako, zadejte název a klikněte na Uložit.\nUložené profily načtete tlačítkem Načíst vedle.</sys:String>
+    <sys:String x:Key="Tutorial_S9_Title">Vynulovat</sys:String>
+    <sys:String x:Key="Tutorial_S9_Body">Tlačítko Vynulovat {0} vymaže počítadla všech panelů, aniž by změnilo jejich nastavení nebo rozložení.</sys:String>
+    <sys:String x:Key="Tutorial_S9_Hint">👆 Tlačítko Vynulovat</sys:String>
+    <sys:String x:Key="Tutorial_S10_Title">Zobrazení</sys:String>
+    <sys:String x:Key="Tutorial_S10_Body">Najeďte myší na kartu Zobrazení a zobrazí se možnosti překryvu. Vyzkoušíme je jednu po druhé.</sys:String>
+    <sys:String x:Key="Tutorial_S10_Hint">👆 Najeďte myší na kartu Zobrazení</sys:String>
+    <sys:String x:Key="Tutorial_S11_Title">Skrýt panel nástrojů</sys:String>
+    <sys:String x:Key="Tutorial_S11_Body">Skrýt panel nástrojů {0} sbalí panel nástrojů, takže na obrazovce zůstanou jen panely. Zkuste to hned — panel nástrojů vrátíte stiskem {0} na klávesnici.</sys:String>
+    <sys:String x:Key="Tutorial_S11_Hint">👆 Přepněte Skrýt panel nástrojů</sys:String>
+    <sys:String x:Key="Tutorial_S12_Title">Průhledný režim</sys:String>
+    <sys:String x:Key="Tutorial_S12_Body">Průhledný režim promění panely v plovoucí překryv pro streamování nebo hraní. Přesouvejte ho tažením za libovolný panel a jeho neprůhlednost nastavte ve Vzhled ▸ Možnosti průhledného režimu. Zapněte ho a vyzkoušejte. Tažení funguje jen při vypnutém proklikávání.</sys:String>
+    <sys:String x:Key="Tutorial_S12_Hint">👆 Zapněte průhledný režim</sys:String>
+    <sys:String x:Key="Tutorial_S13_Title">Vždy navrchu a proklikávání</sys:String>
+    <sys:String x:Key="Tutorial_S13_Body">Na kartě Zobrazení jsou ještě dva přepínače překryvu: Vždy navrchu drží okno nad ostatními aplikacemi a Proklikávání propouští kliknutí myší k tomu, co je pod ním — ideální při hraní. Vždy navrchu nemá vliv na programy spuštěné v režimu celé obrazovky.</sys:String>
+    <sys:String x:Key="Tutorial_S14_Title">Statistiky</sys:String>
+    <sys:String x:Key="Tutorial_S14_Body">Karta Statistiky ukazuje, kolik kláves jste celkem stiskli.\nVaše data se ukládají jen na místní disk.</sys:String>
+    <sys:String x:Key="Tutorial_S14_Hint">👆 Tlačítko Statistiky</sys:String>
+    <sys:String x:Key="Tutorial_S15_Title">Další</sys:String>
+    <sys:String x:Key="Tutorial_S15_Body">Najeďte myší na kartu Další a zobrazí se karta Info a okno Nastavení.</sys:String>
+    <sys:String x:Key="Tutorial_S15_Hint">👆 Najeďte myší na kartu Další</sys:String>
+    <sys:String x:Key="Tutorial_S16_Title">Nastavení</sys:String>
+    <sys:String x:Key="Tutorial_S16_Body">V okně Nastavení můžete aplikaci nakonfigurovat: sběr údajů o době běhu a stiscích kláves, spouštění při startu systému, spouštění minimalizovaně a jazyk rozhraní.</sys:String>
+    <sys:String x:Key="Tutorial_S16_Hint">👆 Další ▸ Nastavení</sys:String>
+    <sys:String x:Key="Tutorial_S17_Title">Info</sys:String>
+    <sys:String x:Key="Tutorial_S17_Body">Na kartě Info se dozvíte více o projektu ClickyKeys nebo si můžete tohoto průvodce pustit znovu.</sys:String>
+    <sys:String x:Key="Tutorial_S17_Hint">👆 Další ▸ Info</sys:String>
+    <sys:String x:Key="Tutorial_S18_Title">To je vše!</sys:String>
+    <sys:String x:Key="Tutorial_S18_Body">Užijte si ClickyKeys! 🎉</sys:String>
+
+
+    <!-- Messages / Inbox -->
+    <sys:String x:Key="Main_Messages">Zprávy</sys:String>
+    <sys:String x:Key="Inbox_Title">Zprávy</sys:String>
+    <sys:String x:Key="Inbox_Header">Zprávy</sys:String>
+    <sys:String x:Key="Inbox_Empty">Zatím žádné zprávy.</sys:String>
+    <sys:String x:Key="Inbox_CountOne">Zprávy: {0}</sys:String>
+    <sys:String x:Key="Inbox_CountMany">Zprávy: {0}</sys:String>
+    <sys:String x:Key="Inbox_Read">Zobrazeno</sys:String>
+    <sys:String x:Key="Inbox_Delete">Smazat</sys:String>
+
+    <!-- Template gallery -->
+    <sys:String x:Key="Main_Templates">Šablony</sys:String>
+    <sys:String x:Key="Templates_Title">Vyberte výchozí rozložení</sys:String>
+    <sys:String x:Key="Templates_Subtitle">Vyberte hotovou sadu panelů. Každý panel můžete později změnit — klikněte na něj a stiskněte klávesu, kterou chcete počítat.</sys:String>
+    <sys:String x:Key="Templates_Apply">Použít šablonu</sys:String>
+    <sys:String x:Key="Templates_Skip">Teď ne</sys:String>
+    <sys:String x:Key="Templates_Hint">Vaše současné profily zůstanou uložené — kdykoli je znovu načtete v okně Vzhled.</sys:String>
+    <sys:String x:Key="Templates_NewBadge">1 ROK</sys:String>
+    <sys:String x:Key="Templates_CloseAppearanceFirst">Před použitím šablony zavřete okno Vzhled.</sys:String>
+    <sys:String x:Key="Templates_Anniversary_Name">ClickyKeys slaví 1 rok</sys:String>
+    <sys:String x:Key="Templates_Anniversary_Desc">Naše výroční téma: zlatá na tmavě modré s WASD, mezerníkem, Shiftem a oběma tlačítky myši.</sys:String>
+    <sys:String x:Key="Templates_Shooter_Name">Střílečka</sys:String>
+    <sys:String x:Key="Templates_Shooter_Desc">Pohyb, skok, přebití, střelba a míření.</sys:String>
+    <sys:String x:Key="Templates_Moba_Name">MOBA</sys:String>
+    <sys:String x:Key="Templates_Moba_Desc">Schopnosti Q W E R, kouzla D F a kliknutí myší.</sys:String>
+    <sys:String x:Key="Templates_Rhythm_Name">Rytmus</sys:String>
+    <sys:String x:Key="Templates_Rhythm_Desc">Čtyři dráhy na D F J K.</sys:String>
+    <sys:String x:Key="Templates_Mouse_Name">Myš</sys:String>
+    <sys:String x:Key="Templates_Mouse_Desc">Levé, pravé a prostřední tlačítko a také posun kolečkem nahoru a dolů.</sys:String>
+    <sys:String x:Key="Templates_Gamepad_Name">Gamepad</sys:String>
+    <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, bumpery a spouště na jakémkoli ovladači.</sys:String>
+    <sys:String x:Key="Templates_Classic_Name">Klasické</sys:String>
+    <sys:String x:Key="Templates_Classic_Desc">Původní rozložení W S A D.</sys:String>
+
+    <!-- Appearance tabs + profile picker -->
+    <sys:String x:Key="Appearance_TabLayout">Rozložení</sys:String>
+    <sys:String x:Key="Appearance_TabStyle">Styl</sys:String>
+    <sys:String x:Key="Appearance_StyleProfile">Profil stylu</sys:String>
+    <sys:String x:Key="Appearance_StyleProfileDesc">Barvy, písma, velikost panelů a neprůhlednost. Načtěte uložený styl nebo uložte ten současný jako nový profil.</sys:String>
+    <sys:String x:Key="Appearance_LayoutAutoSave">Změny na této kartě (panely a mřížka) se hned ukládají do profilu panelů.</sys:String>
+    <sys:String x:Key="Appearance_PanelSize">Velikost panelů</sys:String>
+    <sys:String x:Key="Appearance_PanelSizeDesc">Nastavte šířku a výšku každého panelu.</sys:String>
+    <sys:String x:Key="ProfileLoader_StyleTitle">Načíst profil stylu</sys:String>
+    <sys:String x:Key="ProfileLoader_LayoutTitle">Načíst profil panelů</sys:String>
+    <sys:String x:Key="ProfileLoader_Subtitle">Kliknutím na profil zobrazíte náhled, tlačítkem Načíst ho ponecháte.</sys:String>
+    <sys:String x:Key="ProfileLoader_Active">(aktivní)</sys:String>
+
+    <!-- Year in review + milestone badges -->
+    <sys:String x:Key="Year_WindowTitle">Váš rok s ClickyKeys</sys:String>
+    <sys:String x:Key="Year_Title">Můj rok s ClickyKeys</sys:String>
+    <sys:String x:Key="Year_Since">Od {0} · dní s ClickyKeys: {1}</sys:String>
+    <sys:String x:Key="Year_TotalLabel">kliknutí a stisků</sys:String>
+    <sys:String x:Key="Year_Keys">klávesy</sys:String>
+    <sys:String x:Key="Year_Clicks">kliknutí</sys:String>
+    <sys:String x:Key="Year_Wheel">kolečko</sys:String>
+    <sys:String x:Key="Year_Gamepad">gamepad</sys:String>
+    <sys:String x:Key="Year_Uptime">se spuštěným ClickyKeys</sys:String>
+    <sys:String x:Key="Year_Pace">vstupů za hodinu</sys:String>
+    <sys:String x:Key="Year_Hours">{0} h</sys:String>
+    <sys:String x:Key="Year_Minutes">{0} min</sys:String>
+    <sys:String x:Key="Year_TopKeys">Nejčastěji stisknuté klávesy</sys:String>
+    <sys:String x:Key="Year_Badges">Odznaky: {0} z {1}</sys:String>
+    <sys:String x:Key="Year_ShowTopKeys">Zobrazit nejčastěji stisknuté klávesy</sys:String>
+    <sys:String x:Key="Year_SaveImage">Uložit obrázek</sys:String>
+    <sys:String x:Key="Year_CopyImage">Kopírovat obrázek</sys:String>
+    <sys:String x:Key="Year_FileName">ClickyKeys - můj rok</sys:String>
+    <sys:String x:Key="Year_Saved">Uloženo: {0}</sys:String>
+    <sys:String x:Key="Year_SaveFailed">Obrázek se nepodařilo vytvořit.</sys:String>
+    <sys:String x:Key="Year_Copied">Obrázek byl zkopírován do schránky.</sys:String>
+    <sys:String x:Key="Year_CollectionOff">Sběr statistik kláves je vypnutý, takže čísla nemusí být úplná.</sys:String>
+    <sys:String x:Key="Stats_YearButton">Váš rok</sys:String>
+    <sys:String x:Key="Stats_BadgesHint">Získávají se z vašich místních statistik. Najeďte myší na odznak a uvidíte podmínku.</sys:String>
+    <sys:String x:Key="Stats_Badges">Odznaky ({0}/{1})</sys:String>
+    <sys:String x:Key="Milestone_New">NOVÝ</sys:String>
+    <sys:String x:Key="Milestone_FirstYear_Name">První rok</sys:String>
+    <sys:String x:Key="Milestone_FirstYear_Desc">Jste s ClickyKeys od prvního roku. Děkujeme!</sys:String>
+    <sys:String x:Key="Milestone_Inputs1k_Name">První tisícovka</sys:String>
+    <sys:String x:Key="Milestone_Inputs100k_Name">Rozehřátý</sys:String>
+    <sys:String x:Key="Milestone_Inputs1m_Name">Milionář</sys:String>
+    <sys:String x:Key="Milestone_Inputs10m_Name">Legenda</sys:String>
+    <sys:String x:Key="Milestone_Inputs_Desc">Celkem kliknutí a stisků: {0}</sys:String>
+    <sys:String x:Key="Milestone_Uptime10h_Name">Štamgast</sys:String>
+    <sys:String x:Key="Milestone_Uptime100h_Name">Maraton</sys:String>
+    <sys:String x:Key="Milestone_Uptime_Desc">Hodin se spuštěným ClickyKeys: {0}</sys:String>
+    <sys:String x:Key="Milestone_Wheel10k_Name">Mistr kolečka</sys:String>
+    <sys:String x:Key="Milestone_Wheel_Desc">Kroků kolečka myši: {0}</sys:String>
+    <sys:String x:Key="Milestone_Gamepad1k_Name">Gamepadový profík</sys:String>
+    <sys:String x:Key="Milestone_Gamepad_Desc">Stisků gamepadu: {0}</sys:String>
+    <sys:String x:Key="Milestone_Days365_Name">Veterán</sys:String>
+    <sys:String x:Key="Milestone_Days_Desc">Dní s ClickyKeys: {0}</sys:String>
+</ResourceDictionary>

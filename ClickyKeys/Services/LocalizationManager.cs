@@ -38,8 +38,20 @@ namespace ClickyKeys
         /// <summary>Culture codes we ship translations for, in display order.</summary>
         public static readonly IReadOnlyList<string> SupportedLanguages = new[]
         {
-            "en", "pl", "de", "es", "fr", "it", "nb", "nl", "sv", "es-MX", "pt-BR", "pt", "el"
+            "en", "pl", "de", "es", "fr", "it", "nb", "nl", "sv", "es-MX", "pt-BR", "pt", "el",
+            // Added for the 1st anniversary, picked from website traffic by
+            // country (languages with no translation yet, LTR scripts only).
+            "zh-CN", "ja", "ko", "tr", "hu", "ru", "cs"
         };
+
+        /// <summary>
+        /// Primary subtags that map to a regional file we ship under another
+        /// name: any Chinese system (zh, zh-SG, zh-Hans-CN, zh-TW, …) gets the
+        /// Simplified Chinese dictionary, which is far more readable for those
+        /// users than the English fallback.
+        /// </summary>
+        private static readonly Dictionary<string, string> PrimaryAliases =
+            new(StringComparer.OrdinalIgnoreCase) { ["zh"] = "zh-CN" };
 
         public const string DefaultLanguage = "en";
 
@@ -88,6 +100,10 @@ namespace ClickyKeys
             foreach (var s in SupportedLanguages)
                 if (string.Equals(s, primary, StringComparison.OrdinalIgnoreCase))
                     return s;
+
+            // 3) Languages shipped only as a regional file (e.g. "zh" -> "zh-CN").
+            if (PrimaryAliases.TryGetValue(primary, out var alias))
+                return alias;
 
             return DefaultLanguage;
         }

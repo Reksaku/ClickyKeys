@@ -262,6 +262,10 @@
                      the "E" group (Ε ≈ E / "Elliniká"). The Tag
                      is the culture code read by the wiring layer;
                      Content is the user-facing native label. -->
+                                <!-- Latin-script names (and Greek in its "E"
+                     slot, as before) alphabetically, then Cyrillic,
+                     then CJK (Chinese, Japanese, Korean) at the end. -->
+                                <ComboBoxItem Content="Čeština" Tag="cs"/>
                                 <ComboBoxItem Content="Deutsch" Tag="de"/>
                                 <ComboBoxItem Content="Ελληνικά" Tag="el"/>
                                 <ComboBoxItem Content="English" Tag="en" IsSelected="True"/>
@@ -269,12 +273,18 @@
                                 <ComboBoxItem Content="Español (México)" Tag="es-MX"/>
                                 <ComboBoxItem Content="Français" Tag="fr"/>
                                 <ComboBoxItem Content="Italiano" Tag="it"/>
+                                <ComboBoxItem Content="Magyar" Tag="hu"/>
                                 <ComboBoxItem Content="Nederlands" Tag="nl"/>
                                 <ComboBoxItem Content="Norsk" Tag="nb"/>
                                 <ComboBoxItem Content="Polski" Tag="pl"/>
                                 <ComboBoxItem Content="Português" Tag="pt"/>
                                 <ComboBoxItem Content="Português (Brasil)" Tag="pt-BR"/>
                                 <ComboBoxItem Content="Svenska" Tag="sv"/>
+                                <ComboBoxItem Content="Türkçe" Tag="tr"/>
+                                <ComboBoxItem Content="Русский" Tag="ru"/>
+                                <ComboBoxItem Content="简体中文" Tag="zh-CN"/>
+                                <ComboBoxItem Content="日本語" Tag="ja"/>
+                                <ComboBoxItem Content="한국어" Tag="ko"/>
                             </ComboBox>
                         </Grid>
                     </StackPanel>

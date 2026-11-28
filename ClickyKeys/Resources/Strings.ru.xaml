@@ -1,0 +1,352 @@
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <!-- ============================================================
+         Russian (ru) UI strings for ClickyKeys.
+         Keys are shared by every language file; see Strings.en.xaml.
+         "ClickyKeys" is a product name and is left untranslated.
+         ============================================================ -->
+
+    <!-- Common -->
+    <sys:String x:Key="Common_Close">Закрыть</sys:String>
+    <sys:String x:Key="Common_Set">Задать</sys:String>
+    <sys:String x:Key="Common_Load">Загрузить</sys:String>
+    <sys:String x:Key="Common_Save">Сохранить</sys:String>
+    <sys:String x:Key="Common_SaveAs">Сохранить как</sys:String>
+    <sys:String x:Key="Common_Exit">Выход</sys:String>
+    <sys:String x:Key="Common_Input">Ввод</sys:String>
+    <sys:String x:Key="Common_Description">Описание</sys:String>
+    <sys:String x:Key="Common_Cancel">Отмена</sys:String>
+
+    <!-- Already-running toast -->
+    <sys:String x:Key="Toast_AlreadyRunning">Приложение уже запущено.</sys:String>
+
+    <!-- Consent dialog -->
+    <sys:String x:Key="Consent_Title">Помочь улучшить ClickyKeys?</sys:String>
+    <sys:String x:Key="Consent_Header">Помочь улучшить ClickyKeys?</sys:String>
+    <sys:String x:Key="Consent_Body">Мы хотели бы собирать анонимную статистику использования, чтобы понять, как используется ClickyKeys, и решить, что делать дальше. Это полностью добровольно, никак не влияет на работу приложения, и вы можете изменить свой выбор в любой момент.</sys:String>
+    <sys:String x:Key="Consent_KeyloggerAssurance">ClickyKeys — не кейлоггер. Какой бы вариант вы ни выбрали ниже — даже «Полный», — приложение никогда не записывает то, что вы печатаете, ваши пароли, содержимое буфера обмена, а также какие именно клавиши вы нажимаете и где щёлкаете. Ваша безопасность важна для этого проекта, а исходный код полностью открыт, так что вы (или кто угодно) можете проверить это сами, а не верить нам на слово. Посмотреть на GitHub:</sys:String>
+    <sys:String x:Key="Consent_FullTitle">Полный — статистика использования и функций</sys:String>
+    <sys:String x:Key="Consent_FullBody">Всё из «Базового», а также то, как настроены и используются функции: раскладка панелей и размер сетки, какие режимы отображения включены (прозрачный, радужный фон), настраивались ли цвета, шрифты и горячие клавиши, параметры геймпада, а также суммарные счётчики клавиш, мыши и времени работы. Никогда — подписи ваших панелей, точные цвета, точные горячие клавиши или что-либо, что вы напечатали.</sys:String>
+    <sys:String x:Key="Consent_BasicTitle">Базовый — основное использование и анонимный идентификатор</sys:String>
+    <sys:String x:Key="Consent_BasicBody">Случайно сгенерированный идентификатор (не связанный с вами или вашим ПК), версия приложения, версия ОС, язык интерфейса, а также общее число нажатий клавиш и общее время работы.</sys:String>
+    <sys:String x:Key="Consent_NoneTitle">Нет — ничего не собирать</sys:String>
+    <sys:String x:Key="Consent_NoneBody">Ничего не отправляется ни на какой сервер. Если передумаете, статистику можно включить позже в разделе «Настройки → Сбор данных».</sys:String>
+    <sys:String x:Key="Consent_Footnote">Вы можете изменить выбор в любой момент в разделе «Настройки → Сбор данных».</sys:String>
+    <sys:String x:Key="Consent_PrivacyPolicyLink">Прочитать полную политику конфиденциальности</sys:String>
+
+    <!-- Appearance window -->
+    <sys:String x:Key="Appearance_Title">Внешний вид</sys:String>
+    <sys:String x:Key="Appearance_Profile">Профиль:</sys:String>
+    <sys:String x:Key="Appearance_GridRows">Строки сетки</sys:String>
+    <sys:String x:Key="Appearance_GridColumns">Столбцы сетки</sys:String>
+    <sys:String x:Key="Appearance_PanelWidth">Ширина панели</sys:String>
+    <sys:String x:Key="Appearance_PanelHeight">Высота панели</sys:String>
+    <sys:String x:Key="Appearance_WindowOpacity">Непрозрачность оверлея</sys:String>
+    <sys:String x:Key="Appearance_BackgroundOpacity">Непрозрачность фона</sys:String>
+    <sys:String x:Key="Appearance_TransparentOptions">Параметры прозрачного режима</sys:String>
+    <sys:String x:Key="Appearance_TransparentOptionsDesc">Непрозрачность окна панелей при использовании в качестве оверлея.</sys:String>
+    <sys:String x:Key="Appearance_PanelOpacity">Непрозрачность панелей</sys:String>
+    <sys:String x:Key="Appearance_GridSize">Размер сетки</sys:String>
+    <sys:String x:Key="Appearance_Colors">Цвета</sys:String>
+    <sys:String x:Key="Appearance_BackgroundColor">Цвет фона</sys:String>
+    <sys:String x:Key="Appearance_PanelsColor">Цвет панелей</sys:String>
+    <sys:String x:Key="Appearance_KeysTextColor">Цвет текста клавиш</sys:String>
+    <sys:String x:Key="Appearance_ValuesTextColor">Цвет текста значений</sys:String>
+    <sys:String x:Key="Appearance_ExpandPallet">Развернуть палитру</sys:String>
+    <sys:String x:Key="Appearance_SelectedColor">Выбранный цвет:</sys:String>
+    <sys:String x:Key="Appearance_SaturationNote">Насыщенность можно изменить в палитре цвета фона</sys:String>
+    <sys:String x:Key="Appearance_Fonts">Шрифты</sys:String>
+    <sys:String x:Key="Appearance_PanelsProfileDesc">Загрузите сохранённую раскладку панелей или сохраните текущую как новый профиль.</sys:String>
+    <sys:String x:Key="Appearance_GridSizeDesc">Выберите, сколько строк и столбцов панелей показывать.</sys:String>
+    <sys:String x:Key="Appearance_ColorsDesc">Настройте цвета фона, панелей, подписей клавиш и значений.</sys:String>
+    <sys:String x:Key="Appearance_FontsDesc">Выберите шрифты для подписей клавиш и значений счётчиков.</sys:String>
+    <sys:String x:Key="Appearance_RainbowBackgroundDesc">Анимировать фон цветами радуги.</sys:String>
+    <sys:String x:Key="Appearance_KeysFont">Шрифт клавиш</sys:String>
+    <sys:String x:Key="Appearance_ValuesFont">Шрифт значений</sys:String>
+    <sys:String x:Key="Appearance_RainbowBackground">Радужный фон</sys:String>
+    <sys:String x:Key="Appearance_RainbowBackgroundMode">Режим радужного фона</sys:String>
+    <sys:String x:Key="Appearance_RainbowSpeed">Длительность цикла:</sys:String>
+    <sys:String x:Key="Appearance_SaveAsTitle">Сохранить как новый профиль</sys:String>
+    <sys:String x:Key="Appearance_SaveAsPlaceholder">Имя профиля</sys:String>
+    <sys:String x:Key="Appearance_SaveAsEmptyError">Введите имя профиля.</sys:String>
+    <sys:String x:Key="Appearance_PanelsProfile">Профиль панелей</sys:String>
+
+    <!-- Changelog window -->
+    <sys:String x:Key="Changelog_Title">Что нового в ClickyKeys</sys:String>
+    <sys:String x:Key="Changelog_Header">Что нового</sys:String>
+    <sys:String x:Key="Changelog_Loading">Загрузка списка изменений…</sys:String>
+    <sys:String x:Key="Changelog_Fetching">Получение списка изменений…</sys:String>
+    <sys:String x:Key="Changelog_LoadError">Не удалось загрузить список изменений.</sys:String>
+    <sys:String x:Key="Changelog_LoadErrorSubtitle">Не удалось загрузить список изменений</sys:String>
+    <sys:String x:Key="Changelog_NoEntries">Записей в списке изменений не найдено.</sys:String>
+    <sys:String x:Key="Changelog_LoadErrorConn">Не удалось загрузить список изменений. Проверьте подключение к интернету.</sys:String>
+    <sys:String x:Key="Changelog_ChangesSinceOne">Изменений с v{1}: {0}</sys:String>
+    <sys:String x:Key="Changelog_ChangesSinceMany">Изменений с v{1}: {0}</sys:String>
+
+    <!-- Info window -->
+    <sys:String x:Key="Info_Title">О ClickyKeys</sys:String>
+    <sys:String x:Key="Info_Tagline">Счётчик нажатий и кликов для геймеров и гиков</sys:String>
+    <sys:String x:Key="Info_Features">Возможности</sys:String>
+    <sys:String x:Key="Info_Feature1">• Считает каждое важное для вас нажатие клавиши и щелчок мыши — в реальном времени.</sys:String>
+    <sys:String x:Key="Info_Feature2">• Дайте клавишам настоящие имена: Прыжок, Перезарядка, Умение 1 — как вам удобно.</sys:String>
+    <sys:String x:Key="Info_Feature3">• Настройте оверлей под себя: размер сетки и панелей, цвета, шрифты и даже кнопки геймпада.</sys:String>
+    <sys:String x:Key="Info_Privacy">Конфиденциальность и открытый код</sys:String>
+    <sys:String x:Key="Info_PrivacyText1">Ваши нажатия и щелчки считаются прямо на вашем ПК и никогда его не покидают. Если вы хотите помочь развитию ClickyKeys, можно включить анонимную статистику: «Базовая» (анонимный идентификатор, версия приложения, канал распространения, версия ОС, язык интерфейса и два накопительных значения — общее число вводов и время работы) или «Полная» (всё это плюс то, как настроены и используются функции). Она выключена, пока вы сами её не включите, и её можно отключить в любой момент в разделе «Настройки → Сбор данных».</sys:String>
+    <sys:String x:Key="Info_PrivacyText2">Весь исходный код открыт — загляните внутрь, поучитесь или отправьте pull request.</sys:String>
+    <sys:String x:Key="Info_Credits">Авторы и благодарности</sys:String>
+    <sys:String x:Key="Info_CreditsText1">ClickyKeys — хобби-проект одного человека, который живёт благодаря тем, кому просто нравится смотреть, как растут цифры.</sys:String>
+    <sys:String x:Key="Info_CreditsText2">Приятных кликов — и спасибо, что вы здесь.</sys:String>
+    <sys:String x:Key="Info_Links">Ссылки</sys:String>
+    <sys:String x:Key="Info_WebsiteLabel">Сайт: </sys:String>
+    <sys:String x:Key="Info_GitHubLabel">GitHub: </sys:String>
+    <sys:String x:Key="Info_PrivacyPolicyLabel">Политика конфиденциальности: </sys:String>
+    <sys:String x:Key="Info_Contact">Контакты</sys:String>
+    <sys:String x:Key="Info_ContactText1">Общие вопросы: </sys:String>
+    <sys:String x:Key="Info_CopyEmail">Копировать</sys:String>
+    <sys:String x:Key="Info_EmailCopied">Скопировано!</sys:String>
+    <sys:String x:Key="Info_ContactText2">Нашли ошибку или придумали новую функцию? Создайте issue на GitHub или напишите на contact@hobbyclickies.com</sys:String>
+    <sys:String x:Key="Info_ShowTutorial">Показать обучение</sys:String>
+
+    <!-- Main window toolbar -->
+    <sys:String x:Key="Main_Appearance">Внешний вид</sys:String>
+    <sys:String x:Key="Main_Display">Отображение</sys:String>
+    <sys:String x:Key="Main_Reset">Сброс</sys:String>
+    <sys:String x:Key="Main_Stats">Статистика</sys:String>
+    <sys:String x:Key="Main_More">Ещё</sys:String>
+    <sys:String x:Key="Main_Transparent">Прозрачный</sys:String>
+    <sys:String x:Key="Main_Mode">режим</sys:String>
+    <sys:String x:Key="Main_HideToolbar">Скрыть панель</sys:String>
+    <sys:String x:Key="Main_AlwaysOnTop">Поверх окон</sys:String>
+    <sys:String x:Key="Main_ClickThrough">Сквозные клики</sys:String>
+    <sys:String x:Key="Main_On">Вкл.</sys:String>
+    <sys:String x:Key="Main_Off">Выкл.</sys:String>
+    <sys:String x:Key="Main_Info">Инфо</sys:String>
+    <sys:String x:Key="Main_Settings">Настройки</sys:String>
+    <sys:String x:Key="Main_UpdateAvailable">Доступна новая версия ClickyKeys.</sys:String>
+    <sys:String x:Key="Main_OpenDownload">Открыть страницу загрузки</sys:String>
+    <sys:String x:Key="Main_RemindNextTime">Напомнить в следующий раз</sys:String>
+    <sys:String x:Key="Main_BuyMeACoffee">Buy Me a Coffee</sys:String>
+    <sys:String x:Key="Main_NoInternet">Не удаётся подключиться к серверу. Повторите попытку позже.</sys:String>
+    <sys:String x:Key="Main_ErrorPrefix">Ошибка: {0}</sys:String>
+
+    <!-- SetLoader window -->
+    <sys:String x:Key="SetLoader_Title">Загрузить профиль</sys:String>
+    <sys:String x:Key="SetLoader_SelectProfile">Выберите профиль настроек</sys:String>
+    <sys:String x:Key="SetLoader_ConfirmDelete">Подтвердите удаление профиля</sys:String>
+    <sys:String x:Key="PanelLoader_Title">Загрузить профиль панелей</sys:String>
+
+    <!-- Settings window -->
+    <sys:String x:Key="Settings_Title">Настройки ClickyKeys</sys:String>
+    <sys:String x:Key="Settings_Header">Настройки</sys:String>
+    <sys:String x:Key="Settings_Subtitle">Настройка ClickyKeys</sys:String>
+    <sys:String x:Key="Settings_DataCollection">Сбор данных</sys:String>
+    <sys:String x:Key="Settings_LocalDataCollection">Локальный сбор данных</sys:String>
+    <sys:String x:Key="Settings_TelemetryHeader">Телеметрия</sys:String>
+    <sys:String x:Key="Settings_CollectUptime">Записывать время работы приложения</sys:String>
+    <sys:String x:Key="Settings_CollectKeyStats">Записывать статистику нажатий</sys:String>
+    <sys:String x:Key="Settings_CollectTelemetry">Анонимная статистика использования</sys:String>
+    <sys:String x:Key="Settings_TelemetryAssurance">ClickyKeys — не кейлоггер: ни один из этих вариантов никогда не записывает то, что вы печатаете, ваши пароли или какие клавиши вы нажимаете и где щёлкаете. Ваша безопасность важна для этого проекта — исходный код полностью открыт, так что не обязательно верить нам на слово:</sys:String>
+    <sys:String x:Key="Settings_TelemetryDescHeader">Описание режимов сбора статистики</sys:String>
+    <sys:String x:Key="Settings_TelemetryDescNone">Нет — ничего не отправляется.</sys:String>
+    <sys:String x:Key="Settings_TelemetryDescBasic">Базовый — отправляет случайный идентификатор, версию приложения, версию ОС, язык интерфейса, а также общее число нажатий и общее время работы.</sys:String>
+    <sys:String x:Key="Settings_TelemetryDescFull">Полный — дополнительно отправляет, как настроены и используются функции (раскладка панелей, режимы отображения, настройки, суммарные счётчики), но никогда — нажатия клавиш, щелчки мыши, подписи панелей или то, что вы печатаете.</sys:String>
+    <sys:String x:Key="Settings_TelemetryFull">Полный</sys:String>
+    <sys:String x:Key="Settings_TelemetryBasic">Базовый</sys:String>
+    <sys:String x:Key="Settings_TelemetryNone">Нет</sys:String>
+    <sys:String x:Key="Settings_Usage">Использование</sys:String>
+    <sys:String x:Key="Settings_LaunchOnStartup">Запускать вместе с системой</sys:String>
+    <sys:String x:Key="Settings_StartMinimized">Запускать свёрнутым</sys:String>
+    <sys:String x:Key="Settings_Language">Язык</sys:String>
+    <sys:String x:Key="Settings_AutostartError">Не удалось изменить параметр автозапуска Windows. Возможно, это блокирует защитное ПО или политика учётной записи.</sys:String>
+    <sys:String x:Key="Settings_Shortcuts">Горячие клавиши</sys:String>
+    <sys:String x:Key="Settings_ResetShortcut">Сбросить счётчики</sys:String>
+    <sys:String x:Key="Settings_ToggleToolbarShortcut">Скрыть / показать панель инструментов</sys:String>
+    <sys:String x:Key="Settings_PressKey">Нажмите клавишу…</sys:String>
+    <sys:String x:Key="Settings_ShortcutConflict">Эта клавиша уже назначена другому сочетанию.</sys:String>
+    <sys:String x:Key="Settings_Gamepad">Геймпад</sys:String>
+    <sys:String x:Key="Settings_TriggerThreshold">Порог нажатия LT/RT:</sys:String>
+
+    <!-- Splash window -->
+    <sys:String x:Key="Splash_Starting">Запуск…</sys:String>
+    <sys:String x:Key="Splash_StartingKeyStats">Запуск службы статистики нажатий…</sys:String>
+
+    <!-- Stats window -->
+    <sys:String x:Key="Stats_Title">Статистика ClickyKeys</sys:String>
+    <sys:String x:Key="Stats_Header">Статистика</sys:String>
+    <sys:String x:Key="Stats_Subtitle">Суммарные счётчики с первого запуска</sys:String>
+    <sys:String x:Key="Stats_Uptime">Время работы</sys:String>
+    <sys:String x:Key="Stats_UptimeOff">Учёт времени работы выключен. Его можно снова включить в разделе «Настройки → Сбор данных».</sys:String>
+    <sys:String x:Key="Stats_CollectionOff">Сбор статистики выключен</sys:String>
+    <sys:String x:Key="Stats_CollectionOffBody">Статистика нажатий сейчас не записывается. Сбор можно снова включить в разделе «Настройки → Сбор данных».</sys:String>
+    <sys:String x:Key="Stats_Totals">Итоги</sys:String>
+    <sys:String x:Key="Stats_TotalMouseClicks">Всего щелчков мыши</sys:String>
+    <sys:String x:Key="Stats_TotalKeyPresses">Всего нажатий клавиш</sys:String>
+    <sys:String x:Key="Stats_TotalWheelTicks">Всего шагов колеса</sys:String>
+    <sys:String x:Key="Stats_TotalGamepadPresses">Всего нажатий на геймпаде</sys:String>
+    <sys:String x:Key="Stats_Combined">Всего</sys:String>
+    <sys:String x:Key="Stats_Keys">Клавиши</sys:String>
+    <sys:String x:Key="Stats_NoKeys">Нажатий клавиш пока нет.</sys:String>
+    <sys:String x:Key="Stats_MouseButtons">Кнопки мыши</sys:String>
+    <sys:String x:Key="Stats_NoMouse">Щелчков мыши пока нет.</sys:String>
+    <sys:String x:Key="Stats_MouseWheel">Колесо мыши</sys:String>
+    <sys:String x:Key="Stats_NoWheel">Прокрутки колесом пока нет.</sys:String>
+    <sys:String x:Key="Stats_Gamepad">Геймпад</sys:String>
+    <sys:String x:Key="Stats_NoGamepad">Нажатий на геймпаде пока нет.</sys:String>
+    <sys:String x:Key="Stats_KeyStatsDisabled">Сбор статистики нажатий отключён.</sys:String>
+    <sys:String x:Key="Stats_NoData">Данных пока нет.</sys:String>
+    <sys:String x:Key="Stats_LastUpdated">Последнее обновление: {0}</sys:String>
+
+    <!-- Tutorial window -->
+    <sys:String x:Key="Tutorial_Title">Обучение ClickyKeys</sys:String>
+    <sys:String x:Key="Tutorial_Skip">Пропустить</sys:String>
+    <sys:String x:Key="Tutorial_SkipStep">Пропустить шаг</sys:String>
+    <sys:String x:Key="Tutorial_ActionDone">✓ Готово — можно продолжать</sys:String>
+    <sys:String x:Key="Tutorial_Back">◀ Назад</sys:String>
+    <sys:String x:Key="Tutorial_Next">Далее ▶</sys:String>
+    <sys:String x:Key="Tutorial_Finish">Готово</sys:String>
+    <sys:String x:Key="Tutorial_StepFormat">{0} / {1}</sys:String>
+
+    <sys:String x:Key="Tutorial_S1_Title">Добро пожаловать в ClickyKeys!</sys:String>
+    <sys:String x:Key="Tutorial_S1_Body">Давайте пройдём короткое обучение.\nВы можете пользоваться приложением в любой момент — нажмите «Далее», чтобы продолжить.</sys:String>
+    <sys:String x:Key="Tutorial_UpdateIntro_Title">ClickyKeys обновлён</sys:String>
+    <sys:String x:Key="Tutorial_UpdateIntro_Body">В этой версии изменилась работа некоторых функций, поэтому стоит пройти обучение ещё раз.\nВы можете пользоваться приложением в любой момент — нажмите «Далее», чтобы продолжить.</sys:String>
+    <sys:String x:Key="Tutorial_S2_Title">Панели</sys:String>
+    <sys:String x:Key="Tutorial_S2_Body">Это ваши панели — главная функция ClickyKeys.\nКаждая панель считает нажатия назначенной ей клавиши.</sys:String>
+    <sys:String x:Key="Tutorial_S3_Title">Редактирование панели</sys:String>
+    <sys:String x:Key="Tutorial_S3_Body">Щёлкните левой кнопкой по любой панели, чтобы открыть редактор и назначить ей клавишу.</sys:String>
+    <sys:String x:Key="Tutorial_S3_Hint">👆 Щёлкните по панели, чтобы попробовать</sys:String>
+    <sys:String x:Key="Tutorial_S4_Title">Описание и клавиша</sys:String>
+    <sys:String x:Key="Tutorial_S4_Body">Введите название в поле «Описание».\nЗатем нажмите «Ввод» и нажмите клавишу, которую хотите отслеживать.</sys:String>
+    <sys:String x:Key="Tutorial_S5_Title">Сохранение изменений</sys:String>
+    <sys:String x:Key="Tutorial_S5_Body">Подтвердите изменения зелёной кнопкой ✔ или отмените их красной ✖.</sys:String>
+    <sys:String x:Key="Tutorial_S6_Title">Внешний вид</sys:String>
+    <sys:String x:Key="Tutorial_S6_Body">Откройте вкладку «Внешний вид», чтобы настроить цвета, размер сетки, размер панелей, шрифты и многое другое.</sys:String>
+    <sys:String x:Key="Tutorial_S6_Hint">👆 Кнопка «Внешний вид»</sys:String>
+    <sys:String x:Key="Tutorial_S7_Title">Применение изменений</sys:String>
+    <sys:String x:Key="Tutorial_S7_Body">Изменения раскладки (панели и сетка) сохраняются сразу. Изменения стиля сохраняются при нажатии «Сохранить» внизу окна «Внешний вид».\nНесохранённые изменения стиля будут потеряны при закрытии окна «Внешний вид».</sys:String>
+    <sys:String x:Key="Tutorial_S8_Title">Создание новой раскладки</sys:String>
+    <sys:String x:Key="Tutorial_S8_Body">Чтобы сохранить вариант под новым именем, нажмите «Сохранить как» на вкладке «Раскладка» или «Стиль», введите имя и нажмите «Сохранить».\nСохранённые профили загружаются кнопкой «Загрузить» рядом.</sys:String>
+    <sys:String x:Key="Tutorial_S9_Title">Сброс</sys:String>
+    <sys:String x:Key="Tutorial_S9_Body">Кнопка «Сброс» {0} обнуляет счётчики всех панелей, не меняя их настройки и раскладку.</sys:String>
+    <sys:String x:Key="Tutorial_S9_Hint">👆 Кнопка «Сброс»</sys:String>
+    <sys:String x:Key="Tutorial_S10_Title">Отображение</sys:String>
+    <sys:String x:Key="Tutorial_S10_Body">Наведите курсор на вкладку «Отображение», чтобы увидеть параметры оверлея. Давайте попробуем каждый из них.</sys:String>
+    <sys:String x:Key="Tutorial_S10_Hint">👆 Наведите курсор на «Отображение»</sys:String>
+    <sys:String x:Key="Tutorial_S11_Title">Скрыть панель</sys:String>
+    <sys:String x:Key="Tutorial_S11_Body">«Скрыть панель» {0} сворачивает панель инструментов, оставляя на экране только панели. Попробуйте прямо сейчас — нажмите {0} на клавиатуре, чтобы вернуть панель инструментов.</sys:String>
+    <sys:String x:Key="Tutorial_S11_Hint">👆 Переключите «Скрыть панель»</sys:String>
+    <sys:String x:Key="Tutorial_S12_Title">Прозрачный режим</sys:String>
+    <sys:String x:Key="Tutorial_S12_Body">Прозрачный режим превращает панели в плавающий оверлей для стримов или игр. Перетаскивайте его за любую панель, а непрозрачность настраивайте в разделе «Внешний вид ▸ Параметры прозрачного режима». Включите, чтобы попробовать. Перетаскивание работает только при выключенных сквозных кликах.</sys:String>
+    <sys:String x:Key="Tutorial_S12_Hint">👆 Включите прозрачный режим</sys:String>
+    <sys:String x:Key="Tutorial_S13_Title">Поверх окон и сквозные клики</sys:String>
+    <sys:String x:Key="Tutorial_S13_Body">На вкладке «Отображение» есть ещё два переключателя оверлея: «Поверх окон» держит окно над другими приложениями, а «Сквозные клики» пропускают щелчки мыши к тому, что находится под окном, — идеально во время игры. «Поверх окон» не действует поверх программ, работающих в полноэкранном режиме.</sys:String>
+    <sys:String x:Key="Tutorial_S14_Title">Статистика</sys:String>
+    <sys:String x:Key="Tutorial_S14_Body">Вкладка «Статистика» показывает, сколько всего клавиш вы нажали.\nВаши данные хранятся только на вашем локальном диске.</sys:String>
+    <sys:String x:Key="Tutorial_S14_Hint">👆 Кнопка «Статистика»</sys:String>
+    <sys:String x:Key="Tutorial_S15_Title">Ещё</sys:String>
+    <sys:String x:Key="Tutorial_S15_Body">Наведите курсор на вкладку «Ещё», чтобы открыть вкладку «Инфо» и окно «Настройки».</sys:String>
+    <sys:String x:Key="Tutorial_S15_Hint">👆 Наведите курсор на «Ещё»</sys:String>
+    <sys:String x:Key="Tutorial_S16_Title">Настройки</sys:String>
+    <sys:String x:Key="Tutorial_S16_Body">В окне «Настройки» можно настроить приложение: сбор данных о времени работы и нажатиях, запуск вместе с системой, запуск в свёрнутом виде и язык интерфейса.</sys:String>
+    <sys:String x:Key="Tutorial_S16_Hint">👆 Ещё ▸ Настройки</sys:String>
+    <sys:String x:Key="Tutorial_S17_Title">Инфо</sys:String>
+    <sys:String x:Key="Tutorial_S17_Body">На вкладке «Инфо» можно узнать больше о проекте ClickyKeys или снова пройти это обучение.</sys:String>
+    <sys:String x:Key="Tutorial_S17_Hint">👆 Ещё ▸ Инфо</sys:String>
+    <sys:String x:Key="Tutorial_S18_Title">Вот и всё!</sys:String>
+    <sys:String x:Key="Tutorial_S18_Body">Приятного использования ClickyKeys! 🎉</sys:String>
+
+
+    <!-- Messages / Inbox -->
+    <sys:String x:Key="Main_Messages">Сообщения</sys:String>
+    <sys:String x:Key="Inbox_Title">Сообщения</sys:String>
+    <sys:String x:Key="Inbox_Header">Сообщения</sys:String>
+    <sys:String x:Key="Inbox_Empty">Сообщений пока нет.</sys:String>
+    <sys:String x:Key="Inbox_CountOne">Сообщений: {0}</sys:String>
+    <sys:String x:Key="Inbox_CountMany">Сообщений: {0}</sys:String>
+    <sys:String x:Key="Inbox_Read">Показано</sys:String>
+    <sys:String x:Key="Inbox_Delete">Удалить</sys:String>
+
+    <!-- Template gallery -->
+    <sys:String x:Key="Main_Templates">Шаблоны</sys:String>
+    <sys:String x:Key="Templates_Title">Выберите начальную раскладку</sys:String>
+    <sys:String x:Key="Templates_Subtitle">Выберите готовый набор панелей. Любую панель можно изменить позже — щёлкните по ней и нажмите клавишу, которую хотите считать.</sys:String>
+    <sys:String x:Key="Templates_Apply">Использовать шаблон</sys:String>
+    <sys:String x:Key="Templates_Skip">Не сейчас</sys:String>
+    <sys:String x:Key="Templates_Hint">Ваши текущие профили сохранятся — их можно снова загрузить в окне «Внешний вид».</sys:String>
+    <sys:String x:Key="Templates_NewBadge">1 ГОД</sys:String>
+    <sys:String x:Key="Templates_CloseAppearanceFirst">Закройте окно «Внешний вид», прежде чем применять шаблон.</sys:String>
+    <sys:String x:Key="Templates_Anniversary_Name">ClickyKeys исполнился год</sys:String>
+    <sys:String x:Key="Templates_Anniversary_Desc">Наша юбилейная тема: золото на тёмно-синем, с WASD, пробелом, Shift и обеими кнопками мыши.</sys:String>
+    <sys:String x:Key="Templates_Shooter_Name">Шутер</sys:String>
+    <sys:String x:Key="Templates_Shooter_Desc">Движение, прыжок, перезарядка, выстрел и прицеливание.</sys:String>
+    <sys:String x:Key="Templates_Moba_Name">MOBA</sys:String>
+    <sys:String x:Key="Templates_Moba_Desc">Умения Q W E R, заклинания D F и щелчки мыши.</sys:String>
+    <sys:String x:Key="Templates_Rhythm_Name">Ритм</sys:String>
+    <sys:String x:Key="Templates_Rhythm_Desc">Четыре дорожки на D F J K.</sys:String>
+    <sys:String x:Key="Templates_Mouse_Name">Мышь</sys:String>
+    <sys:String x:Key="Templates_Mouse_Desc">Левая, правая и средняя кнопки, а также прокрутка вверх и вниз.</sys:String>
+    <sys:String x:Key="Templates_Gamepad_Name">Геймпад</sys:String>
+    <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, бамперы и триггеры на любом контроллере.</sys:String>
+    <sys:String x:Key="Templates_Classic_Name">Классика</sys:String>
+    <sys:String x:Key="Templates_Classic_Desc">Исходная раскладка W S A D.</sys:String>
+
+    <!-- Appearance tabs + profile picker -->
+    <sys:String x:Key="Appearance_TabLayout">Раскладка</sys:String>
+    <sys:String x:Key="Appearance_TabStyle">Стиль</sys:String>
+    <sys:String x:Key="Appearance_StyleProfile">Профиль стиля</sys:String>
+    <sys:String x:Key="Appearance_StyleProfileDesc">Цвета, шрифты, размер панелей и непрозрачность. Загрузите сохранённый стиль или сохраните текущий как новый профиль.</sys:String>
+    <sys:String x:Key="Appearance_LayoutAutoSave">Изменения на этой вкладке (панели и сетка) сразу сохраняются в профиль панелей.</sys:String>
+    <sys:String x:Key="Appearance_PanelSize">Размер панелей</sys:String>
+    <sys:String x:Key="Appearance_PanelSizeDesc">Задайте ширину и высоту каждой панели.</sys:String>
+    <sys:String x:Key="ProfileLoader_StyleTitle">Загрузить профиль стиля</sys:String>
+    <sys:String x:Key="ProfileLoader_LayoutTitle">Загрузить профиль панелей</sys:String>
+    <sys:String x:Key="ProfileLoader_Subtitle">Щёлкните по профилю для предпросмотра, затем нажмите «Загрузить», чтобы оставить его.</sys:String>
+    <sys:String x:Key="ProfileLoader_Active">(активный)</sys:String>
+
+    <!-- Year in review + milestone badges -->
+    <sys:String x:Key="Year_WindowTitle">Ваш год с ClickyKeys</sys:String>
+    <sys:String x:Key="Year_Title">Мой год с ClickyKeys</sys:String>
+    <sys:String x:Key="Year_Since">С {0} · дней с ClickyKeys: {1}</sys:String>
+    <sys:String x:Key="Year_TotalLabel">щелчков и нажатий</sys:String>
+    <sys:String x:Key="Year_Keys">клавиши</sys:String>
+    <sys:String x:Key="Year_Clicks">щелчки</sys:String>
+    <sys:String x:Key="Year_Wheel">колесо</sys:String>
+    <sys:String x:Key="Year_Gamepad">геймпад</sys:String>
+    <sys:String x:Key="Year_Uptime">с запущенным ClickyKeys</sys:String>
+    <sys:String x:Key="Year_Pace">вводов в час</sys:String>
+    <sys:String x:Key="Year_Hours">{0} ч</sys:String>
+    <sys:String x:Key="Year_Minutes">{0} мин</sys:String>
+    <sys:String x:Key="Year_TopKeys">Самые нажимаемые клавиши</sys:String>
+    <sys:String x:Key="Year_Badges">Значки: {0} из {1}</sys:String>
+    <sys:String x:Key="Year_ShowTopKeys">Показывать самые нажимаемые клавиши</sys:String>
+    <sys:String x:Key="Year_SaveImage">Сохранить изображение</sys:String>
+    <sys:String x:Key="Year_CopyImage">Копировать изображение</sys:String>
+    <sys:String x:Key="Year_FileName">ClickyKeys - мой год</sys:String>
+    <sys:String x:Key="Year_Saved">Сохранено: {0}</sys:String>
+    <sys:String x:Key="Year_SaveFailed">Не удалось создать изображение.</sys:String>
+    <sys:String x:Key="Year_Copied">Изображение скопировано в буфер обмена.</sys:String>
+    <sys:String x:Key="Year_CollectionOff">Сбор статистики нажатий выключен, поэтому цифры могут быть неполными.</sys:String>
+    <sys:String x:Key="Stats_YearButton">Ваш год</sys:String>
+    <sys:String x:Key="Stats_BadgesHint">Зарабатываются по вашей локальной статистике. Наведите курсор на значок, чтобы увидеть условие.</sys:String>
+    <sys:String x:Key="Stats_Badges">Значки ({0}/{1})</sys:String>
+    <sys:String x:Key="Milestone_New">НОВЫЙ</sys:String>
+    <sys:String x:Key="Milestone_FirstYear_Name">Первый год</sys:String>
+    <sys:String x:Key="Milestone_FirstYear_Desc">Вы с ClickyKeys с первого года. Спасибо!</sys:String>
+    <sys:String x:Key="Milestone_Inputs1k_Name">Первая тысяча</sys:String>
+    <sys:String x:Key="Milestone_Inputs100k_Name">Разогрет</sys:String>
+    <sys:String x:Key="Milestone_Inputs1m_Name">Миллионер</sys:String>
+    <sys:String x:Key="Milestone_Inputs10m_Name">Легенда</sys:String>
+    <sys:String x:Key="Milestone_Inputs_Desc">Всего щелчков и нажатий: {0}</sys:String>
+    <sys:String x:Key="Milestone_Uptime10h_Name">Завсегдатай</sys:String>
+    <sys:String x:Key="Milestone_Uptime100h_Name">Марафон</sys:String>
+    <sys:String x:Key="Milestone_Uptime_Desc">Часов с запущенным ClickyKeys: {0}</sys:String>
+    <sys:String x:Key="Milestone_Wheel10k_Name">Мастер прокрутки</sys:String>
+    <sys:String x:Key="Milestone_Wheel_Desc">Шагов колеса мыши: {0}</sys:String>
+    <sys:String x:Key="Milestone_Gamepad1k_Name">Профи геймпада</sys:String>
+    <sys:String x:Key="Milestone_Gamepad_Desc">Нажатий на геймпаде: {0}</sys:String>
+    <sys:String x:Key="Milestone_Days365_Name">Ветеран</sys:String>
+    <sys:String x:Key="Milestone_Days_Desc">Дней с ClickyKeys: {0}</sys:String>
+</ResourceDictionary>

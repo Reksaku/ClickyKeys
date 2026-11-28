@@ -1,0 +1,352 @@
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <!-- ============================================================
+         Turkish (tr) UI strings for ClickyKeys.
+         Keys are shared by every language file; see Strings.en.xaml.
+         "ClickyKeys" is a product name and is left untranslated.
+         ============================================================ -->
+
+    <!-- Common -->
+    <sys:String x:Key="Common_Close">Kapat</sys:String>
+    <sys:String x:Key="Common_Set">Ayarla</sys:String>
+    <sys:String x:Key="Common_Load">Yükle</sys:String>
+    <sys:String x:Key="Common_Save">Kaydet</sys:String>
+    <sys:String x:Key="Common_SaveAs">Farklı kaydet</sys:String>
+    <sys:String x:Key="Common_Exit">Çık</sys:String>
+    <sys:String x:Key="Common_Input">Giriş</sys:String>
+    <sys:String x:Key="Common_Description">Açıklama</sys:String>
+    <sys:String x:Key="Common_Cancel">İptal</sys:String>
+
+    <!-- Already-running toast -->
+    <sys:String x:Key="Toast_AlreadyRunning">Uygulama zaten çalışıyor.</sys:String>
+
+    <!-- Consent dialog -->
+    <sys:String x:Key="Consent_Title">ClickyKeys'i geliştirmeye yardım eder misiniz?</sys:String>
+    <sys:String x:Key="Consent_Header">ClickyKeys'i geliştirmeye yardım eder misiniz?</sys:String>
+    <sys:String x:Key="Consent_Body">ClickyKeys'in nasıl kullanıldığını anlamak ve sırada ne geliştireceğimize karar vermek için anonim kullanım istatistikleri toplamak istiyoruz. Bu tamamen isteğe bağlıdır, uygulamanın çalışmasını asla etkilemez ve seçiminizi istediğiniz zaman değiştirebilirsiniz.</sys:String>
+    <sys:String x:Key="Consent_KeyloggerAssurance">ClickyKeys bir tuş kaydedici değildir. Aşağıda hangi seçeneği seçerseniz seçin — Tam bile olsa — yazdıklarınızı, parolalarınızı, pano içeriğini ya da tam olarak hangi tuşlara bastığınızı veya nereye tıkladığınızı asla kaydetmez. Güvenliğiniz bu proje için önemlidir ve kaynak kodu tamamen açıktır; sözümüze güvenmek zorunda kalmadan bunu siz (veya herkes) kontrol edebilirsiniz. GitHub'da görün:</sys:String>
+    <sys:String x:Key="Consent_FullTitle">Tam — kullanım ve özellik istatistikleri</sys:String>
+    <sys:String x:Key="Consent_FullBody">Temel'deki her şey, artı özelliklerin nasıl yapılandırıldığı ve kullanıldığı: panel düzeni ve ızgara boyutu, hangi görüntü modlarının açık olduğu (saydam, gökkuşağı arka plan), renklerin/yazı tiplerinin/kısayolların özelleştirilip özelleştirilmediği, oyun kumandası ayarları ve toplam tuş/fare/çalışma süresi sayıları. Panel etiketleriniz, tam renkler, tam kısayol tuşları veya yazdığınız hiçbir şey asla gönderilmez.</sys:String>
+    <sys:String x:Key="Consent_BasicTitle">Temel — temel kullanım ve anonim kimlik</sys:String>
+    <sys:String x:Key="Consent_BasicBody">Rastgele oluşturulmuş bir kimlik (size veya bilgisayarınıza bağlı değildir), uygulama sürümü, işletim sistemi sürümü, arayüz diliniz, ayrıca toplam tuş basma sayınız ve toplam çalışma süresi.</sys:String>
+    <sys:String x:Key="Consent_NoneTitle">Hiçbiri — hiçbir şey toplama</sys:String>
+    <sys:String x:Key="Consent_NoneBody">Hiçbir sunucuya hiçbir şey gönderilmez. Fikrinizi değiştirirseniz istatistikleri daha sonra Ayarlar → Veri toplama bölümünden açabilirsiniz.</sys:String>
+    <sys:String x:Key="Consent_Footnote">Seçiminizi istediğiniz zaman Ayarlar → Veri toplama bölümünden değiştirebilirsiniz.</sys:String>
+    <sys:String x:Key="Consent_PrivacyPolicyLink">Gizlilik politikasının tamamını okuyun</sys:String>
+
+    <!-- Appearance window -->
+    <sys:String x:Key="Appearance_Title">Görünüm</sys:String>
+    <sys:String x:Key="Appearance_Profile">Profil:</sys:String>
+    <sys:String x:Key="Appearance_GridRows">Izgara satırları</sys:String>
+    <sys:String x:Key="Appearance_GridColumns">Izgara sütunları</sys:String>
+    <sys:String x:Key="Appearance_PanelWidth">Panel genişliği</sys:String>
+    <sys:String x:Key="Appearance_PanelHeight">Panel yüksekliği</sys:String>
+    <sys:String x:Key="Appearance_WindowOpacity">Katman opaklığı</sys:String>
+    <sys:String x:Key="Appearance_BackgroundOpacity">Arka plan opaklığı</sys:String>
+    <sys:String x:Key="Appearance_TransparentOptions">Saydam mod seçenekleri</sys:String>
+    <sys:String x:Key="Appearance_TransparentOptionsDesc">Katman olarak kullanıldığında panel penceresinin opaklığı.</sys:String>
+    <sys:String x:Key="Appearance_PanelOpacity">Panel opaklığı</sys:String>
+    <sys:String x:Key="Appearance_GridSize">Izgara boyutu</sys:String>
+    <sys:String x:Key="Appearance_Colors">Renkler</sys:String>
+    <sys:String x:Key="Appearance_BackgroundColor">Arka plan rengi</sys:String>
+    <sys:String x:Key="Appearance_PanelsColor">Panel rengi</sys:String>
+    <sys:String x:Key="Appearance_KeysTextColor">Tuş metni rengi</sys:String>
+    <sys:String x:Key="Appearance_ValuesTextColor">Değer metni rengi</sys:String>
+    <sys:String x:Key="Appearance_ExpandPallet">Paleti genişlet</sys:String>
+    <sys:String x:Key="Appearance_SelectedColor">Seçili renk:</sys:String>
+    <sys:String x:Key="Appearance_SaturationNote">Doygunluğu arka plan rengi paletinden değiştirebilirsiniz</sys:String>
+    <sys:String x:Key="Appearance_Fonts">Yazı tipleri</sys:String>
+    <sys:String x:Key="Appearance_PanelsProfileDesc">Kayıtlı bir panel düzeni yükleyin veya mevcut düzeni yeni bir profil olarak kaydedin.</sys:String>
+    <sys:String x:Key="Appearance_GridSizeDesc">Kaç satır ve sütun panel gösterileceğini seçin.</sys:String>
+    <sys:String x:Key="Appearance_ColorsDesc">Arka planın, panellerin, tuş etiketlerinin ve değerlerin renklerini ayarlayın.</sys:String>
+    <sys:String x:Key="Appearance_FontsDesc">Tuş etiketleri ve sayaç değerleri için kullanılacak yazı tiplerini seçin.</sys:String>
+    <sys:String x:Key="Appearance_RainbowBackgroundDesc">Arka planı gökkuşağı renkleriyle canlandırın.</sys:String>
+    <sys:String x:Key="Appearance_KeysFont">Tuş yazı tipi</sys:String>
+    <sys:String x:Key="Appearance_ValuesFont">Değer yazı tipi</sys:String>
+    <sys:String x:Key="Appearance_RainbowBackground">Gökkuşağı arka plan</sys:String>
+    <sys:String x:Key="Appearance_RainbowBackgroundMode">Gökkuşağı arka plan modu</sys:String>
+    <sys:String x:Key="Appearance_RainbowSpeed">Döngü süresi:</sys:String>
+    <sys:String x:Key="Appearance_SaveAsTitle">Yeni profil olarak kaydet</sys:String>
+    <sys:String x:Key="Appearance_SaveAsPlaceholder">Profil adı</sys:String>
+    <sys:String x:Key="Appearance_SaveAsEmptyError">Lütfen bir profil adı girin.</sys:String>
+    <sys:String x:Key="Appearance_PanelsProfile">Panel profili</sys:String>
+
+    <!-- Changelog window -->
+    <sys:String x:Key="Changelog_Title">ClickyKeys'teki yenilikler</sys:String>
+    <sys:String x:Key="Changelog_Header">Yenilikler</sys:String>
+    <sys:String x:Key="Changelog_Loading">Değişiklik günlüğü yükleniyor…</sys:String>
+    <sys:String x:Key="Changelog_Fetching">Değişiklik günlüğü alınıyor…</sys:String>
+    <sys:String x:Key="Changelog_LoadError">Değişiklik günlüğü yüklenemedi.</sys:String>
+    <sys:String x:Key="Changelog_LoadErrorSubtitle">Değişiklik günlüğü yüklenemedi</sys:String>
+    <sys:String x:Key="Changelog_NoEntries">Değişiklik günlüğü kaydı bulunamadı.</sys:String>
+    <sys:String x:Key="Changelog_LoadErrorConn">Değişiklik günlüğü yüklenemedi. İnternet bağlantınızı kontrol edin.</sys:String>
+    <sys:String x:Key="Changelog_ChangesSinceOne">v{1} sürümünden bu yana {0} değişiklik</sys:String>
+    <sys:String x:Key="Changelog_ChangesSinceMany">v{1} sürümünden bu yana {0} değişiklik</sys:String>
+
+    <!-- Info window -->
+    <sys:String x:Key="Info_Title">ClickyKeys hakkında</sys:String>
+    <sys:String x:Key="Info_Tagline">Oyuncular ve meraklılar için tuş ve tıklama sayacı</sys:String>
+    <sys:String x:Key="Info_Features">Özellikler</sys:String>
+    <sys:String x:Key="Info_Feature1">• Önem verdiğiniz her tuş basışını ve fare tıklamasını anında sayar.</sys:String>
+    <sys:String x:Key="Info_Feature2">• Tuşlarınıza gerçek adlar verin: Zıpla, Şarjör değiştir, Yetenek 1 — size ne mantıklı geliyorsa.</sys:String>
+    <sys:String x:Key="Info_Feature3">• Katmanı kendinize göre yapın: ızgara ve panel boyutu, renkler, yazı tipleri, hatta oyun kumandası düğmeleri.</sys:String>
+    <sys:String x:Key="Info_Privacy">Gizlilik ve açık kaynak</sys:String>
+    <sys:String x:Key="Info_PrivacyText1">Tuş basışlarınız ve tıklamalarınız tam burada, bilgisayarınızda sayılır ve asla dışarı çıkmaz. ClickyKeys'in büyümesine yardım etmek isterseniz anonim kullanım istatistiklerini açabilirsiniz: Temel (anonim kimlik, uygulama sürümü, dağıtım kanalı, işletim sistemi sürümü, arayüz dili ve iki toplam değer: genel giriş sayısı ve çalışma süresi) veya Tam (bunların hepsi artı özelliklerin nasıl yapılandırıldığı ve kullanıldığı). Siz açmadıkça kapalı kalır ve istediğiniz zaman Ayarlar → Veri toplama bölümünden geri kapatabilirsiniz.</sys:String>
+    <sys:String x:Key="Info_PrivacyText2">Kaynak kodun tamamı açıktır — içine göz atın, ondan öğrenin veya bir pull request gönderin.</sys:String>
+    <sys:String x:Key="Info_Credits">Emeği geçenler ve teşekkürler</sys:String>
+    <sys:String x:Key="Info_CreditsText1">ClickyKeys tek kişilik bir hobi projesidir ve sayıların yükselişini izlemekten keyif alan insanlar sayesinde yaşamaya devam ediyor.</sys:String>
+    <sys:String x:Key="Info_CreditsText2">İyi tıklamalar — ve burada olduğunuz için teşekkürler.</sys:String>
+    <sys:String x:Key="Info_Links">Bağlantılar</sys:String>
+    <sys:String x:Key="Info_WebsiteLabel">Web sitesi: </sys:String>
+    <sys:String x:Key="Info_GitHubLabel">GitHub: </sys:String>
+    <sys:String x:Key="Info_PrivacyPolicyLabel">Gizlilik politikası: </sys:String>
+    <sys:String x:Key="Info_Contact">İletişim</sys:String>
+    <sys:String x:Key="Info_ContactText1">Genel iletişim: </sys:String>
+    <sys:String x:Key="Info_CopyEmail">Kopyala</sys:String>
+    <sys:String x:Key="Info_EmailCopied">Kopyalandı!</sys:String>
+    <sys:String x:Key="Info_ContactText2">Bir hata mı buldunuz ya da bir özellik mi hayal ediyorsunuz? GitHub'da bir issue açın veya contact@hobbyclickies.com adresine yazın</sys:String>
+    <sys:String x:Key="Info_ShowTutorial">Öğreticiyi göster</sys:String>
+
+    <!-- Main window toolbar -->
+    <sys:String x:Key="Main_Appearance">Görünüm</sys:String>
+    <sys:String x:Key="Main_Display">Ekran</sys:String>
+    <sys:String x:Key="Main_Reset">Sıfırla</sys:String>
+    <sys:String x:Key="Main_Stats">İstatistik</sys:String>
+    <sys:String x:Key="Main_More">Daha fazla</sys:String>
+    <sys:String x:Key="Main_Transparent">Saydam</sys:String>
+    <sys:String x:Key="Main_Mode">mod</sys:String>
+    <sys:String x:Key="Main_HideToolbar">Araç çubuğunu gizle</sys:String>
+    <sys:String x:Key="Main_AlwaysOnTop">Her zaman üstte</sys:String>
+    <sys:String x:Key="Main_ClickThrough">Tıklama geçişi</sys:String>
+    <sys:String x:Key="Main_On">Açık</sys:String>
+    <sys:String x:Key="Main_Off">Kapalı</sys:String>
+    <sys:String x:Key="Main_Info">Bilgi</sys:String>
+    <sys:String x:Key="Main_Settings">Ayarlar</sys:String>
+    <sys:String x:Key="Main_UpdateAvailable">ClickyKeys'in yeni bir sürümü mevcut.</sys:String>
+    <sys:String x:Key="Main_OpenDownload">İndirme sayfasını aç</sys:String>
+    <sys:String x:Key="Main_RemindNextTime">Bir dahaki sefere hatırlat</sys:String>
+    <sys:String x:Key="Main_BuyMeACoffee">Buy Me a Coffee</sys:String>
+    <sys:String x:Key="Main_NoInternet">Sunucuya bağlanılamıyor. Lütfen daha sonra tekrar deneyin.</sys:String>
+    <sys:String x:Key="Main_ErrorPrefix">Hata: {0}</sys:String>
+
+    <!-- SetLoader window -->
+    <sys:String x:Key="SetLoader_Title">Profil yükle</sys:String>
+    <sys:String x:Key="SetLoader_SelectProfile">Ayar profilini seçin</sys:String>
+    <sys:String x:Key="SetLoader_ConfirmDelete">Profil silmeyi onaylayın</sys:String>
+    <sys:String x:Key="PanelLoader_Title">Panel profili yükle</sys:String>
+
+    <!-- Settings window -->
+    <sys:String x:Key="Settings_Title">ClickyKeys Ayarları</sys:String>
+    <sys:String x:Key="Settings_Header">Ayarlar</sys:String>
+    <sys:String x:Key="Settings_Subtitle">ClickyKeys'i yapılandırın</sys:String>
+    <sys:String x:Key="Settings_DataCollection">Veri toplama</sys:String>
+    <sys:String x:Key="Settings_LocalDataCollection">Yerel veri toplama</sys:String>
+    <sys:String x:Key="Settings_TelemetryHeader">Telemetri</sys:String>
+    <sys:String x:Key="Settings_CollectUptime">Uygulama çalışma süresi verilerini topla</sys:String>
+    <sys:String x:Key="Settings_CollectKeyStats">Tuş basma istatistiklerini topla</sys:String>
+    <sys:String x:Key="Settings_CollectTelemetry">Anonim kullanım istatistikleri</sys:String>
+    <sys:String x:Key="Settings_TelemetryAssurance">ClickyKeys bir tuş kaydedici değildir: buradaki hiçbir seçenek yazdıklarınızı, parolalarınızı veya hangi tuşlara bastığınızı/nereye tıkladığınızı kaydetmez. Güvenliğiniz bu proje için önemlidir — kaynak kodu tamamen açıktır, yani sözümüze güvenmek zorunda değilsiniz:</sys:String>
+    <sys:String x:Key="Settings_TelemetryDescHeader">İstatistik toplama modlarının açıklamaları</sys:String>
+    <sys:String x:Key="Settings_TelemetryDescNone">Hiçbiri - hiçbir şey göndermez.</sys:String>
+    <sys:String x:Key="Settings_TelemetryDescBasic">Temel - rastgele bir kimlik, uygulama sürümü, işletim sistemi sürümü, arayüz dili, ayrıca toplam tuş basma sayınızı ve toplam çalışma süresini gönderir.</sys:String>
+    <sys:String x:Key="Settings_TelemetryDescFull">Tam - ek olarak özelliklerin nasıl yapılandırıldığını ve kullanıldığını (panel düzeni, görüntü modları, özelleştirme, toplam sayılar) gönderir — tuş basışlarını, fare tıklamalarını, panel etiketlerini veya yazdığınız hiçbir şeyi asla göndermez.</sys:String>
+    <sys:String x:Key="Settings_TelemetryFull">Tam</sys:String>
+    <sys:String x:Key="Settings_TelemetryBasic">Temel</sys:String>
+    <sys:String x:Key="Settings_TelemetryNone">Hiçbiri</sys:String>
+    <sys:String x:Key="Settings_Usage">Kullanım</sys:String>
+    <sys:String x:Key="Settings_LaunchOnStartup">Sistem başlangıcında çalıştır</sys:String>
+    <sys:String x:Key="Settings_StartMinimized">Simge durumunda başlat</sys:String>
+    <sys:String x:Key="Settings_Language">Dil</sys:String>
+    <sys:String x:Key="Settings_AutostartError">Windows başlangıç ayarı güncellenemedi. Güvenlik yazılımınız veya hesap ilkeniz bunu engelliyor olabilir.</sys:String>
+    <sys:String x:Key="Settings_Shortcuts">Kısayollar</sys:String>
+    <sys:String x:Key="Settings_ResetShortcut">Sayaçları sıfırla</sys:String>
+    <sys:String x:Key="Settings_ToggleToolbarShortcut">Araç çubuğunu gizle / göster</sys:String>
+    <sys:String x:Key="Settings_PressKey">Bir tuşa basın…</sys:String>
+    <sys:String x:Key="Settings_ShortcutConflict">Bu tuş zaten diğer kısayola atanmış.</sys:String>
+    <sys:String x:Key="Settings_Gamepad">Oyun kumandası</sys:String>
+    <sys:String x:Key="Settings_TriggerThreshold">LT/RT basma eşiği:</sys:String>
+
+    <!-- Splash window -->
+    <sys:String x:Key="Splash_Starting">Başlatılıyor…</sys:String>
+    <sys:String x:Key="Splash_StartingKeyStats">Tuş istatistikleri hizmeti başlatılıyor…</sys:String>
+
+    <!-- Stats window -->
+    <sys:String x:Key="Stats_Title">ClickyKeys İstatistikleri</sys:String>
+    <sys:String x:Key="Stats_Header">İstatistikler</sys:String>
+    <sys:String x:Key="Stats_Subtitle">İlk açılıştan bu yana toplam sayaçlar</sys:String>
+    <sys:String x:Key="Stats_Uptime">Çalışma süresi</sys:String>
+    <sys:String x:Key="Stats_UptimeOff">Çalışma süresi takibi kapalı. Ayarlar → Veri toplama bölümünden yeniden açabilirsiniz.</sys:String>
+    <sys:String x:Key="Stats_CollectionOff">İstatistik toplama kapalı</sys:String>
+    <sys:String x:Key="Stats_CollectionOffBody">Tuş basma istatistikleri şu anda kaydedilmiyor. Toplamayı Ayarlar → Veri toplama bölümünden yeniden açabilirsiniz.</sys:String>
+    <sys:String x:Key="Stats_Totals">Toplamlar</sys:String>
+    <sys:String x:Key="Stats_TotalMouseClicks">Toplam fare tıklaması</sys:String>
+    <sys:String x:Key="Stats_TotalKeyPresses">Toplam tuş basışı</sys:String>
+    <sys:String x:Key="Stats_TotalWheelTicks">Toplam tekerlek adımı</sys:String>
+    <sys:String x:Key="Stats_TotalGamepadPresses">Toplam oyun kumandası basışı</sys:String>
+    <sys:String x:Key="Stats_Combined">Genel toplam</sys:String>
+    <sys:String x:Key="Stats_Keys">Tuşlar</sys:String>
+    <sys:String x:Key="Stats_NoKeys">Henüz tuş basışı kaydedilmedi.</sys:String>
+    <sys:String x:Key="Stats_MouseButtons">Fare düğmeleri</sys:String>
+    <sys:String x:Key="Stats_NoMouse">Henüz fare tıklaması kaydedilmedi.</sys:String>
+    <sys:String x:Key="Stats_MouseWheel">Fare tekerleği</sys:String>
+    <sys:String x:Key="Stats_NoWheel">Henüz tekerlek hareketi kaydedilmedi.</sys:String>
+    <sys:String x:Key="Stats_Gamepad">Oyun kumandası</sys:String>
+    <sys:String x:Key="Stats_NoGamepad">Henüz oyun kumandası basışı kaydedilmedi.</sys:String>
+    <sys:String x:Key="Stats_KeyStatsDisabled">Tuş istatistikleri toplama devre dışı.</sys:String>
+    <sys:String x:Key="Stats_NoData">Henüz veri kaydedilmedi.</sys:String>
+    <sys:String x:Key="Stats_LastUpdated">Son güncelleme: {0}</sys:String>
+
+    <!-- Tutorial window -->
+    <sys:String x:Key="Tutorial_Title">ClickyKeys Öğreticisi</sys:String>
+    <sys:String x:Key="Tutorial_Skip">Atla</sys:String>
+    <sys:String x:Key="Tutorial_SkipStep">Adımı atla</sys:String>
+    <sys:String x:Key="Tutorial_ActionDone">✓ Tamam — devam edebilirsiniz</sys:String>
+    <sys:String x:Key="Tutorial_Back">◀ Geri</sys:String>
+    <sys:String x:Key="Tutorial_Next">İleri ▶</sys:String>
+    <sys:String x:Key="Tutorial_Finish">Bitir</sys:String>
+    <sys:String x:Key="Tutorial_StepFormat">{0} / {1}</sys:String>
+
+    <sys:String x:Key="Tutorial_S1_Title">ClickyKeys'e hoş geldiniz!</sys:String>
+    <sys:String x:Key="Tutorial_S1_Body">Size kısa bir öğretici ile yol göstereyim.\nUygulamayı istediğiniz zaman kullanabilirsiniz — devam etmek için İleri'ye tıklayın.</sys:String>
+    <sys:String x:Key="Tutorial_UpdateIntro_Title">ClickyKeys güncellendi</sys:String>
+    <sys:String x:Key="Tutorial_UpdateIntro_Body">Bu sürüm bazı özelliklerin çalışma şeklini değiştiriyor, bu yüzden öğreticiyi yeniden gözden geçirmeye değer.\nUygulamayı istediğiniz zaman kullanabilirsiniz — devam etmek için İleri'ye tıklayın.</sys:String>
+    <sys:String x:Key="Tutorial_S2_Title">Paneller</sys:String>
+    <sys:String x:Key="Tutorial_S2_Body">Bunlar görüntü panelleriniz — ClickyKeys'in ana özelliği.\nHer panel, atanmış tuşa kaç kez basıldığını sayar.</sys:String>
+    <sys:String x:Key="Tutorial_S3_Title">Paneli düzenleme</sys:String>
+    <sys:String x:Key="Tutorial_S3_Body">Düzenleyiciyi açıp bir tuş atamak için herhangi bir panele sol tıklayın.</sys:String>
+    <sys:String x:Key="Tutorial_S3_Hint">👆 Denemek için panele tıklayın</sys:String>
+    <sys:String x:Key="Tutorial_S4_Title">Açıklama ve tuş</sys:String>
+    <sys:String x:Key="Tutorial_S4_Body">Açıklama alanına bir ad yazın.\nArdından Giriş'e tıklayın ve takip etmek istediğiniz tuşa basın.</sys:String>
+    <sys:String x:Key="Tutorial_S5_Title">Değişiklikleri kaydetme</sys:String>
+    <sys:String x:Key="Tutorial_S5_Body">Değişikliklerinizi yeşil ✔ düğmesiyle onaylayın veya kırmızı ✖ ile vazgeçin.</sys:String>
+    <sys:String x:Key="Tutorial_S6_Title">Görünüm</sys:String>
+    <sys:String x:Key="Tutorial_S6_Body">Renkleri, ızgara boyutunu, panel boyutunu, yazı tiplerini ve daha fazlasını özelleştirmek için Görünüm sekmesini açın.</sys:String>
+    <sys:String x:Key="Tutorial_S6_Hint">👆 Görünüm düğmesi</sys:String>
+    <sys:String x:Key="Tutorial_S7_Title">Değişiklikleri uygulama</sys:String>
+    <sys:String x:Key="Tutorial_S7_Body">Düzen değişiklikleri (paneller ve ızgara) hemen kaydedilir. Stil değişiklikleri, Görünüm'ün altındaki Kaydet'e tıkladığınızda kaydedilir.\nKaydedilmemiş stil değişiklikleri Görünüm'ü kapattığınızda silinir.</sys:String>
+    <sys:String x:Key="Tutorial_S8_Title">Yeni düzen oluşturma</sys:String>
+    <sys:String x:Key="Tutorial_S8_Body">Bir sürümü yeni bir adla saklamak için Düzen veya Stil sekmesinde Farklı kaydet'e tıklayın, bir ad girin ve Kaydet'e tıklayın.\nKayıtlı profiller yanındaki Yükle düğmesiyle yüklenebilir.</sys:String>
+    <sys:String x:Key="Tutorial_S9_Title">Sıfırla</sys:String>
+    <sys:String x:Key="Tutorial_S9_Body">Sıfırla düğmesi {0}, panellerin yapılandırmasını veya düzenini değiştirmeden tüm sayaçları temizler.</sys:String>
+    <sys:String x:Key="Tutorial_S9_Hint">👆 Sıfırla düğmesi</sys:String>
+    <sys:String x:Key="Tutorial_S10_Title">Ekran</sys:String>
+    <sys:String x:Key="Tutorial_S10_Body">Katman seçeneklerini görmek için fareyi Ekran sekmesinin üzerine getirin. Her birini deneyelim.</sys:String>
+    <sys:String x:Key="Tutorial_S10_Hint">👆 Fareyi Ekran sekmesinin üzerine getirin</sys:String>
+    <sys:String x:Key="Tutorial_S11_Title">Araç çubuğunu gizle</sys:String>
+    <sys:String x:Key="Tutorial_S11_Body">Araç çubuğunu gizle {0}, araç çubuğunu daraltır ve ekranda yalnızca paneller kalır. Şimdi deneyin — araç çubuğunu geri getirmek için klavyenizde {0} tuşuna basın.</sys:String>
+    <sys:String x:Key="Tutorial_S11_Hint">👆 Araç çubuğunu gizle seçeneğini değiştirin</sys:String>
+    <sys:String x:Key="Tutorial_S12_Title">Saydam mod</sys:String>
+    <sys:String x:Key="Tutorial_S12_Body">Saydam mod, panelleri yayın veya oyun için yüzen bir katmana dönüştürür. Taşımak için herhangi bir panelden sürükleyin, opaklığını Görünüm ▸ Saydam mod seçenekleri bölümünden ayarlayın. Denemek için açın. Sürükleme yalnızca Tıklama geçişi kapalıyken çalışır.</sys:String>
+    <sys:String x:Key="Tutorial_S12_Hint">👆 Saydam modu açın</sys:String>
+    <sys:String x:Key="Tutorial_S13_Title">Her zaman üstte ve Tıklama geçişi</sys:String>
+    <sys:String x:Key="Tutorial_S13_Body">Ekran sekmesinde iki katman anahtarı daha var: Her zaman üstte pencereyi diğer uygulamaların üstünde tutar, Tıklama geçişi ise fare tıklamalarının alttaki öğeye geçmesini sağlar — oyun oynarken ideal. Her zaman üstte, tam ekran modunda çalışan programların üzerinde etkili olmaz.</sys:String>
+    <sys:String x:Key="Tutorial_S14_Title">İstatistik</sys:String>
+    <sys:String x:Key="Tutorial_S14_Body">İstatistik sekmesi toplamda kaç tuşa bastığınızı gösterir.\nVerileriniz yalnızca yerel diskinizde saklanır.</sys:String>
+    <sys:String x:Key="Tutorial_S14_Hint">👆 İstatistik düğmesi</sys:String>
+    <sys:String x:Key="Tutorial_S15_Title">Daha fazla</sys:String>
+    <sys:String x:Key="Tutorial_S15_Body">Bilgi sekmesini ve Ayarlar penceresini görmek için fareyi Daha fazla sekmesinin üzerine getirin.</sys:String>
+    <sys:String x:Key="Tutorial_S15_Hint">👆 Fareyi Daha fazla sekmesinin üzerine getirin</sys:String>
+    <sys:String x:Key="Tutorial_S16_Title">Ayarlar</sys:String>
+    <sys:String x:Key="Tutorial_S16_Body">Ayarlar penceresinden uygulamayı yapılandırabilirsiniz: çalışma süresi ve tuş basma verilerinin toplanması, sistem başlangıcında çalıştırma, simge durumunda başlatma ve arayüz dili.</sys:String>
+    <sys:String x:Key="Tutorial_S16_Hint">👆 Daha fazla ▸ Ayarlar</sys:String>
+    <sys:String x:Key="Tutorial_S17_Title">Bilgi</sys:String>
+    <sys:String x:Key="Tutorial_S17_Body">ClickyKeys projesi hakkında daha fazla bilgi almak veya bu öğreticiyi yeniden izlemek için Bilgi sekmesini ziyaret edin.</sys:String>
+    <sys:String x:Key="Tutorial_S17_Hint">👆 Daha fazla ▸ Bilgi</sys:String>
+    <sys:String x:Key="Tutorial_S18_Title">Hepsi bu kadar!</sys:String>
+    <sys:String x:Key="Tutorial_S18_Body">ClickyKeys'in keyfini çıkarın! 🎉</sys:String>
+
+
+    <!-- Messages / Inbox -->
+    <sys:String x:Key="Main_Messages">Mesajlar</sys:String>
+    <sys:String x:Key="Inbox_Title">Mesajlar</sys:String>
+    <sys:String x:Key="Inbox_Header">Mesajlar</sys:String>
+    <sys:String x:Key="Inbox_Empty">Henüz mesaj yok.</sys:String>
+    <sys:String x:Key="Inbox_CountOne">{0} mesaj</sys:String>
+    <sys:String x:Key="Inbox_CountMany">{0} mesaj</sys:String>
+    <sys:String x:Key="Inbox_Read">Görüntülendi</sys:String>
+    <sys:String x:Key="Inbox_Delete">Sil</sys:String>
+
+    <!-- Template gallery -->
+    <sys:String x:Key="Main_Templates">Şablonlar</sys:String>
+    <sys:String x:Key="Templates_Title">Bir başlangıç düzeni seçin</sys:String>
+    <sys:String x:Key="Templates_Subtitle">Hazır bir panel seti seçin. Herhangi bir paneli daha sonra değiştirebilirsiniz — panele tıklayın ve saymak istediğiniz tuşa basın.</sys:String>
+    <sys:String x:Key="Templates_Apply">Şablonu kullan</sys:String>
+    <sys:String x:Key="Templates_Skip">Şimdi değil</sys:String>
+    <sys:String x:Key="Templates_Hint">Mevcut profilleriniz kayıtlı kalır — istediğiniz zaman Görünüm'den yeniden yükleyebilirsiniz.</sys:String>
+    <sys:String x:Key="Templates_NewBadge">1. YIL</sys:String>
+    <sys:String x:Key="Templates_CloseAppearanceFirst">Şablon uygulamadan önce Görünüm penceresini kapatın.</sys:String>
+    <sys:String x:Key="Templates_Anniversary_Name">ClickyKeys 1 yaşında</sys:String>
+    <sys:String x:Key="Templates_Anniversary_Desc">Yıl dönümü temamız: koyu lacivert üzerinde altın; WASD, Boşluk, Shift ve iki fare düğmesiyle.</sys:String>
+    <sys:String x:Key="Templates_Shooter_Name">Nişancı</sys:String>
+    <sys:String x:Key="Templates_Shooter_Desc">Hareket, zıplama, şarjör değiştirme, ateş etme ve nişan alma.</sys:String>
+    <sys:String x:Key="Templates_Moba_Name">MOBA</sys:String>
+    <sys:String x:Key="Templates_Moba_Desc">Q W E R yetenekleri, D F büyüleri ve fare tıklamaları.</sys:String>
+    <sys:String x:Key="Templates_Rhythm_Name">Ritim</sys:String>
+    <sys:String x:Key="Templates_Rhythm_Desc">D F J K üzerinde dört şerit.</sys:String>
+    <sys:String x:Key="Templates_Mouse_Name">Fare</sys:String>
+    <sys:String x:Key="Templates_Mouse_Desc">Sol, sağ ve orta düğmeler ile yukarı ve aşağı kaydırma.</sys:String>
+    <sys:String x:Key="Templates_Gamepad_Name">Oyun kumandası</sys:String>
+    <sys:String x:Key="Templates_Gamepad_Desc">Herhangi bir kumandada A B X Y, omuz tuşları ve tetikler.</sys:String>
+    <sys:String x:Key="Templates_Classic_Name">Klasik</sys:String>
+    <sys:String x:Key="Templates_Classic_Desc">Orijinal W S A D düzeni.</sys:String>
+
+    <!-- Appearance tabs + profile picker -->
+    <sys:String x:Key="Appearance_TabLayout">Düzen</sys:String>
+    <sys:String x:Key="Appearance_TabStyle">Stil</sys:String>
+    <sys:String x:Key="Appearance_StyleProfile">Stil profili</sys:String>
+    <sys:String x:Key="Appearance_StyleProfileDesc">Renkler, yazı tipleri, panel boyutu ve opaklık. Kayıtlı bir stili yükleyin veya mevcut stili yeni bir profil olarak kaydedin.</sys:String>
+    <sys:String x:Key="Appearance_LayoutAutoSave">Bu sekmedeki değişiklikler (paneller ve ızgara) panel profiline hemen kaydedilir.</sys:String>
+    <sys:String x:Key="Appearance_PanelSize">Panel boyutu</sys:String>
+    <sys:String x:Key="Appearance_PanelSizeDesc">Her panelin genişliğini ve yüksekliğini ayarlayın.</sys:String>
+    <sys:String x:Key="ProfileLoader_StyleTitle">Stil profili yükle</sys:String>
+    <sys:String x:Key="ProfileLoader_LayoutTitle">Panel profili yükle</sys:String>
+    <sys:String x:Key="ProfileLoader_Subtitle">Önizlemek için bir profile tıklayın, saklamak için Yükle'ye basın.</sys:String>
+    <sys:String x:Key="ProfileLoader_Active">(etkin)</sys:String>
+
+    <!-- Year in review + milestone badges -->
+    <sys:String x:Key="Year_WindowTitle">ClickyKeys ile yılınız</sys:String>
+    <sys:String x:Key="Year_Title">ClickyKeys ile yılım</sys:String>
+    <sys:String x:Key="Year_Since">{0} tarihinden beri · ClickyKeys ile {1} gün</sys:String>
+    <sys:String x:Key="Year_TotalLabel">tıklama ve tuş basışı</sys:String>
+    <sys:String x:Key="Year_Keys">tuş</sys:String>
+    <sys:String x:Key="Year_Clicks">tıklama</sys:String>
+    <sys:String x:Key="Year_Wheel">tekerlek</sys:String>
+    <sys:String x:Key="Year_Gamepad">kumanda</sys:String>
+    <sys:String x:Key="Year_Uptime">ClickyKeys açıkken</sys:String>
+    <sys:String x:Key="Year_Pace">saat başına giriş</sys:String>
+    <sys:String x:Key="Year_Hours">{0} sa</sys:String>
+    <sys:String x:Key="Year_Minutes">{0} dk</sys:String>
+    <sys:String x:Key="Year_TopKeys">En çok basılan tuşlar</sys:String>
+    <sys:String x:Key="Year_Badges">Rozetler: {1} rozetten {0}</sys:String>
+    <sys:String x:Key="Year_ShowTopKeys">En çok basılan tuşları göster</sys:String>
+    <sys:String x:Key="Year_SaveImage">Görseli kaydet</sys:String>
+    <sys:String x:Key="Year_CopyImage">Görseli kopyala</sys:String>
+    <sys:String x:Key="Year_FileName">ClickyKeys - yılım</sys:String>
+    <sys:String x:Key="Year_Saved">Kaydedildi: {0}</sys:String>
+    <sys:String x:Key="Year_SaveFailed">Görsel oluşturulamadı.</sys:String>
+    <sys:String x:Key="Year_Copied">Görsel panoya kopyalandı.</sys:String>
+    <sys:String x:Key="Year_CollectionOff">Tuş istatistikleri toplama kapalı, bu yüzden sayılar eksik olabilir.</sys:String>
+    <sys:String x:Key="Stats_YearButton">Yılınız</sys:String>
+    <sys:String x:Key="Stats_BadgesHint">Yerel istatistiklerinizle kazanılır. Gereken koşulu görmek için fareyi bir rozetin üzerine getirin.</sys:String>
+    <sys:String x:Key="Stats_Badges">Rozetler ({0}/{1})</sys:String>
+    <sys:String x:Key="Milestone_New">YENİ</sys:String>
+    <sys:String x:Key="Milestone_FirstYear_Name">İlk yıl</sys:String>
+    <sys:String x:Key="Milestone_FirstYear_Desc">İlk yılından beri ClickyKeys ile birliktesiniz. Teşekkürler!</sys:String>
+    <sys:String x:Key="Milestone_Inputs1k_Name">İlk bin</sys:String>
+    <sys:String x:Key="Milestone_Inputs100k_Name">Isındı</sys:String>
+    <sys:String x:Key="Milestone_Inputs1m_Name">Milyoner</sys:String>
+    <sys:String x:Key="Milestone_Inputs10m_Name">Efsane</sys:String>
+    <sys:String x:Key="Milestone_Inputs_Desc">Toplam {0} tıklama ve tuş basışı</sys:String>
+    <sys:String x:Key="Milestone_Uptime10h_Name">Müdavim</sys:String>
+    <sys:String x:Key="Milestone_Uptime100h_Name">Maraton</sys:String>
+    <sys:String x:Key="Milestone_Uptime_Desc">ClickyKeys açıkken {0} saat</sys:String>
+    <sys:String x:Key="Milestone_Wheel10k_Name">Kaydırma ustası</sys:String>
+    <sys:String x:Key="Milestone_Wheel_Desc">{0} fare tekerleği adımı</sys:String>
+    <sys:String x:Key="Milestone_Gamepad1k_Name">Kumanda ustası</sys:String>
+    <sys:String x:Key="Milestone_Gamepad_Desc">{0} kumanda basışı</sys:String>
+    <sys:String x:Key="Milestone_Days365_Name">Kıdemli</sys:String>
+    <sys:String x:Key="Milestone_Days_Desc">ClickyKeys ile {0} gün</sys:String>
+</ResourceDictionary>

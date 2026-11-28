@@ -1,0 +1,352 @@
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <!-- ============================================================
+         Japanese (ja) UI strings for ClickyKeys.
+         Keys are shared by every language file; see Strings.en.xaml.
+         "ClickyKeys" is a product name and is left untranslated.
+         ============================================================ -->
+
+    <!-- Common -->
+    <sys:String x:Key="Common_Close">閉じる</sys:String>
+    <sys:String x:Key="Common_Set">設定</sys:String>
+    <sys:String x:Key="Common_Load">読み込む</sys:String>
+    <sys:String x:Key="Common_Save">保存</sys:String>
+    <sys:String x:Key="Common_SaveAs">名前を付けて保存</sys:String>
+    <sys:String x:Key="Common_Exit">終了</sys:String>
+    <sys:String x:Key="Common_Input">入力</sys:String>
+    <sys:String x:Key="Common_Description">説明</sys:String>
+    <sys:String x:Key="Common_Cancel">キャンセル</sys:String>
+
+    <!-- Already-running toast -->
+    <sys:String x:Key="Toast_AlreadyRunning">アプリケーションはすでに実行中です。</sys:String>
+
+    <!-- Consent dialog -->
+    <sys:String x:Key="Consent_Title">ClickyKeys の改善にご協力いただけますか？</sys:String>
+    <sys:String x:Key="Consent_Header">ClickyKeys の改善にご協力いただけますか？</sys:String>
+    <sys:String x:Key="Consent_Body">ClickyKeys の使われ方を理解し、次に何を開発すべきか決めるために、匿名の利用統計を収集したいと考えています。これは完全に任意で、アプリの動作には一切影響せず、いつでも選択を変更できます。</sys:String>
+    <sys:String x:Key="Consent_KeyloggerAssurance">ClickyKeys はキーロガーではありません。下のどのオプションを選んでも（「完全」でも）、入力した内容、パスワード、クリップボードの内容、どのキーを押したかやどこをクリックしたかは一切記録しません。安全はこのプロジェクトにとって大切なことであり、ソースコードはすべて公開されているので、私たちの言葉を信じるだけでなく、ご自身（または誰でも）で確認できます。GitHub で見る：</sys:String>
+    <sys:String x:Key="Consent_FullTitle">完全 — 利用状況と機能の統計</sys:String>
+    <sys:String x:Key="Consent_FullBody">「基本」のすべてに加え、機能の設定・利用状況：パネルのレイアウトとグリッドサイズ、有効な表示モード（透明、レインボー背景）、色・フォント・ショートカットをカスタマイズしたかどうか、ゲームパッド設定、キー・マウス・稼働時間の集計値。パネルのラベル、正確な色、正確なショートカットキー、入力した内容は決して送信しません。</sys:String>
+    <sys:String x:Key="Consent_BasicTitle">基本 — 基本的な利用状況と匿名 ID</sys:String>
+    <sys:String x:Key="Consent_BasicBody">ランダムに生成された ID（あなたや PC とは結び付きません）、アプリのバージョン、OS のバージョン、表示言語、そしてキー入力の合計回数と合計稼働時間。</sys:String>
+    <sys:String x:Key="Consent_NoneTitle">なし — 何も収集しない</sys:String>
+    <sys:String x:Key="Consent_NoneBody">サーバーには何も送信されません。気が変わったら、後で「設定 → データ収集」から統計を有効にできます。</sys:String>
+    <sys:String x:Key="Consent_Footnote">選択は「設定 → データ収集」でいつでも変更できます。</sys:String>
+    <sys:String x:Key="Consent_PrivacyPolicyLink">プライバシーポリシー全文を読む</sys:String>
+
+    <!-- Appearance window -->
+    <sys:String x:Key="Appearance_Title">外観</sys:String>
+    <sys:String x:Key="Appearance_Profile">プロファイル：</sys:String>
+    <sys:String x:Key="Appearance_GridRows">グリッドの行数</sys:String>
+    <sys:String x:Key="Appearance_GridColumns">グリッドの列数</sys:String>
+    <sys:String x:Key="Appearance_PanelWidth">パネルの幅</sys:String>
+    <sys:String x:Key="Appearance_PanelHeight">パネルの高さ</sys:String>
+    <sys:String x:Key="Appearance_WindowOpacity">オーバーレイの不透明度</sys:String>
+    <sys:String x:Key="Appearance_BackgroundOpacity">背景の不透明度</sys:String>
+    <sys:String x:Key="Appearance_TransparentOptions">透明モードのオプション</sys:String>
+    <sys:String x:Key="Appearance_TransparentOptionsDesc">オーバーレイとして使うときのパネルウィンドウの不透明度。</sys:String>
+    <sys:String x:Key="Appearance_PanelOpacity">パネルの不透明度</sys:String>
+    <sys:String x:Key="Appearance_GridSize">グリッドサイズ</sys:String>
+    <sys:String x:Key="Appearance_Colors">色</sys:String>
+    <sys:String x:Key="Appearance_BackgroundColor">背景色</sys:String>
+    <sys:String x:Key="Appearance_PanelsColor">パネルの色</sys:String>
+    <sys:String x:Key="Appearance_KeysTextColor">キーの文字色</sys:String>
+    <sys:String x:Key="Appearance_ValuesTextColor">数値の文字色</sys:String>
+    <sys:String x:Key="Appearance_ExpandPallet">パレットを展開</sys:String>
+    <sys:String x:Key="Appearance_SelectedColor">選択した色：</sys:String>
+    <sys:String x:Key="Appearance_SaturationNote">彩度は背景色のパレットで変更できます</sys:String>
+    <sys:String x:Key="Appearance_Fonts">フォント</sys:String>
+    <sys:String x:Key="Appearance_PanelsProfileDesc">保存したパネルレイアウトを読み込むか、現在のレイアウトを新しいプロファイルとして保存します。</sys:String>
+    <sys:String x:Key="Appearance_GridSizeDesc">表示するパネルの行数と列数を選びます。</sys:String>
+    <sys:String x:Key="Appearance_ColorsDesc">背景、パネル、キーのラベル、数値の色を設定します。</sys:String>
+    <sys:String x:Key="Appearance_FontsDesc">キーのラベルとカウント値に使うフォントを選びます。</sys:String>
+    <sys:String x:Key="Appearance_RainbowBackgroundDesc">背景を虹色にアニメーションさせます。</sys:String>
+    <sys:String x:Key="Appearance_KeysFont">キーのフォント</sys:String>
+    <sys:String x:Key="Appearance_ValuesFont">数値のフォント</sys:String>
+    <sys:String x:Key="Appearance_RainbowBackground">レインボー背景</sys:String>
+    <sys:String x:Key="Appearance_RainbowBackgroundMode">レインボー背景モード</sys:String>
+    <sys:String x:Key="Appearance_RainbowSpeed">1 周の長さ：</sys:String>
+    <sys:String x:Key="Appearance_SaveAsTitle">新しいプロファイルとして保存</sys:String>
+    <sys:String x:Key="Appearance_SaveAsPlaceholder">プロファイル名</sys:String>
+    <sys:String x:Key="Appearance_SaveAsEmptyError">プロファイル名を入力してください。</sys:String>
+    <sys:String x:Key="Appearance_PanelsProfile">パネルプロファイル</sys:String>
+
+    <!-- Changelog window -->
+    <sys:String x:Key="Changelog_Title">ClickyKeys の新機能</sys:String>
+    <sys:String x:Key="Changelog_Header">新機能</sys:String>
+    <sys:String x:Key="Changelog_Loading">変更履歴を読み込んでいます…</sys:String>
+    <sys:String x:Key="Changelog_Fetching">変更履歴を取得しています…</sys:String>
+    <sys:String x:Key="Changelog_LoadError">変更履歴を読み込めませんでした。</sys:String>
+    <sys:String x:Key="Changelog_LoadErrorSubtitle">変更履歴を読み込めませんでした</sys:String>
+    <sys:String x:Key="Changelog_NoEntries">変更履歴が見つかりません。</sys:String>
+    <sys:String x:Key="Changelog_LoadErrorConn">変更履歴を読み込めませんでした。インターネット接続を確認してください。</sys:String>
+    <sys:String x:Key="Changelog_ChangesSinceOne">v{1} 以降の変更 {0} 件</sys:String>
+    <sys:String x:Key="Changelog_ChangesSinceMany">v{1} 以降の変更 {0} 件</sys:String>
+
+    <!-- Info window -->
+    <sys:String x:Key="Info_Title">ClickyKeys について</sys:String>
+    <sys:String x:Key="Info_Tagline">ゲーマーとギークのためのキー＆クリックカウンター</sys:String>
+    <sys:String x:Key="Info_Features">機能</sys:String>
+    <sys:String x:Key="Info_Feature1">• 気になるキー入力とマウスクリックを、リアルタイムですべてカウント。</sys:String>
+    <sys:String x:Key="Info_Feature2">• キーに分かりやすい名前を付けられます：ジャンプ、リロード、スキル 1 など自由に。</sys:String>
+    <sys:String x:Key="Info_Feature3">• オーバーレイを自分好みに：グリッドとパネルのサイズ、色、フォント、ゲームパッドのボタンまで。</sys:String>
+    <sys:String x:Key="Info_Privacy">プライバシーとソース公開</sys:String>
+    <sys:String x:Key="Info_PrivacyText1">キー入力とクリックはこの PC 上でカウントされ、外に出ることは決してありません。ClickyKeys の成長に協力したい場合は、匿名の利用統計を有効にできます：「基本」（匿名 ID、アプリのバージョン、配布チャネル、OS のバージョン、表示言語、そして入力の合計回数と稼働時間の 2 つの累計値）または「完全」（それらすべてに加えて、機能の設定・利用状況）。自分で有効にしない限りオフのままで、「設定 → データ収集」でいつでも元に戻せます。</sys:String>
+    <sys:String x:Key="Info_PrivacyText2">ソースコードはすべて公開されています。中身をのぞいたり、学んだり、プルリクエストを送ったりしてください。</sys:String>
+    <sys:String x:Key="Info_Credits">クレジットと謝辞</sys:String>
+    <sys:String x:Key="Info_CreditsText1">ClickyKeys は個人の趣味プロジェクトで、数字が増えていくのを眺めるのが好きな人たちに支えられています。</sys:String>
+    <sys:String x:Key="Info_CreditsText2">楽しいクリックを。そして、ここに来てくれてありがとう。</sys:String>
+    <sys:String x:Key="Info_Links">リンク</sys:String>
+    <sys:String x:Key="Info_WebsiteLabel">ウェブサイト：</sys:String>
+    <sys:String x:Key="Info_GitHubLabel">GitHub：</sys:String>
+    <sys:String x:Key="Info_PrivacyPolicyLabel">プライバシーポリシー：</sys:String>
+    <sys:String x:Key="Info_Contact">お問い合わせ</sys:String>
+    <sys:String x:Key="Info_ContactText1">一般的なお問い合わせ：</sys:String>
+    <sys:String x:Key="Info_CopyEmail">コピー</sys:String>
+    <sys:String x:Key="Info_EmailCopied">コピーしました！</sys:String>
+    <sys:String x:Key="Info_ContactText2">バグを見つけた、または機能のアイデアがある場合は、GitHub で issue を作成するか、contact@hobbyclickies.com までご連絡ください。</sys:String>
+    <sys:String x:Key="Info_ShowTutorial">チュートリアルを表示</sys:String>
+
+    <!-- Main window toolbar -->
+    <sys:String x:Key="Main_Appearance">外観</sys:String>
+    <sys:String x:Key="Main_Display">表示</sys:String>
+    <sys:String x:Key="Main_Reset">リセット</sys:String>
+    <sys:String x:Key="Main_Stats">統計</sys:String>
+    <sys:String x:Key="Main_More">その他</sys:String>
+    <sys:String x:Key="Main_Transparent">透明</sys:String>
+    <sys:String x:Key="Main_Mode">モード</sys:String>
+    <sys:String x:Key="Main_HideToolbar">ツールバーを隠す</sys:String>
+    <sys:String x:Key="Main_AlwaysOnTop">常に手前に表示</sys:String>
+    <sys:String x:Key="Main_ClickThrough">クリックスルー</sys:String>
+    <sys:String x:Key="Main_On">オン</sys:String>
+    <sys:String x:Key="Main_Off">オフ</sys:String>
+    <sys:String x:Key="Main_Info">情報</sys:String>
+    <sys:String x:Key="Main_Settings">設定</sys:String>
+    <sys:String x:Key="Main_UpdateAvailable">ClickyKeys の新しいバージョンがあります。</sys:String>
+    <sys:String x:Key="Main_OpenDownload">ダウンロードページを開く</sys:String>
+    <sys:String x:Key="Main_RemindNextTime">次回また通知する</sys:String>
+    <sys:String x:Key="Main_BuyMeACoffee">Buy Me a Coffee</sys:String>
+    <sys:String x:Key="Main_NoInternet">サーバーに接続できません。しばらくしてからもう一度お試しください。</sys:String>
+    <sys:String x:Key="Main_ErrorPrefix">エラー：{0}</sys:String>
+
+    <!-- SetLoader window -->
+    <sys:String x:Key="SetLoader_Title">プロファイルを読み込む</sys:String>
+    <sys:String x:Key="SetLoader_SelectProfile">設定プロファイルを選択</sys:String>
+    <sys:String x:Key="SetLoader_ConfirmDelete">プロファイルの削除を確認</sys:String>
+    <sys:String x:Key="PanelLoader_Title">パネルプロファイルを読み込む</sys:String>
+
+    <!-- Settings window -->
+    <sys:String x:Key="Settings_Title">ClickyKeys の設定</sys:String>
+    <sys:String x:Key="Settings_Header">設定</sys:String>
+    <sys:String x:Key="Settings_Subtitle">ClickyKeys を設定する</sys:String>
+    <sys:String x:Key="Settings_DataCollection">データ収集</sys:String>
+    <sys:String x:Key="Settings_LocalDataCollection">ローカルデータの収集</sys:String>
+    <sys:String x:Key="Settings_TelemetryHeader">テレメトリ</sys:String>
+    <sys:String x:Key="Settings_CollectUptime">アプリの稼働時間を記録する</sys:String>
+    <sys:String x:Key="Settings_CollectKeyStats">キー入力の統計を記録する</sys:String>
+    <sys:String x:Key="Settings_CollectTelemetry">匿名の利用統計</sys:String>
+    <sys:String x:Key="Settings_TelemetryAssurance">ClickyKeys はキーロガーではありません。ここにあるどのオプションも、入力内容、パスワード、どのキーを押したかやどこをクリックしたかを記録することはありません。安全はこのプロジェクトにとって大切なことです。ソースコードはすべて公開されているので、私たちの言葉を信じる必要はありません：</sys:String>
+    <sys:String x:Key="Settings_TelemetryDescHeader">統計収集モードの説明</sys:String>
+    <sys:String x:Key="Settings_TelemetryDescNone">なし - 何も送信しません。</sys:String>
+    <sys:String x:Key="Settings_TelemetryDescBasic">基本 - ランダムな ID、アプリのバージョン、OS のバージョン、表示言語、そしてキー入力の合計回数と合計稼働時間を送信します。</sys:String>
+    <sys:String x:Key="Settings_TelemetryDescFull">完全 - さらに機能の設定・利用状況（パネルレイアウト、表示モード、カスタマイズ、集計値）を送信します。キー入力、マウスクリック、パネルのラベル、入力内容は決して送信しません。</sys:String>
+    <sys:String x:Key="Settings_TelemetryFull">完全</sys:String>
+    <sys:String x:Key="Settings_TelemetryBasic">基本</sys:String>
+    <sys:String x:Key="Settings_TelemetryNone">なし</sys:String>
+    <sys:String x:Key="Settings_Usage">使用</sys:String>
+    <sys:String x:Key="Settings_LaunchOnStartup">システム起動時に起動する</sys:String>
+    <sys:String x:Key="Settings_StartMinimized">最小化して起動する</sys:String>
+    <sys:String x:Key="Settings_Language">言語</sys:String>
+    <sys:String x:Key="Settings_AutostartError">Windows のスタートアップ設定を更新できませんでした。セキュリティソフトまたはアカウントのポリシーによってブロックされている可能性があります。</sys:String>
+    <sys:String x:Key="Settings_Shortcuts">ショートカット</sys:String>
+    <sys:String x:Key="Settings_ResetShortcut">カウンターをリセット</sys:String>
+    <sys:String x:Key="Settings_ToggleToolbarShortcut">ツールバーの表示 / 非表示</sys:String>
+    <sys:String x:Key="Settings_PressKey">キーを押してください…</sys:String>
+    <sys:String x:Key="Settings_ShortcutConflict">このキーはもう一方のショートカットに割り当て済みです。</sys:String>
+    <sys:String x:Key="Settings_Gamepad">ゲームパッド</sys:String>
+    <sys:String x:Key="Settings_TriggerThreshold">LT/RT の押下しきい値：</sys:String>
+
+    <!-- Splash window -->
+    <sys:String x:Key="Splash_Starting">起動しています…</sys:String>
+    <sys:String x:Key="Splash_StartingKeyStats">キー統計サービスを起動しています…</sys:String>
+
+    <!-- Stats window -->
+    <sys:String x:Key="Stats_Title">ClickyKeys の統計</sys:String>
+    <sys:String x:Key="Stats_Header">統計</sys:String>
+    <sys:String x:Key="Stats_Subtitle">初回起動からの累計カウント</sys:String>
+    <sys:String x:Key="Stats_Uptime">稼働時間</sys:String>
+    <sys:String x:Key="Stats_UptimeOff">稼働時間の記録はオフになっています。「設定 → データ収集」で再びオンにできます。</sys:String>
+    <sys:String x:Key="Stats_CollectionOff">統計の収集はオフです</sys:String>
+    <sys:String x:Key="Stats_CollectionOffBody">現在、キー入力の統計は記録されていません。「設定 → データ収集」で収集を再びオンにできます。</sys:String>
+    <sys:String x:Key="Stats_Totals">合計</sys:String>
+    <sys:String x:Key="Stats_TotalMouseClicks">マウスクリックの合計</sys:String>
+    <sys:String x:Key="Stats_TotalKeyPresses">キー入力の合計</sys:String>
+    <sys:String x:Key="Stats_TotalWheelTicks">ホイール回転の合計</sys:String>
+    <sys:String x:Key="Stats_TotalGamepadPresses">ゲームパッド入力の合計</sys:String>
+    <sys:String x:Key="Stats_Combined">総計</sys:String>
+    <sys:String x:Key="Stats_Keys">キー</sys:String>
+    <sys:String x:Key="Stats_NoKeys">まだキー入力は記録されていません。</sys:String>
+    <sys:String x:Key="Stats_MouseButtons">マウスボタン</sys:String>
+    <sys:String x:Key="Stats_NoMouse">まだマウスクリックは記録されていません。</sys:String>
+    <sys:String x:Key="Stats_MouseWheel">マウスホイール</sys:String>
+    <sys:String x:Key="Stats_NoWheel">まだホイール操作は記録されていません。</sys:String>
+    <sys:String x:Key="Stats_Gamepad">ゲームパッド</sys:String>
+    <sys:String x:Key="Stats_NoGamepad">まだゲームパッド入力は記録されていません。</sys:String>
+    <sys:String x:Key="Stats_KeyStatsDisabled">キー統計の収集は無効になっています。</sys:String>
+    <sys:String x:Key="Stats_NoData">まだデータは記録されていません。</sys:String>
+    <sys:String x:Key="Stats_LastUpdated">最終更新：{0}</sys:String>
+
+    <!-- Tutorial window -->
+    <sys:String x:Key="Tutorial_Title">ClickyKeys チュートリアル</sys:String>
+    <sys:String x:Key="Tutorial_Skip">スキップ</sys:String>
+    <sys:String x:Key="Tutorial_SkipStep">このステップをスキップ</sys:String>
+    <sys:String x:Key="Tutorial_ActionDone">✓ 完了 — 次へ進めます</sys:String>
+    <sys:String x:Key="Tutorial_Back">◀ 戻る</sys:String>
+    <sys:String x:Key="Tutorial_Next">次へ ▶</sys:String>
+    <sys:String x:Key="Tutorial_Finish">完了</sys:String>
+    <sys:String x:Key="Tutorial_StepFormat">{0} / {1}</sys:String>
+
+    <sys:String x:Key="Tutorial_S1_Title">ClickyKeys へようこそ！</sys:String>
+    <sys:String x:Key="Tutorial_S1_Body">簡単なチュートリアルをご案内します。\nいつでも自由にアプリを操作できます。「次へ」で進んでください。</sys:String>
+    <sys:String x:Key="Tutorial_UpdateIntro_Title">ClickyKeys が更新されました</sys:String>
+    <sys:String x:Key="Tutorial_UpdateIntro_Body">このリリースでは一部の機能の動作が変わったため、チュートリアルをもう一度見ることをおすすめします。\nいつでもアプリを使えます。「次へ」で進んでください。</sys:String>
+    <sys:String x:Key="Tutorial_S2_Title">パネル</sys:String>
+    <sys:String x:Key="Tutorial_S2_Body">これが表示パネルで、ClickyKeys の中心となる機能です。\n各パネルは割り当てられたキーが押された回数を数えます。</sys:String>
+    <sys:String x:Key="Tutorial_S3_Title">パネルの編集</sys:String>
+    <sys:String x:Key="Tutorial_S3_Body">パネルを左クリックするとエディターが開き、キーを割り当てられます。</sys:String>
+    <sys:String x:Key="Tutorial_S3_Hint">👆 パネルをクリックして試してみましょう</sys:String>
+    <sys:String x:Key="Tutorial_S4_Title">説明とキー</sys:String>
+    <sys:String x:Key="Tutorial_S4_Body">「説明」欄に名前を入力します。\n次に「入力」をクリックして、記録したいキーを押します。</sys:String>
+    <sys:String x:Key="Tutorial_S5_Title">変更の保存</sys:String>
+    <sys:String x:Key="Tutorial_S5_Body">緑の ✔ ボタンで変更を確定、赤の ✖ で破棄します。</sys:String>
+    <sys:String x:Key="Tutorial_S6_Title">外観</sys:String>
+    <sys:String x:Key="Tutorial_S6_Body">「外観」タブで、色、グリッドサイズ、パネルサイズ、フォントなどをカスタマイズできます。</sys:String>
+    <sys:String x:Key="Tutorial_S6_Hint">👆 外観ボタン</sys:String>
+    <sys:String x:Key="Tutorial_S7_Title">変更の適用</sys:String>
+    <sys:String x:Key="Tutorial_S7_Body">レイアウトの変更（パネルとグリッド）はすぐに保存されます。スタイルの変更は「外観」下部の「保存」をクリックすると保存されます。\n保存していないスタイルの変更は、「外観」を閉じると破棄されます。</sys:String>
+    <sys:String x:Key="Tutorial_S8_Title">新しいレイアウトの作成</sys:String>
+    <sys:String x:Key="Tutorial_S8_Body">別の名前で保存するには、「レイアウト」または「スタイル」タブで「名前を付けて保存」をクリックし、名前を入力して「保存」をクリックします。\n保存したプロファイルは、隣の「読み込む」ボタンで読み込めます。</sys:String>
+    <sys:String x:Key="Tutorial_S9_Title">リセット</sys:String>
+    <sys:String x:Key="Tutorial_S9_Body">「リセット」ボタン {0} は、設定やレイアウトを変えずに、すべてのパネルのカウンターをクリアします。</sys:String>
+    <sys:String x:Key="Tutorial_S9_Hint">👆 リセットボタン</sys:String>
+    <sys:String x:Key="Tutorial_S10_Title">表示</sys:String>
+    <sys:String x:Key="Tutorial_S10_Body">「表示」タブにカーソルを合わせると、オーバーレイのオプションが表示されます。1 つずつ試してみましょう。</sys:String>
+    <sys:String x:Key="Tutorial_S10_Hint">👆 「表示」タブにカーソルを合わせる</sys:String>
+    <sys:String x:Key="Tutorial_S11_Title">ツールバーを隠す</sys:String>
+    <sys:String x:Key="Tutorial_S11_Body">「ツールバーを隠す」{0} でツールバーを折りたたみ、パネルだけを画面に残せます。今すぐ試してみましょう。キーボードの {0} を押すとツールバーが戻ります。</sys:String>
+    <sys:String x:Key="Tutorial_S11_Hint">👆 「ツールバーを隠す」を切り替える</sys:String>
+    <sys:String x:Key="Tutorial_S12_Title">透明モード</sys:String>
+    <sys:String x:Key="Tutorial_S12_Body">透明モードでは、パネルが配信やゲーム向けのフローティングオーバーレイになります。どのパネルでもドラッグして移動でき、不透明度は「外観 ▸ 透明モードのオプション」で設定できます。オンにして試してみましょう。ドラッグはクリックスルーがオフのときだけ使えます。</sys:String>
+    <sys:String x:Key="Tutorial_S12_Hint">👆 透明モードをオンにする</sys:String>
+    <sys:String x:Key="Tutorial_S13_Title">常に手前に表示とクリックスルー</sys:String>
+    <sys:String x:Key="Tutorial_S13_Body">「表示」タブにはさらに 2 つのオーバーレイ設定があります。「常に手前に表示」はウィンドウを他のアプリより前に保ち、「クリックスルー」はマウスクリックを下にあるものへ通します。ゲーム中に最適です。「常に手前に表示」は全画面モードで実行中のプログラムの上では効果がありません。</sys:String>
+    <sys:String x:Key="Tutorial_S14_Title">統計</sys:String>
+    <sys:String x:Key="Tutorial_S14_Body">「統計」タブには、これまでにキーを押した合計回数が表示されます。\nデータはローカルドライブにのみ保存されます。</sys:String>
+    <sys:String x:Key="Tutorial_S14_Hint">👆 統計ボタン</sys:String>
+    <sys:String x:Key="Tutorial_S15_Title">その他</sys:String>
+    <sys:String x:Key="Tutorial_S15_Body">「その他」タブにカーソルを合わせると、「情報」タブと「設定」ウィンドウが表示されます。</sys:String>
+    <sys:String x:Key="Tutorial_S15_Hint">👆 「その他」タブにカーソルを合わせる</sys:String>
+    <sys:String x:Key="Tutorial_S16_Title">設定</sys:String>
+    <sys:String x:Key="Tutorial_S16_Body">「設定」ウィンドウでは、稼働時間とキー入力データの記録、システム起動時の起動、最小化しての起動、表示言語などを設定できます。</sys:String>
+    <sys:String x:Key="Tutorial_S16_Hint">👆 その他 ▸ 設定</sys:String>
+    <sys:String x:Key="Tutorial_S17_Title">情報</sys:String>
+    <sys:String x:Key="Tutorial_S17_Body">「情報」タブでは、ClickyKeys プロジェクトの詳細を確認したり、このチュートリアルをもう一度見たりできます。</sys:String>
+    <sys:String x:Key="Tutorial_S17_Hint">👆 その他 ▸ 情報</sys:String>
+    <sys:String x:Key="Tutorial_S18_Title">以上です！</sys:String>
+    <sys:String x:Key="Tutorial_S18_Body">ClickyKeys をお楽しみください！🎉</sys:String>
+
+
+    <!-- Messages / Inbox -->
+    <sys:String x:Key="Main_Messages">メッセージ</sys:String>
+    <sys:String x:Key="Inbox_Title">メッセージ</sys:String>
+    <sys:String x:Key="Inbox_Header">メッセージ</sys:String>
+    <sys:String x:Key="Inbox_Empty">メッセージはまだありません。</sys:String>
+    <sys:String x:Key="Inbox_CountOne">{0} 件のメッセージ</sys:String>
+    <sys:String x:Key="Inbox_CountMany">{0} 件のメッセージ</sys:String>
+    <sys:String x:Key="Inbox_Read">表示済み</sys:String>
+    <sys:String x:Key="Inbox_Delete">削除</sys:String>
+
+    <!-- Template gallery -->
+    <sys:String x:Key="Main_Templates">テンプレート</sys:String>
+    <sys:String x:Key="Templates_Title">最初のレイアウトを選択</sys:String>
+    <sys:String x:Key="Templates_Subtitle">用意されたパネルセットから選んでください。どのパネルも後から変更できます。パネルをクリックして、数えたいキーを押すだけです。</sys:String>
+    <sys:String x:Key="Templates_Apply">テンプレートを使う</sys:String>
+    <sys:String x:Key="Templates_Skip">後で</sys:String>
+    <sys:String x:Key="Templates_Hint">現在のプロファイルは保存されたままです。「外観」でいつでも読み込み直せます。</sys:String>
+    <sys:String x:Key="Templates_NewBadge">1 周年</sys:String>
+    <sys:String x:Key="Templates_CloseAppearanceFirst">テンプレートを適用する前に「外観」ウィンドウを閉じてください。</sys:String>
+    <sys:String x:Key="Templates_Anniversary_Name">ClickyKeys 1 周年</sys:String>
+    <sys:String x:Key="Templates_Anniversary_Desc">周年記念テーマ：濃紺にゴールド。WASD、スペース、Shift、マウスの左右ボタン付き。</sys:String>
+    <sys:String x:Key="Templates_Shooter_Name">シューター</sys:String>
+    <sys:String x:Key="Templates_Shooter_Desc">移動、ジャンプ、リロード、射撃、エイム。</sys:String>
+    <sys:String x:Key="Templates_Moba_Name">MOBA</sys:String>
+    <sys:String x:Key="Templates_Moba_Desc">Q W E R のスキル、D F のスペル、マウスクリック。</sys:String>
+    <sys:String x:Key="Templates_Rhythm_Name">リズム</sys:String>
+    <sys:String x:Key="Templates_Rhythm_Desc">D F J K の 4 レーン。</sys:String>
+    <sys:String x:Key="Templates_Mouse_Name">マウス</sys:String>
+    <sys:String x:Key="Templates_Mouse_Desc">左・右・中央ボタンと、ホイールの上下スクロール。</sys:String>
+    <sys:String x:Key="Templates_Gamepad_Name">ゲームパッド</sys:String>
+    <sys:String x:Key="Templates_Gamepad_Desc">どのコントローラーでも A B X Y、バンパー、トリガー。</sys:String>
+    <sys:String x:Key="Templates_Classic_Name">クラシック</sys:String>
+    <sys:String x:Key="Templates_Classic_Desc">元祖 W S A D レイアウト。</sys:String>
+
+    <!-- Appearance tabs + profile picker -->
+    <sys:String x:Key="Appearance_TabLayout">レイアウト</sys:String>
+    <sys:String x:Key="Appearance_TabStyle">スタイル</sys:String>
+    <sys:String x:Key="Appearance_StyleProfile">スタイルプロファイル</sys:String>
+    <sys:String x:Key="Appearance_StyleProfileDesc">色、フォント、パネルサイズ、不透明度。保存したスタイルを読み込むか、現在のスタイルを新しいプロファイルとして保存します。</sys:String>
+    <sys:String x:Key="Appearance_LayoutAutoSave">このタブでの変更（パネルとグリッド）は、すぐにパネルプロファイルに保存されます。</sys:String>
+    <sys:String x:Key="Appearance_PanelSize">パネルサイズ</sys:String>
+    <sys:String x:Key="Appearance_PanelSizeDesc">各パネルの幅と高さを設定します。</sys:String>
+    <sys:String x:Key="ProfileLoader_StyleTitle">スタイルプロファイルを読み込む</sys:String>
+    <sys:String x:Key="ProfileLoader_LayoutTitle">パネルプロファイルを読み込む</sys:String>
+    <sys:String x:Key="ProfileLoader_Subtitle">プロファイルをクリックしてプレビューし、「読み込む」で確定します。</sys:String>
+    <sys:String x:Key="ProfileLoader_Active">（使用中）</sys:String>
+
+    <!-- Year in review + milestone badges -->
+    <sys:String x:Key="Year_WindowTitle">あなたの ClickyKeys の 1 年</sys:String>
+    <sys:String x:Key="Year_Title">私の ClickyKeys の 1 年</sys:String>
+    <sys:String x:Key="Year_Since">{0} から · ClickyKeys と {1} 日</sys:String>
+    <sys:String x:Key="Year_TotalLabel">回のクリックとキー入力</sys:String>
+    <sys:String x:Key="Year_Keys">キー</sys:String>
+    <sys:String x:Key="Year_Clicks">クリック</sys:String>
+    <sys:String x:Key="Year_Wheel">ホイール</sys:String>
+    <sys:String x:Key="Year_Gamepad">ゲームパッド</sys:String>
+    <sys:String x:Key="Year_Uptime">ClickyKeys の稼働時間</sys:String>
+    <sys:String x:Key="Year_Pace">1 時間あたりの入力</sys:String>
+    <sys:String x:Key="Year_Hours">{0} 時間</sys:String>
+    <sys:String x:Key="Year_Minutes">{0} 分</sys:String>
+    <sys:String x:Key="Year_TopKeys">よく押したキー</sys:String>
+    <sys:String x:Key="Year_Badges">バッジ：{0} / {1}</sys:String>
+    <sys:String x:Key="Year_ShowTopKeys">よく押したキーを表示</sys:String>
+    <sys:String x:Key="Year_SaveImage">画像を保存</sys:String>
+    <sys:String x:Key="Year_CopyImage">画像をコピー</sys:String>
+    <sys:String x:Key="Year_FileName">ClickyKeys - 私の 1 年</sys:String>
+    <sys:String x:Key="Year_Saved">保存しました：{0}</sys:String>
+    <sys:String x:Key="Year_SaveFailed">画像を作成できませんでした。</sys:String>
+    <sys:String x:Key="Year_Copied">画像をクリップボードにコピーしました。</sys:String>
+    <sys:String x:Key="Year_CollectionOff">キー統計の収集がオフのため、数値が不完全な場合があります。</sys:String>
+    <sys:String x:Key="Stats_YearButton">あなたの 1 年</sys:String>
+    <sys:String x:Key="Stats_BadgesHint">ローカルの統計から獲得できます。バッジにカーソルを合わせると条件が表示されます。</sys:String>
+    <sys:String x:Key="Stats_Badges">バッジ（{0}/{1}）</sys:String>
+    <sys:String x:Key="Milestone_New">NEW</sys:String>
+    <sys:String x:Key="Milestone_FirstYear_Name">1 年目</sys:String>
+    <sys:String x:Key="Milestone_FirstYear_Desc">最初の年から ClickyKeys を使ってくれています。ありがとう！</sys:String>
+    <sys:String x:Key="Milestone_Inputs1k_Name">最初の 1000 回</sys:String>
+    <sys:String x:Key="Milestone_Inputs100k_Name">ウォームアップ完了</sys:String>
+    <sys:String x:Key="Milestone_Inputs1m_Name">ミリオネア</sys:String>
+    <sys:String x:Key="Milestone_Inputs10m_Name">レジェンド</sys:String>
+    <sys:String x:Key="Milestone_Inputs_Desc">クリックとキー入力の合計 {0} 回</sys:String>
+    <sys:String x:Key="Milestone_Uptime10h_Name">常連</sys:String>
+    <sys:String x:Key="Milestone_Uptime100h_Name">マラソン</sys:String>
+    <sys:String x:Key="Milestone_Uptime_Desc">ClickyKeys を {0} 時間稼働</sys:String>
+    <sys:String x:Key="Milestone_Wheel10k_Name">スクロールマスター</sys:String>
+    <sys:String x:Key="Milestone_Wheel_Desc">マウスホイール {0} 回</sys:String>
+    <sys:String x:Key="Milestone_Gamepad1k_Name">コントローラーの達人</sys:String>
+    <sys:String x:Key="Milestone_Gamepad_Desc">ゲームパッド入力 {0} 回</sys:String>
+    <sys:String x:Key="Milestone_Days365_Name">ベテラン</sys:String>
+    <sys:String x:Key="Milestone_Days_Desc">ClickyKeys と {0} 日</sys:String>
+</ResourceDictionary>

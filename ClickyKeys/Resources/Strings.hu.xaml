@@ -1,0 +1,352 @@
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <!-- ============================================================
+         Hungarian (hu) UI strings for ClickyKeys.
+         Keys are shared by every language file; see Strings.en.xaml.
+         "ClickyKeys" is a product name and is left untranslated.
+         ============================================================ -->
+
+    <!-- Common -->
+    <sys:String x:Key="Common_Close">Bezárás</sys:String>
+    <sys:String x:Key="Common_Set">Beállítás</sys:String>
+    <sys:String x:Key="Common_Load">Betöltés</sys:String>
+    <sys:String x:Key="Common_Save">Mentés</sys:String>
+    <sys:String x:Key="Common_SaveAs">Mentés másként</sys:String>
+    <sys:String x:Key="Common_Exit">Kilépés</sys:String>
+    <sys:String x:Key="Common_Input">Bemenet</sys:String>
+    <sys:String x:Key="Common_Description">Leírás</sys:String>
+    <sys:String x:Key="Common_Cancel">Mégse</sys:String>
+
+    <!-- Already-running toast -->
+    <sys:String x:Key="Toast_AlreadyRunning">Az alkalmazás már fut.</sys:String>
+
+    <!-- Consent dialog -->
+    <sys:String x:Key="Consent_Title">Segítesz jobbá tenni a ClickyKeyst?</sys:String>
+    <sys:String x:Key="Consent_Header">Segítesz jobbá tenni a ClickyKeyst?</sys:String>
+    <sys:String x:Key="Consent_Body">Névtelen használati statisztikákat szeretnénk gyűjteni, hogy megértsük, hogyan használják a ClickyKeyst, és eldöntsük, mit fejlesszünk legközelebb. Ez teljesen önkéntes, soha nem befolyásolja az alkalmazás működését, és a döntésedet bármikor megváltoztathatod.</sys:String>
+    <sys:String x:Key="Consent_KeyloggerAssurance">A ClickyKeys nem billentyűzetfigyelő. Bármelyik lehetőséget választod alább — még a Teljeset is —, soha nem rögzíti, mit gépelsz, a jelszavaidat, a vágólap tartalmát, sem azt, hogy pontosan mely billentyűket nyomod meg vagy hová kattintasz. A biztonságod fontos ennek a projektnek, és a forráskód teljesen nyilvános, így te (vagy bárki más) ellenőrizheted — nem kell csak a szavunkra hagyatkoznod. Nézd meg a GitHubon:</sys:String>
+    <sys:String x:Key="Consent_FullTitle">Teljes — használati és funkcióstatisztikák</sys:String>
+    <sys:String x:Key="Consent_FullBody">Minden, ami az Alapban, továbbá a funkciók beállítása és használata: panelelrendezés és rácsméret, mely megjelenítési módok vannak bekapcsolva (átlátszó, szivárványos háttér), testre szabtad-e a színeket/betűtípusokat/billentyűparancsokat, kontrollerbeállítások, valamint a billentyű-, egér- és futásiidő-összesítések. Soha nem küldi a panelcímkéidet, a pontos színeket, a pontos billentyűparancsokat vagy bármit, amit begépeltél.</sys:String>
+    <sys:String x:Key="Consent_BasicTitle">Alap — alapvető használat és névtelen azonosító</sys:String>
+    <sys:String x:Key="Consent_BasicBody">Egy véletlenszerűen generált azonosító (nem kapcsolódik hozzád vagy a gépedhez), az alkalmazás verziója, az operációs rendszer verziója, a felület nyelve, valamint az összesített billentyűleütések száma és a teljes futási idő.</sys:String>
+    <sys:String x:Key="Consent_NoneTitle">Semmi — ne gyűjtsön semmit</sys:String>
+    <sys:String x:Key="Consent_NoneBody">Semmi nem kerül elküldésre egyetlen szerverre sem. Ha meggondolod magad, később bekapcsolhatod a statisztikákat a Beállítások → Adatgyűjtés menüben.</sys:String>
+    <sys:String x:Key="Consent_Footnote">A döntésedet bármikor megváltoztathatod a Beállítások → Adatgyűjtés menüben.</sys:String>
+    <sys:String x:Key="Consent_PrivacyPolicyLink">A teljes adatvédelmi irányelvek elolvasása</sys:String>
+
+    <!-- Appearance window -->
+    <sys:String x:Key="Appearance_Title">Megjelenés</sys:String>
+    <sys:String x:Key="Appearance_Profile">Profil:</sys:String>
+    <sys:String x:Key="Appearance_GridRows">Rács sorai</sys:String>
+    <sys:String x:Key="Appearance_GridColumns">Rács oszlopai</sys:String>
+    <sys:String x:Key="Appearance_PanelWidth">Panel szélessége</sys:String>
+    <sys:String x:Key="Appearance_PanelHeight">Panel magassága</sys:String>
+    <sys:String x:Key="Appearance_WindowOpacity">Átfedés átlátszatlansága</sys:String>
+    <sys:String x:Key="Appearance_BackgroundOpacity">Háttér átlátszatlansága</sys:String>
+    <sys:String x:Key="Appearance_TransparentOptions">Átlátszó mód beállításai</sys:String>
+    <sys:String x:Key="Appearance_TransparentOptionsDesc">A panelablak átlátszatlansága, ha átfedésként használod.</sys:String>
+    <sys:String x:Key="Appearance_PanelOpacity">Panelek átlátszatlansága</sys:String>
+    <sys:String x:Key="Appearance_GridSize">Rácsméret</sys:String>
+    <sys:String x:Key="Appearance_Colors">Színek</sys:String>
+    <sys:String x:Key="Appearance_BackgroundColor">Háttérszín</sys:String>
+    <sys:String x:Key="Appearance_PanelsColor">Panelek színe</sys:String>
+    <sys:String x:Key="Appearance_KeysTextColor">Billentyűk szövegszíne</sys:String>
+    <sys:String x:Key="Appearance_ValuesTextColor">Értékek szövegszíne</sys:String>
+    <sys:String x:Key="Appearance_ExpandPallet">Paletta kibontása</sys:String>
+    <sys:String x:Key="Appearance_SelectedColor">Kiválasztott szín:</sys:String>
+    <sys:String x:Key="Appearance_SaturationNote">A telítettséget a háttérszín palettájával módosíthatod</sys:String>
+    <sys:String x:Key="Appearance_Fonts">Betűtípusok</sys:String>
+    <sys:String x:Key="Appearance_PanelsProfileDesc">Tölts be egy mentett panelelrendezést, vagy mentsd a jelenlegit új profilként.</sys:String>
+    <sys:String x:Key="Appearance_GridSizeDesc">Válaszd ki, hány sor és oszlop panel jelenjen meg.</sys:String>
+    <sys:String x:Key="Appearance_ColorsDesc">Állítsd be a háttér, a panelek, a billentyűcímkék és az értékek színét.</sys:String>
+    <sys:String x:Key="Appearance_FontsDesc">Válaszd ki a billentyűcímkék és a számlálóértékek betűtípusát.</sys:String>
+    <sys:String x:Key="Appearance_RainbowBackgroundDesc">A háttér szivárványszínekben animálódik.</sys:String>
+    <sys:String x:Key="Appearance_KeysFont">Billentyűk betűtípusa</sys:String>
+    <sys:String x:Key="Appearance_ValuesFont">Értékek betűtípusa</sys:String>
+    <sys:String x:Key="Appearance_RainbowBackground">Szivárványos háttér</sys:String>
+    <sys:String x:Key="Appearance_RainbowBackgroundMode">Szivárványos háttér mód</sys:String>
+    <sys:String x:Key="Appearance_RainbowSpeed">Ciklus hossza:</sys:String>
+    <sys:String x:Key="Appearance_SaveAsTitle">Mentés új profilként</sys:String>
+    <sys:String x:Key="Appearance_SaveAsPlaceholder">Profil neve</sys:String>
+    <sys:String x:Key="Appearance_SaveAsEmptyError">Add meg a profil nevét.</sys:String>
+    <sys:String x:Key="Appearance_PanelsProfile">Panelprofil</sys:String>
+
+    <!-- Changelog window -->
+    <sys:String x:Key="Changelog_Title">A ClickyKeys újdonságai</sys:String>
+    <sys:String x:Key="Changelog_Header">Újdonságok</sys:String>
+    <sys:String x:Key="Changelog_Loading">Változásnapló betöltése…</sys:String>
+    <sys:String x:Key="Changelog_Fetching">Változásnapló lekérése…</sys:String>
+    <sys:String x:Key="Changelog_LoadError">A változásnaplót nem sikerült betölteni.</sys:String>
+    <sys:String x:Key="Changelog_LoadErrorSubtitle">A változásnaplót nem sikerült betölteni</sys:String>
+    <sys:String x:Key="Changelog_NoEntries">Nincsenek bejegyzések a változásnaplóban.</sys:String>
+    <sys:String x:Key="Changelog_LoadErrorConn">A változásnaplót nem sikerült betölteni. Ellenőrizd az internetkapcsolatot.</sys:String>
+    <sys:String x:Key="Changelog_ChangesSinceOne">{0} változás a v{1} óta</sys:String>
+    <sys:String x:Key="Changelog_ChangesSinceMany">{0} változás a v{1} óta</sys:String>
+
+    <!-- Info window -->
+    <sys:String x:Key="Info_Title">A ClickyKeys névjegye</sys:String>
+    <sys:String x:Key="Info_Tagline">Billentyű- és kattintásszámláló játékosoknak és kockáknak</sys:String>
+    <sys:String x:Key="Info_Features">Funkciók</sys:String>
+    <sys:String x:Key="Info_Feature1">• Valós időben számol minden billentyűleütést és egérkattintást, ami érdekel.</sys:String>
+    <sys:String x:Key="Info_Feature2">• Adj valódi nevet a billentyűknek: Ugrás, Újratöltés, Képesség 1 — ahogy neked tetszik.</sys:String>
+    <sys:String x:Key="Info_Feature3">• Szabd testre az átfedést: rács- és panelméret, színek, betűtípusok, sőt kontrollergombok is.</sys:String>
+    <sys:String x:Key="Info_Privacy">Adatvédelem és nyílt forráskód</sys:String>
+    <sys:String x:Key="Info_PrivacyText1">A billentyűleütéseidet és kattintásaidat itt, a saját gépeden számoljuk, és soha nem hagyják el azt. Ha szeretnél segíteni a ClickyKeys fejlődésében, bekapcsolhatod a névtelen használati statisztikákat: Alap (névtelen azonosító, alkalmazásverzió, terjesztési csatorna, operációsrendszer-verzió, a felület nyelve, valamint két összesítés: a bemenetek száma és a futási idő) vagy Teljes (mindez, plusz a funkciók beállítása és használata). Ki van kapcsolva, amíg be nem kapcsolod, és bármikor visszaállíthatod a Beállítások → Adatgyűjtés menüben.</sys:String>
+    <sys:String x:Key="Info_PrivacyText2">A teljes forráskód nyilvános — nézz be a motorháztető alá, tanulj belőle, vagy küldj pull requestet.</sys:String>
+    <sys:String x:Key="Info_Credits">Köszönetnyilvánítás</sys:String>
+    <sys:String x:Key="Info_CreditsText1">A ClickyKeys egyszemélyes hobbiprojekt, amelyet azok tartanak életben, akik egyszerűen élvezik nézni, ahogy nőnek a számok.</sys:String>
+    <sys:String x:Key="Info_CreditsText2">Jó kattintgatást — és köszönjük, hogy itt vagy.</sys:String>
+    <sys:String x:Key="Info_Links">Hivatkozások</sys:String>
+    <sys:String x:Key="Info_WebsiteLabel">Weboldal: </sys:String>
+    <sys:String x:Key="Info_GitHubLabel">GitHub: </sys:String>
+    <sys:String x:Key="Info_PrivacyPolicyLabel">Adatvédelmi irányelvek: </sys:String>
+    <sys:String x:Key="Info_Contact">Kapcsolat</sys:String>
+    <sys:String x:Key="Info_ContactText1">Általános kapcsolat: </sys:String>
+    <sys:String x:Key="Info_CopyEmail">Másolás</sys:String>
+    <sys:String x:Key="Info_EmailCopied">Kimásolva!</sys:String>
+    <sys:String x:Key="Info_ContactText2">Hibát találtál, vagy új funkción gondolkodsz? Nyiss egy issue-t a GitHubon, vagy írj a contact@hobbyclickies.com címre</sys:String>
+    <sys:String x:Key="Info_ShowTutorial">Útmutató megjelenítése</sys:String>
+
+    <!-- Main window toolbar -->
+    <sys:String x:Key="Main_Appearance">Megjelenés</sys:String>
+    <sys:String x:Key="Main_Display">Kijelző</sys:String>
+    <sys:String x:Key="Main_Reset">Nullázás</sys:String>
+    <sys:String x:Key="Main_Stats">Statisztika</sys:String>
+    <sys:String x:Key="Main_More">Továbbiak</sys:String>
+    <sys:String x:Key="Main_Transparent">Átlátszó</sys:String>
+    <sys:String x:Key="Main_Mode">mód</sys:String>
+    <sys:String x:Key="Main_HideToolbar">Eszköztár elrejtése</sys:String>
+    <sys:String x:Key="Main_AlwaysOnTop">Mindig felül</sys:String>
+    <sys:String x:Key="Main_ClickThrough">Átkattintás</sys:String>
+    <sys:String x:Key="Main_On">Be</sys:String>
+    <sys:String x:Key="Main_Off">Ki</sys:String>
+    <sys:String x:Key="Main_Info">Infó</sys:String>
+    <sys:String x:Key="Main_Settings">Beállítások</sys:String>
+    <sys:String x:Key="Main_UpdateAvailable">Elérhető a ClickyKeys új verziója.</sys:String>
+    <sys:String x:Key="Main_OpenDownload">Letöltési oldal megnyitása</sys:String>
+    <sys:String x:Key="Main_RemindNextTime">Emlékeztess legközelebb</sys:String>
+    <sys:String x:Key="Main_BuyMeACoffee">Buy Me a Coffee</sys:String>
+    <sys:String x:Key="Main_NoInternet">Nem sikerült csatlakozni a szerverhez. Próbáld újra később.</sys:String>
+    <sys:String x:Key="Main_ErrorPrefix">Hiba: {0}</sys:String>
+
+    <!-- SetLoader window -->
+    <sys:String x:Key="SetLoader_Title">Profil betöltése</sys:String>
+    <sys:String x:Key="SetLoader_SelectProfile">Beállításprofil kiválasztása</sys:String>
+    <sys:String x:Key="SetLoader_ConfirmDelete">Profil törlésének megerősítése</sys:String>
+    <sys:String x:Key="PanelLoader_Title">Panelprofil betöltése</sys:String>
+
+    <!-- Settings window -->
+    <sys:String x:Key="Settings_Title">ClickyKeys beállításai</sys:String>
+    <sys:String x:Key="Settings_Header">Beállítások</sys:String>
+    <sys:String x:Key="Settings_Subtitle">A ClickyKeys beállítása</sys:String>
+    <sys:String x:Key="Settings_DataCollection">Adatgyűjtés</sys:String>
+    <sys:String x:Key="Settings_LocalDataCollection">Helyi adatgyűjtés</sys:String>
+    <sys:String x:Key="Settings_TelemetryHeader">Telemetria</sys:String>
+    <sys:String x:Key="Settings_CollectUptime">Az alkalmazás futási idejének rögzítése</sys:String>
+    <sys:String x:Key="Settings_CollectKeyStats">Billentyűleütés-statisztikák rögzítése</sys:String>
+    <sys:String x:Key="Settings_CollectTelemetry">Névtelen használati statisztikák</sys:String>
+    <sys:String x:Key="Settings_TelemetryAssurance">A ClickyKeys nem billentyűzetfigyelő: itt egyik lehetőség sem rögzíti, mit gépelsz, a jelszavaidat, sem azt, mely billentyűket nyomod meg vagy hová kattintasz. A biztonságod fontos ennek a projektnek — a forráskód teljesen nyilvános, így nem kell csak a szavunkra hagyatkoznod:</sys:String>
+    <sys:String x:Key="Settings_TelemetryDescHeader">Statisztikagyűjtési módok leírása</sys:String>
+    <sys:String x:Key="Settings_TelemetryDescNone">Semmi - nem küld semmit.</sys:String>
+    <sys:String x:Key="Settings_TelemetryDescBasic">Alap - véletlenszerű azonosítót, alkalmazásverziót, operációsrendszer-verziót, a felület nyelvét, valamint az összesített billentyűleütések számát és a teljes futási időt küldi.</sys:String>
+    <sys:String x:Key="Settings_TelemetryDescFull">Teljes - ezen felül azt is elküldi, hogyan vannak beállítva és használva a funkciók (panelelrendezés, megjelenítési módok, testreszabás, összesítések) — soha nem küld billentyűleütéseket, egérkattintásokat, panelcímkéket vagy bármit, amit begépeltél.</sys:String>
+    <sys:String x:Key="Settings_TelemetryFull">Teljes</sys:String>
+    <sys:String x:Key="Settings_TelemetryBasic">Alap</sys:String>
+    <sys:String x:Key="Settings_TelemetryNone">Semmi</sys:String>
+    <sys:String x:Key="Settings_Usage">Használat</sys:String>
+    <sys:String x:Key="Settings_LaunchOnStartup">Indítás a rendszerrel</sys:String>
+    <sys:String x:Key="Settings_StartMinimized">Indítás kis méretben</sys:String>
+    <sys:String x:Key="Settings_Language">Nyelv</sys:String>
+    <sys:String x:Key="Settings_AutostartError">Nem sikerült módosítani a Windows indítási beállítását. Lehet, hogy a biztonsági szoftver vagy a fiókházirend blokkolja.</sys:String>
+    <sys:String x:Key="Settings_Shortcuts">Billentyűparancsok</sys:String>
+    <sys:String x:Key="Settings_ResetShortcut">Számlálók nullázása</sys:String>
+    <sys:String x:Key="Settings_ToggleToolbarShortcut">Eszköztár elrejtése / megjelenítése</sys:String>
+    <sys:String x:Key="Settings_PressKey">Nyomj meg egy billentyűt…</sys:String>
+    <sys:String x:Key="Settings_ShortcutConflict">Ez a billentyű már a másik billentyűparancshoz van rendelve.</sys:String>
+    <sys:String x:Key="Settings_Gamepad">Kontroller</sys:String>
+    <sys:String x:Key="Settings_TriggerThreshold">LT/RT lenyomási küszöb:</sys:String>
+
+    <!-- Splash window -->
+    <sys:String x:Key="Splash_Starting">Indítás…</sys:String>
+    <sys:String x:Key="Splash_StartingKeyStats">Billentyűstatisztika-szolgáltatás indítása…</sys:String>
+
+    <!-- Stats window -->
+    <sys:String x:Key="Stats_Title">ClickyKeys statisztikák</sys:String>
+    <sys:String x:Key="Stats_Header">Statisztikák</sys:String>
+    <sys:String x:Key="Stats_Subtitle">Összesített számlálók az első indítás óta</sys:String>
+    <sys:String x:Key="Stats_Uptime">Futási idő</sys:String>
+    <sys:String x:Key="Stats_UptimeOff">A futási idő rögzítése ki van kapcsolva. Visszakapcsolhatod a Beállítások → Adatgyűjtés menüben.</sys:String>
+    <sys:String x:Key="Stats_CollectionOff">A statisztikagyűjtés ki van kapcsolva</sys:String>
+    <sys:String x:Key="Stats_CollectionOffBody">Jelenleg nem rögzítünk billentyűleütés-statisztikákat. A gyűjtést visszakapcsolhatod a Beállítások → Adatgyűjtés menüben.</sys:String>
+    <sys:String x:Key="Stats_Totals">Összesítés</sys:String>
+    <sys:String x:Key="Stats_TotalMouseClicks">Összes egérkattintás</sys:String>
+    <sys:String x:Key="Stats_TotalKeyPresses">Összes billentyűleütés</sys:String>
+    <sys:String x:Key="Stats_TotalWheelTicks">Összes görgőlépés</sys:String>
+    <sys:String x:Key="Stats_TotalGamepadPresses">Összes kontrollergomb-nyomás</sys:String>
+    <sys:String x:Key="Stats_Combined">Együtt</sys:String>
+    <sys:String x:Key="Stats_Keys">Billentyűk</sys:String>
+    <sys:String x:Key="Stats_NoKeys">Még nincs rögzített billentyűleütés.</sys:String>
+    <sys:String x:Key="Stats_MouseButtons">Egérgombok</sys:String>
+    <sys:String x:Key="Stats_NoMouse">Még nincs rögzített egérkattintás.</sys:String>
+    <sys:String x:Key="Stats_MouseWheel">Egérgörgő</sys:String>
+    <sys:String x:Key="Stats_NoWheel">Még nincs rögzített görgetés.</sys:String>
+    <sys:String x:Key="Stats_Gamepad">Kontroller</sys:String>
+    <sys:String x:Key="Stats_NoGamepad">Még nincs rögzített kontrollergomb-nyomás.</sys:String>
+    <sys:String x:Key="Stats_KeyStatsDisabled">A billentyűstatisztikák gyűjtése le van tiltva.</sys:String>
+    <sys:String x:Key="Stats_NoData">Még nincs rögzített adat.</sys:String>
+    <sys:String x:Key="Stats_LastUpdated">Utolsó frissítés: {0}</sys:String>
+
+    <!-- Tutorial window -->
+    <sys:String x:Key="Tutorial_Title">ClickyKeys útmutató</sys:String>
+    <sys:String x:Key="Tutorial_Skip">Kihagyás</sys:String>
+    <sys:String x:Key="Tutorial_SkipStep">Lépés kihagyása</sys:String>
+    <sys:String x:Key="Tutorial_ActionDone">✓ Kész — továbbléphetsz</sys:String>
+    <sys:String x:Key="Tutorial_Back">◀ Vissza</sys:String>
+    <sys:String x:Key="Tutorial_Next">Tovább ▶</sys:String>
+    <sys:String x:Key="Tutorial_Finish">Befejezés</sys:String>
+    <sys:String x:Key="Tutorial_StepFormat">{0} / {1}</sys:String>
+
+    <sys:String x:Key="Tutorial_S1_Title">Üdv a ClickyKeysben!</sys:String>
+    <sys:String x:Key="Tutorial_S1_Body">Végigvezetlek egy rövid útmutatón.\nBármikor nyugodtan használhatod az alkalmazást — a folytatáshoz kattints a Tovább gombra.</sys:String>
+    <sys:String x:Key="Tutorial_UpdateIntro_Title">A ClickyKeys frissült</sys:String>
+    <sys:String x:Key="Tutorial_UpdateIntro_Body">Ez a kiadás megváltoztatja néhány funkció működését, ezért érdemes újra végigmenni az útmutatón.\nBármikor használhatod az alkalmazást — a folytatáshoz kattints a Tovább gombra.</sys:String>
+    <sys:String x:Key="Tutorial_S2_Title">Panelek</sys:String>
+    <sys:String x:Key="Tutorial_S2_Body">Ezek a kijelzőpaneljeid — a ClickyKeys fő funkciója.\nMinden panel a hozzá rendelt billentyű lenyomásait számolja.</sys:String>
+    <sys:String x:Key="Tutorial_S3_Title">Panel szerkesztése</sys:String>
+    <sys:String x:Key="Tutorial_S3_Body">Kattints bal gombbal bármelyik panelre a szerkesztő megnyitásához és egy billentyű hozzárendeléséhez.</sys:String>
+    <sys:String x:Key="Tutorial_S3_Hint">👆 Kattints a panelre, és próbáld ki</sys:String>
+    <sys:String x:Key="Tutorial_S4_Title">Leírás és billentyű</sys:String>
+    <sys:String x:Key="Tutorial_S4_Body">Írj be egy nevet a Leírás mezőbe.\nAzután kattints a Bemenet gombra, és nyomd meg a követni kívánt billentyűt.</sys:String>
+    <sys:String x:Key="Tutorial_S5_Title">Változások mentése</sys:String>
+    <sys:String x:Key="Tutorial_S5_Body">Erősítsd meg a változásokat a zöld ✔ gombbal, vagy vesd el őket a piros ✖ gombbal.</sys:String>
+    <sys:String x:Key="Tutorial_S6_Title">Megjelenés</sys:String>
+    <sys:String x:Key="Tutorial_S6_Body">Nyisd meg a Megjelenés lapot a színek, a rácsméret, a panelméret, a betűtípusok és egyebek testreszabásához.</sys:String>
+    <sys:String x:Key="Tutorial_S6_Hint">👆 Megjelenés gomb</sys:String>
+    <sys:String x:Key="Tutorial_S7_Title">Változások alkalmazása</sys:String>
+    <sys:String x:Key="Tutorial_S7_Body">Az elrendezés változásai (panelek és rács) azonnal mentődnek. A stílus változásai akkor mentődnek, amikor a Megjelenés alján a Mentés gombra kattintasz.\nA nem mentett stílusváltozások elvesznek, amikor bezárod a Megjelenés ablakot.</sys:String>
+    <sys:String x:Key="Tutorial_S8_Title">Új elrendezés létrehozása</sys:String>
+    <sys:String x:Key="Tutorial_S8_Body">Ha egy változatot új néven szeretnél megtartani, kattints a Mentés másként gombra az Elrendezés vagy a Stílus lapon, adj meg egy nevet, és kattints a Mentés gombra.\nA mentett profilokat a mellette lévő Betöltés gombbal töltheted be.</sys:String>
+    <sys:String x:Key="Tutorial_S9_Title">Nullázás</sys:String>
+    <sys:String x:Key="Tutorial_S9_Body">A Nullázás gomb {0} lenullázza az összes panel számlálóját anélkül, hogy a beállításukat vagy az elrendezést megváltoztatná.</sys:String>
+    <sys:String x:Key="Tutorial_S9_Hint">👆 Nullázás gomb</sys:String>
+    <sys:String x:Key="Tutorial_S10_Title">Kijelző</sys:String>
+    <sys:String x:Key="Tutorial_S10_Body">Vidd az egeret a Kijelző lap fölé az átfedés beállításainak megjelenítéséhez. Próbáljuk ki mindegyiket.</sys:String>
+    <sys:String x:Key="Tutorial_S10_Hint">👆 Vidd az egeret a Kijelző lap fölé</sys:String>
+    <sys:String x:Key="Tutorial_S11_Title">Eszköztár elrejtése</sys:String>
+    <sys:String x:Key="Tutorial_S11_Body">Az Eszköztár elrejtése {0} összecsukja az eszköztárat, így csak a panelek maradnak a képernyőn. Próbáld ki most — az eszköztár visszahozásához nyomd meg a {0} billentyűt.</sys:String>
+    <sys:String x:Key="Tutorial_S11_Hint">👆 Kapcsold be az Eszköztár elrejtését</sys:String>
+    <sys:String x:Key="Tutorial_S12_Title">Átlátszó mód</sys:String>
+    <sys:String x:Key="Tutorial_S12_Body">Az átlátszó mód lebegő átfedéssé alakítja a paneleket streameléshez vagy játékhoz. Bármelyik panelnél fogva húzhatod, az átlátszatlanságot pedig a Megjelenés ▸ Átlátszó mód beállításai menüben állíthatod be. Kapcsold be, és próbáld ki. A húzás csak akkor működik, ha az Átkattintás ki van kapcsolva.</sys:String>
+    <sys:String x:Key="Tutorial_S12_Hint">👆 Kapcsold be az átlátszó módot</sys:String>
+    <sys:String x:Key="Tutorial_S13_Title">Mindig felül és Átkattintás</sys:String>
+    <sys:String x:Key="Tutorial_S13_Body">A Kijelző lapon még két átfedéskapcsoló található: a Mindig felül az ablakot a többi alkalmazás fölött tartja, az Átkattintás pedig átengedi az egérkattintásokat az alatta lévő elemre — ideális játék közben. A Mindig felül nem hat a teljes képernyős módban futó programokra.</sys:String>
+    <sys:String x:Key="Tutorial_S14_Title">Statisztika</sys:String>
+    <sys:String x:Key="Tutorial_S14_Body">A Statisztika lap megmutatja, összesen hány billentyűt nyomtál le.\nAz adataid csak a helyi meghajtódon tárolódnak.</sys:String>
+    <sys:String x:Key="Tutorial_S14_Hint">👆 Statisztika gomb</sys:String>
+    <sys:String x:Key="Tutorial_S15_Title">Továbbiak</sys:String>
+    <sys:String x:Key="Tutorial_S15_Body">Vidd az egeret a Továbbiak lap fölé az Infó lap és a Beállítások ablak megjelenítéséhez.</sys:String>
+    <sys:String x:Key="Tutorial_S15_Hint">👆 Vidd az egeret a Továbbiak lap fölé</sys:String>
+    <sys:String x:Key="Tutorial_S16_Title">Beállítások</sys:String>
+    <sys:String x:Key="Tutorial_S16_Body">A Beállítások ablakban konfigurálhatod az alkalmazást: a futási idő és a billentyűleütések rögzítését, az indítást a rendszerrel, az indítást kis méretben és a felület nyelvét.</sys:String>
+    <sys:String x:Key="Tutorial_S16_Hint">👆 Továbbiak ▸ Beállítások</sys:String>
+    <sys:String x:Key="Tutorial_S17_Title">Infó</sys:String>
+    <sys:String x:Key="Tutorial_S17_Body">Az Infó lapon többet megtudhatsz a ClickyKeys projektről, vagy újra megnézheted ezt az útmutatót.</sys:String>
+    <sys:String x:Key="Tutorial_S17_Hint">👆 Továbbiak ▸ Infó</sys:String>
+    <sys:String x:Key="Tutorial_S18_Title">Ennyi volt!</sys:String>
+    <sys:String x:Key="Tutorial_S18_Body">Jó szórakozást a ClickyKeysszel! 🎉</sys:String>
+
+
+    <!-- Messages / Inbox -->
+    <sys:String x:Key="Main_Messages">Üzenetek</sys:String>
+    <sys:String x:Key="Inbox_Title">Üzenetek</sys:String>
+    <sys:String x:Key="Inbox_Header">Üzenetek</sys:String>
+    <sys:String x:Key="Inbox_Empty">Még nincsenek üzenetek.</sys:String>
+    <sys:String x:Key="Inbox_CountOne">{0} üzenet</sys:String>
+    <sys:String x:Key="Inbox_CountMany">{0} üzenet</sys:String>
+    <sys:String x:Key="Inbox_Read">Megjelenítve</sys:String>
+    <sys:String x:Key="Inbox_Delete">Törlés</sys:String>
+
+    <!-- Template gallery -->
+    <sys:String x:Key="Main_Templates">Sablonok</sys:String>
+    <sys:String x:Key="Templates_Title">Válassz kezdő elrendezést</sys:String>
+    <sys:String x:Key="Templates_Subtitle">Válassz egy előre elkészített panelkészletet. Bármelyik panelt később megváltoztathatod — kattints rá, és nyomd meg a számolni kívánt billentyűt.</sys:String>
+    <sys:String x:Key="Templates_Apply">Sablon használata</sys:String>
+    <sys:String x:Key="Templates_Skip">Most nem</sys:String>
+    <sys:String x:Key="Templates_Hint">A jelenlegi profiljaid megmaradnak — bármikor újra betöltheted őket a Megjelenés ablakban.</sys:String>
+    <sys:String x:Key="Templates_NewBadge">1 ÉV</sys:String>
+    <sys:String x:Key="Templates_CloseAppearanceFirst">A sablon alkalmazása előtt zárd be a Megjelenés ablakot.</sys:String>
+    <sys:String x:Key="Templates_Anniversary_Name">1 éves a ClickyKeys</sys:String>
+    <sys:String x:Key="Templates_Anniversary_Desc">Évfordulós témánk: arany a sötétkéken, WASD, Szóköz, Shift és mindkét egérgomb.</sys:String>
+    <sys:String x:Key="Templates_Shooter_Name">Lövöldözős</sys:String>
+    <sys:String x:Key="Templates_Shooter_Desc">Mozgás, ugrás, újratöltés, lövés és célzás.</sys:String>
+    <sys:String x:Key="Templates_Moba_Name">MOBA</sys:String>
+    <sys:String x:Key="Templates_Moba_Desc">Q W E R képességek, D F varázslatok és egérkattintások.</sys:String>
+    <sys:String x:Key="Templates_Rhythm_Name">Ritmus</sys:String>
+    <sys:String x:Key="Templates_Rhythm_Desc">Négy sáv a D F J K billentyűkön.</sys:String>
+    <sys:String x:Key="Templates_Mouse_Name">Egér</sys:String>
+    <sys:String x:Key="Templates_Mouse_Desc">Bal, jobb és középső gomb, valamint görgetés fel és le.</sys:String>
+    <sys:String x:Key="Templates_Gamepad_Name">Kontroller</sys:String>
+    <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, vállgombok és ravaszok bármilyen kontrolleren.</sys:String>
+    <sys:String x:Key="Templates_Classic_Name">Klasszikus</sys:String>
+    <sys:String x:Key="Templates_Classic_Desc">Az eredeti W S A D elrendezés.</sys:String>
+
+    <!-- Appearance tabs + profile picker -->
+    <sys:String x:Key="Appearance_TabLayout">Elrendezés</sys:String>
+    <sys:String x:Key="Appearance_TabStyle">Stílus</sys:String>
+    <sys:String x:Key="Appearance_StyleProfile">Stílusprofil</sys:String>
+    <sys:String x:Key="Appearance_StyleProfileDesc">Színek, betűtípusok, panelméret és átlátszatlanság. Tölts be egy mentett stílust, vagy mentsd a jelenlegit új profilként.</sys:String>
+    <sys:String x:Key="Appearance_LayoutAutoSave">Az ezen a lapon végzett változások (panelek és rács) azonnal mentődnek a panelprofilba.</sys:String>
+    <sys:String x:Key="Appearance_PanelSize">Panelméret</sys:String>
+    <sys:String x:Key="Appearance_PanelSizeDesc">Állítsd be az egyes panelek szélességét és magasságát.</sys:String>
+    <sys:String x:Key="ProfileLoader_StyleTitle">Stílusprofil betöltése</sys:String>
+    <sys:String x:Key="ProfileLoader_LayoutTitle">Panelprofil betöltése</sys:String>
+    <sys:String x:Key="ProfileLoader_Subtitle">Kattints egy profilra az előnézethez, majd a Betöltés gombra a megtartásához.</sys:String>
+    <sys:String x:Key="ProfileLoader_Active">(aktív)</sys:String>
+
+    <!-- Year in review + milestone badges -->
+    <sys:String x:Key="Year_WindowTitle">Az éved a ClickyKeysszel</sys:String>
+    <sys:String x:Key="Year_Title">Az évem a ClickyKeysszel</sys:String>
+    <sys:String x:Key="Year_Since">{0} óta · {1} nap a ClickyKeysszel</sys:String>
+    <sys:String x:Key="Year_TotalLabel">kattintás és billentyűleütés</sys:String>
+    <sys:String x:Key="Year_Keys">billentyű</sys:String>
+    <sys:String x:Key="Year_Clicks">kattintás</sys:String>
+    <sys:String x:Key="Year_Wheel">görgő</sys:String>
+    <sys:String x:Key="Year_Gamepad">kontroller</sys:String>
+    <sys:String x:Key="Year_Uptime">futó ClickyKeysszel</sys:String>
+    <sys:String x:Key="Year_Pace">bemenet óránként</sys:String>
+    <sys:String x:Key="Year_Hours">{0} óra</sys:String>
+    <sys:String x:Key="Year_Minutes">{0} perc</sys:String>
+    <sys:String x:Key="Year_TopKeys">Leggyakrabban lenyomott billentyűk</sys:String>
+    <sys:String x:Key="Year_Badges">Jelvények: {0} / {1}</sys:String>
+    <sys:String x:Key="Year_ShowTopKeys">Leggyakoribb billentyűk megjelenítése</sys:String>
+    <sys:String x:Key="Year_SaveImage">Kép mentése</sys:String>
+    <sys:String x:Key="Year_CopyImage">Kép másolása</sys:String>
+    <sys:String x:Key="Year_FileName">ClickyKeys - az évem</sys:String>
+    <sys:String x:Key="Year_Saved">Mentve: {0}</sys:String>
+    <sys:String x:Key="Year_SaveFailed">Nem sikerült létrehozni a képet.</sys:String>
+    <sys:String x:Key="Year_Copied">A kép a vágólapra került.</sys:String>
+    <sys:String x:Key="Year_CollectionOff">A billentyűstatisztikák gyűjtése ki van kapcsolva, ezért a számok hiányosak lehetnek.</sys:String>
+    <sys:String x:Key="Stats_YearButton">Az éved</sys:String>
+    <sys:String x:Key="Stats_BadgesHint">A helyi statisztikáid alapján szerezhetők. Vidd az egeret egy jelvény fölé a feltétel megtekintéséhez.</sys:String>
+    <sys:String x:Key="Stats_Badges">Jelvények ({0}/{1})</sys:String>
+    <sys:String x:Key="Milestone_New">ÚJ</sys:String>
+    <sys:String x:Key="Milestone_FirstYear_Name">Első év</sys:String>
+    <sys:String x:Key="Milestone_FirstYear_Desc">Az első évétől velünk vagy a ClickyKeysszel. Köszönjük!</sys:String>
+    <sys:String x:Key="Milestone_Inputs1k_Name">Első ezer</sys:String>
+    <sys:String x:Key="Milestone_Inputs100k_Name">Bemelegítve</sys:String>
+    <sys:String x:Key="Milestone_Inputs1m_Name">Milliomos</sys:String>
+    <sys:String x:Key="Milestone_Inputs10m_Name">Legenda</sys:String>
+    <sys:String x:Key="Milestone_Inputs_Desc">Összesen {0} kattintás és billentyűleütés</sys:String>
+    <sys:String x:Key="Milestone_Uptime10h_Name">Törzsvendég</sys:String>
+    <sys:String x:Key="Milestone_Uptime100h_Name">Maraton</sys:String>
+    <sys:String x:Key="Milestone_Uptime_Desc">{0} óra futó ClickyKeysszel</sys:String>
+    <sys:String x:Key="Milestone_Wheel10k_Name">Görgetés mestere</sys:String>
+    <sys:String x:Key="Milestone_Wheel_Desc">{0} egérgörgő-lépés</sys:String>
+    <sys:String x:Key="Milestone_Gamepad1k_Name">Kontrollerprofi</sys:String>
+    <sys:String x:Key="Milestone_Gamepad_Desc">{0} kontrollergomb-nyomás</sys:String>
+    <sys:String x:Key="Milestone_Days365_Name">Veterán</sys:String>
+    <sys:String x:Key="Milestone_Days_Desc">{0} nap a ClickyKeysszel</sys:String>
+</ResourceDictionary>

@@ -51,14 +51,16 @@ ClickyKeys counts how many times you press chosen keys or mouse buttons and disp
 
 <br>
 
-**🌍 Available in 13 languages**
+**🌍 Available in 20 languages**
 
+![CZ](https://img.shields.io/badge/CZ-%23D7141A?style=flat-square)
 ![DE](https://img.shields.io/badge/DE-%23FFCE00?style=flat-square)
 ![GR](https://img.shields.io/badge/GR-%230D5EAF?style=flat-square)
 ![GB](https://img.shields.io/badge/GB-%23CF142B?style=flat-square)
 ![ES](https://img.shields.io/badge/ES-%23AA151B?style=flat-square)
 ![MX](https://img.shields.io/badge/MX-%23006847?style=flat-square)
 ![FR](https://img.shields.io/badge/FR-%230055A4?style=flat-square)
+![HU](https://img.shields.io/badge/HU-%23477050?style=flat-square)
 ![IT](https://img.shields.io/badge/IT-%23009246?style=flat-square)
 ![NO](https://img.shields.io/badge/NO-%23EF2B2D?style=flat-square)
 ![NL](https://img.shields.io/badge/NL-%23FF6600?style=flat-square)
@@ -66,6 +68,11 @@ ClickyKeys counts how many times you press chosen keys or mouse buttons and disp
 ![PT](https://img.shields.io/badge/PT-%23006600?style=flat-square)
 ![BR](https://img.shields.io/badge/BR-%23009C3B?style=flat-square)
 ![SE](https://img.shields.io/badge/SE-%23006AA7?style=flat-square)
+![TR](https://img.shields.io/badge/TR-%23E30A17?style=flat-square)
+![RU](https://img.shields.io/badge/RU-%230039A6?style=flat-square)
+![CN](https://img.shields.io/badge/CN-%23DE2910?style=flat-square)
+![JP](https://img.shields.io/badge/JP-%23BC002D?style=flat-square)
+![KR](https://img.shields.io/badge/KR-%23003478?style=flat-square)
 <div style="clear: both;"></div>
 
 
