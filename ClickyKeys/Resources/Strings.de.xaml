@@ -293,6 +293,31 @@
     <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, Schultertasten und Trigger auf jedem Controller.</sys:String>
     <sys:String x:Key="Templates_Classic_Name">Klassisch</sys:String>
     <sys:String x:Key="Templates_Classic_Desc">Das ursprüngliche W-S-A-D-Layout.</sys:String>
+    <sys:String x:Key="Templates_Next">Weiter</sys:String>
+    <sys:String x:Key="Templates_Back">Zurück</sys:String>
+    <sys:String x:Key="Styles_Title">Stil auswählen</sys:String>
+    <sys:String x:Key="Styles_Subtitle">Farben und Schriften für deine Felder. Feinabstimmung jederzeit unter Darstellung → Stil.</sys:String>
+    <sys:String x:Key="Styles_Apply">Stil verwenden</sys:String>
+    <sys:String x:Key="Styles_Hint">Ein Stil ändert nur Farben, Schriften und Felddeckkraft — Layout und Feldgröße bleiben unverändert.</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Name">Aktuellen behalten</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Desc">Farben und Schriften bleiben, wie sie sind.</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Name">ClickyKeys wird 1</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Desc">Unser Jubiläumsthema: Gold auf tiefem Marineblau.</sys:String>
+    <sys:String x:Key="Styles_Dark_Name">Dunkel</sys:String>
+    <sys:String x:Key="Styles_Dark_Desc">Ruhige dunkle Felder, passend zu jedem Spiel.</sys:String>
+    <sys:String x:Key="Styles_Cream_Name">Creme</sys:String>
+    <sys:String x:Key="Styles_Cream_Desc">Warme, helle Töne, angenehm für die Augen.</sys:String>
+    <sys:String x:Key="Styles_Blue_Name">Blau</sys:String>
+    <sys:String x:Key="Styles_Blue_Desc">Helle Felder auf kräftig blauem Hintergrund.</sys:String>
+    <sys:String x:Key="Styles_Orange_Name">Orange</sys:String>
+    <sys:String x:Key="Styles_Orange_Desc">Helle Felder auf leuchtend orangem Hintergrund.</sys:String>
+    <sys:String x:Key="Styles_Neon_Name">Neon</sys:String>
+    <sys:String x:Key="Styles_Neon_Desc">Leuchtendes Cyan und Pink auf Schwarz — gut lesbar als Overlay.</sys:String>
+    <sys:String x:Key="Styles_Chroma_Name">Greenscreen</sys:String>
+    <sys:String x:Key="Styles_Chroma_Desc">Einfarbig grüner Hintergrund, bereit für Chroma Key in OBS.</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Name">Regenbogen</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Desc">Animierter Regenbogenhintergrund hinter dunklen Feldern.</sys:String>
+    <sys:String x:Key="Appearance_BrowseStyles">Stile durchsuchen</sys:String>
 
     <!-- Appearance tabs + profile picker -->
     <sys:String x:Key="Appearance_TabLayout">Layout</sys:String>

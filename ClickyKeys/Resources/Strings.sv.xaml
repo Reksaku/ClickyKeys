@@ -293,6 +293,31 @@
     <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, axelknappar och avtryckare på valfri handkontroll.</sys:String>
     <sys:String x:Key="Templates_Classic_Name">Klassisk</sys:String>
     <sys:String x:Key="Templates_Classic_Desc">Den ursprungliga W S A D-layouten.</sys:String>
+    <sys:String x:Key="Templates_Next">Nästa</sys:String>
+    <sys:String x:Key="Templates_Back">Tillbaka</sys:String>
+    <sys:String x:Key="Styles_Title">Välj en stil</sys:String>
+    <sys:String x:Key="Styles_Subtitle">Färger och typsnitt för dina paneler. Du kan finjustera allt senare under Utseende → Stil.</sys:String>
+    <sys:String x:Key="Styles_Apply">Använd stil</sys:String>
+    <sys:String x:Key="Styles_Hint">En stil ändrar bara färger, typsnitt och panelernas opacitet — layouten och panelstorleken förblir oförändrade.</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Name">Behåll nuvarande</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Desc">Låt färger och typsnitt vara som de är.</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Name">ClickyKeys fyller 1</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Desc">Vårt jubileumstema: guld på djup marinblå.</sys:String>
+    <sys:String x:Key="Styles_Dark_Name">Mörk</sys:String>
+    <sys:String x:Key="Styles_Dark_Desc">Lugna mörka paneler som passar alla spel.</sys:String>
+    <sys:String x:Key="Styles_Cream_Name">Kräm</sys:String>
+    <sys:String x:Key="Styles_Cream_Desc">Varma, ljusa toner som är skonsamma för ögonen.</sys:String>
+    <sys:String x:Key="Styles_Blue_Name">Blå</sys:String>
+    <sys:String x:Key="Styles_Blue_Desc">Ljusa paneler på en stark blå bakgrund.</sys:String>
+    <sys:String x:Key="Styles_Orange_Name">Orange</sys:String>
+    <sys:String x:Key="Styles_Orange_Desc">Ljusa paneler på en livfull orange bakgrund.</sys:String>
+    <sys:String x:Key="Styles_Neon_Name">Neon</sys:String>
+    <sys:String x:Key="Styles_Neon_Desc">Klar cyan och rosa på svart — lätt att läsa som överlägg.</sys:String>
+    <sys:String x:Key="Styles_Chroma_Name">Chroma-grön</sys:String>
+    <sys:String x:Key="Styles_Chroma_Desc">Enfärgad grön bakgrund, redo för chroma key i OBS.</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Name">Regnbåge</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Desc">Animerad regnbågsbakgrund bakom mörka paneler.</sys:String>
+    <sys:String x:Key="Appearance_BrowseStyles">Bläddra bland stilar</sys:String>
 
     <!-- Appearance tabs + profile picker -->
     <sys:String x:Key="Appearance_TabLayout">Layout</sys:String>

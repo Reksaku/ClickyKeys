@@ -293,6 +293,31 @@
     <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, bumpers και σκανδάλες σε οποιοδήποτε χειριστήριο.</sys:String>
     <sys:String x:Key="Templates_Classic_Name">Κλασικό</sys:String>
     <sys:String x:Key="Templates_Classic_Desc">Η αρχική διάταξη W S A D.</sys:String>
+    <sys:String x:Key="Templates_Next">Επόμενο</sys:String>
+    <sys:String x:Key="Templates_Back">Πίσω</sys:String>
+    <sys:String x:Key="Styles_Title">Επιλέξτε στυλ</sys:String>
+    <sys:String x:Key="Styles_Subtitle">Χρώματα και γραμματοσειρές για τα πάνελ. Μπορείτε να τα ρυθμίσετε αργότερα στο Εμφάνιση → Στυλ.</sys:String>
+    <sys:String x:Key="Styles_Apply">Χρήση στυλ</sys:String>
+    <sys:String x:Key="Styles_Hint">Το στυλ αλλάζει μόνο χρώματα, γραμματοσειρές και διαφάνεια πάνελ — η διάταξη και το μέγεθος των πάνελ παραμένουν ίδια.</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Name">Διατήρηση τρέχοντος</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Desc">Τα χρώματα και οι γραμματοσειρές μένουν ως έχουν.</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Name">Το ClickyKeys κλείνει 1 χρόνο</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Desc">Το επετειακό μας θέμα: χρυσό σε βαθύ μπλε.</sys:String>
+    <sys:String x:Key="Styles_Dark_Name">Σκούρο</sys:String>
+    <sys:String x:Key="Styles_Dark_Desc">Ήρεμα σκούρα πάνελ που ταιριάζουν σε κάθε παιχνίδι.</sys:String>
+    <sys:String x:Key="Styles_Cream_Name">Κρεμ</sys:String>
+    <sys:String x:Key="Styles_Cream_Desc">Ζεστοί, ανοιχτοί τόνοι, ξεκούραστοι για τα μάτια.</sys:String>
+    <sys:String x:Key="Styles_Blue_Name">Μπλε</sys:String>
+    <sys:String x:Key="Styles_Blue_Desc">Ανοιχτά πάνελ σε έντονο μπλε φόντο.</sys:String>
+    <sys:String x:Key="Styles_Orange_Name">Πορτοκαλί</sys:String>
+    <sys:String x:Key="Styles_Orange_Desc">Ανοιχτά πάνελ σε ζωηρό πορτοκαλί φόντο.</sys:String>
+    <sys:String x:Key="Styles_Neon_Name">Νέον</sys:String>
+    <sys:String x:Key="Styles_Neon_Desc">Φωτεινό κυανό και ροζ σε μαύρο — ευανάγνωστο ως επικάλυψη.</sys:String>
+    <sys:String x:Key="Styles_Chroma_Name">Πράσινο chroma</sys:String>
+    <sys:String x:Key="Styles_Chroma_Desc">Ενιαίο πράσινο φόντο, έτοιμο για chroma key στο OBS.</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Name">Ουράνιο τόξο</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Desc">Κινούμενο φόντο ουράνιου τόξου πίσω από σκούρα πάνελ.</sys:String>
+    <sys:String x:Key="Appearance_BrowseStyles">Περιήγηση στυλ</sys:String>
 
     <!-- Appearance tabs + profile picker -->
     <sys:String x:Key="Appearance_TabLayout">Διάταξη</sys:String>

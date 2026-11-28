@@ -292,6 +292,31 @@
     <sys:String x:Key="Templates_Gamepad_Desc">どのコントローラーでも A B X Y、バンパー、トリガー。</sys:String>
     <sys:String x:Key="Templates_Classic_Name">クラシック</sys:String>
     <sys:String x:Key="Templates_Classic_Desc">元祖 W S A D レイアウト。</sys:String>
+    <sys:String x:Key="Templates_Next">次へ</sys:String>
+    <sys:String x:Key="Templates_Back">戻る</sys:String>
+    <sys:String x:Key="Styles_Title">スタイルを選ぶ</sys:String>
+    <sys:String x:Key="Styles_Subtitle">パネルの色とフォントです。あとから「外観 → スタイル」で細かく調整できます。</sys:String>
+    <sys:String x:Key="Styles_Apply">このスタイルを使う</sys:String>
+    <sys:String x:Key="Styles_Hint">スタイルで変わるのは色・フォント・パネルの不透明度だけです。レイアウトとパネルサイズはそのままです。</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Name">現在のまま</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Desc">色とフォントを今のままにします。</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Name">ClickyKeys 1 周年</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Desc">周年記念テーマ：深いネイビーにゴールド。</sys:String>
+    <sys:String x:Key="Styles_Dark_Name">ダーク</sys:String>
+    <sys:String x:Key="Styles_Dark_Desc">どんなゲームにも合う落ち着いたダークパネル。</sys:String>
+    <sys:String x:Key="Styles_Cream_Name">クリーム</sys:String>
+    <sys:String x:Key="Styles_Cream_Desc">目にやさしい、あたたかみのある明るい色合い。</sys:String>
+    <sys:String x:Key="Styles_Blue_Name">ブルー</sys:String>
+    <sys:String x:Key="Styles_Blue_Desc">鮮やかな青い背景に明るいパネル。</sys:String>
+    <sys:String x:Key="Styles_Orange_Name">オレンジ</sys:String>
+    <sys:String x:Key="Styles_Orange_Desc">鮮やかなオレンジの背景に明るいパネル。</sys:String>
+    <sys:String x:Key="Styles_Neon_Name">ネオン</sys:String>
+    <sys:String x:Key="Styles_Neon_Desc">黒地に明るいシアンとピンク。オーバーレイでも読みやすい。</sys:String>
+    <sys:String x:Key="Styles_Chroma_Name">グリーンバック</sys:String>
+    <sys:String x:Key="Styles_Chroma_Desc">単色の緑背景。OBS のクロマキーにそのまま使えます。</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Name">レインボー</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Desc">ダークパネルの背後で動く虹色の背景。</sys:String>
+    <sys:String x:Key="Appearance_BrowseStyles">スタイル一覧</sys:String>
 
     <!-- Appearance tabs + profile picker -->
     <sys:String x:Key="Appearance_TabLayout">レイアウト</sys:String>

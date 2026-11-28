@@ -292,6 +292,31 @@
     <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, bumpers and triggers on any controller.</sys:String>
     <sys:String x:Key="Templates_Classic_Name">Classic</sys:String>
     <sys:String x:Key="Templates_Classic_Desc">The original W S A D layout.</sys:String>
+    <sys:String x:Key="Templates_Next">Next</sys:String>
+    <sys:String x:Key="Templates_Back">Back</sys:String>
+    <sys:String x:Key="Styles_Title">Pick a style</sys:String>
+    <sys:String x:Key="Styles_Subtitle">Colours and fonts for your panels. You can fine-tune everything later in Appearance → Style.</sys:String>
+    <sys:String x:Key="Styles_Apply">Use style</sys:String>
+    <sys:String x:Key="Styles_Hint">A style changes only colours, fonts and panel opacity — your layout and panel size stay as they are.</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Name">Keep current</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Desc">Leave colours and fonts as they are now.</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Name">ClickyKeys turns 1</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Desc">Our anniversary theme: gold on deep navy.</sys:String>
+    <sys:String x:Key="Styles_Dark_Name">Dark</sys:String>
+    <sys:String x:Key="Styles_Dark_Desc">Calm dark panels that suit any game.</sys:String>
+    <sys:String x:Key="Styles_Cream_Name">Cream</sys:String>
+    <sys:String x:Key="Styles_Cream_Desc">Warm, light tones that are easy on the eyes.</sys:String>
+    <sys:String x:Key="Styles_Blue_Name">Blue</sys:String>
+    <sys:String x:Key="Styles_Blue_Desc">Light panels on a strong blue background.</sys:String>
+    <sys:String x:Key="Styles_Orange_Name">Orange</sys:String>
+    <sys:String x:Key="Styles_Orange_Desc">Light panels on a vivid orange background.</sys:String>
+    <sys:String x:Key="Styles_Neon_Name">Neon</sys:String>
+    <sys:String x:Key="Styles_Neon_Desc">Bright cyan and pink on black — easy to read as an overlay.</sys:String>
+    <sys:String x:Key="Styles_Chroma_Name">Chroma green</sys:String>
+    <sys:String x:Key="Styles_Chroma_Desc">Solid green background, ready for chroma key in OBS.</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Name">Rainbow</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Desc">Animated rainbow background behind dark panels.</sys:String>
+    <sys:String x:Key="Appearance_BrowseStyles">Browse styles</sys:String>
 
     <!-- Appearance tabs + profile picker -->
     <sys:String x:Key="Appearance_TabLayout">Layout</sys:String>

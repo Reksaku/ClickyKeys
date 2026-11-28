@@ -292,6 +292,31 @@
     <sys:String x:Key="Templates_Gamepad_Desc">Herhangi bir kumandada A B X Y, omuz tuşları ve tetikler.</sys:String>
     <sys:String x:Key="Templates_Classic_Name">Klasik</sys:String>
     <sys:String x:Key="Templates_Classic_Desc">Orijinal W S A D düzeni.</sys:String>
+    <sys:String x:Key="Templates_Next">İleri</sys:String>
+    <sys:String x:Key="Templates_Back">Geri</sys:String>
+    <sys:String x:Key="Styles_Title">Bir stil seçin</sys:String>
+    <sys:String x:Key="Styles_Subtitle">Panelleriniz için renkler ve yazı tipleri. Her şeyi daha sonra Görünüm → Stil bölümünden ayarlayabilirsiniz.</sys:String>
+    <sys:String x:Key="Styles_Apply">Stili kullan</sys:String>
+    <sys:String x:Key="Styles_Hint">Stil yalnızca renkleri, yazı tiplerini ve panel opaklığını değiştirir; düzen ve panel boyutu aynı kalır.</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Name">Mevcut kalsın</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Desc">Renkler ve yazı tipleri olduğu gibi kalır.</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Name">ClickyKeys 1 yaşında</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Desc">Yıl dönümü temamız: koyu lacivert üzerinde altın.</sys:String>
+    <sys:String x:Key="Styles_Dark_Name">Koyu</sys:String>
+    <sys:String x:Key="Styles_Dark_Desc">Her oyuna uyan sakin, koyu paneller.</sys:String>
+    <sys:String x:Key="Styles_Cream_Name">Krem</sys:String>
+    <sys:String x:Key="Styles_Cream_Desc">Gözü yormayan sıcak, açık tonlar.</sys:String>
+    <sys:String x:Key="Styles_Blue_Name">Mavi</sys:String>
+    <sys:String x:Key="Styles_Blue_Desc">Güçlü mavi arka plan üzerinde açık paneller.</sys:String>
+    <sys:String x:Key="Styles_Orange_Name">Turuncu</sys:String>
+    <sys:String x:Key="Styles_Orange_Desc">Canlı turuncu arka plan üzerinde açık paneller.</sys:String>
+    <sys:String x:Key="Styles_Neon_Name">Neon</sys:String>
+    <sys:String x:Key="Styles_Neon_Desc">Siyah üzerinde parlak camgöbeği ve pembe; kaplama olarak kolay okunur.</sys:String>
+    <sys:String x:Key="Styles_Chroma_Name">Chroma yeşili</sys:String>
+    <sys:String x:Key="Styles_Chroma_Desc">Düz yeşil arka plan, OBS’te chroma key için hazır.</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Name">Gökkuşağı</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Desc">Koyu panellerin arkasında hareketli gökkuşağı arka planı.</sys:String>
+    <sys:String x:Key="Appearance_BrowseStyles">Stillere göz at</sys:String>
 
     <!-- Appearance tabs + profile picker -->
     <sys:String x:Key="Appearance_TabLayout">Düzen</sys:String>

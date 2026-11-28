@@ -464,6 +464,25 @@ namespace ClickyKeys
                 revert: RevertAppearanceFile));
         }
 
+        // Built-in style gallery, previewed on the current layout. The picked
+        // style is written as its own profile and behaves like one picked in
+        // the profile loader: shown live, saved by Save, reverted by Exit.
+        private void Click_BrowseStyles(object? sender, RoutedEventArgs e)
+        {
+            if (_mainOverlay is not ITemplateHost host)
+                return;
+
+            var gallery = new TemplatesWindow(host.CurrentLayout, _appearance, ApplyStylePreset) { Owner = this };
+            gallery.ShowDialog();
+        }
+
+        private void ApplyStylePreset(StylePreset style)
+        {
+            new AppearanceService(style.FileName).Save(style.ApplyTo(_appearance));
+            LoadAppearanceFile(style.FileName);
+            SelectAppearanceFile(style.FileName);
+        }
+
         // ---- Panels profile (Layout tab) ----
 
         // Panels profile picker. Loading applies the layout (with its grid)

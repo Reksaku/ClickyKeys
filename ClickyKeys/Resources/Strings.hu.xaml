@@ -292,6 +292,31 @@
     <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, vállgombok és ravaszok bármilyen kontrolleren.</sys:String>
     <sys:String x:Key="Templates_Classic_Name">Klasszikus</sys:String>
     <sys:String x:Key="Templates_Classic_Desc">Az eredeti W S A D elrendezés.</sys:String>
+    <sys:String x:Key="Templates_Next">Tovább</sys:String>
+    <sys:String x:Key="Templates_Back">Vissza</sys:String>
+    <sys:String x:Key="Styles_Title">Válassz stílust</sys:String>
+    <sys:String x:Key="Styles_Subtitle">A panelek színei és betűtípusai. Később mindent finomhangolhatsz a Megjelenés → Stílus menüben.</sys:String>
+    <sys:String x:Key="Styles_Apply">Stílus használata</sys:String>
+    <sys:String x:Key="Styles_Hint">A stílus csak a színeket, a betűtípusokat és a panelek átlátszóságát változtatja meg — az elrendezés és a panelméret marad.</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Name">Jelenlegi megtartása</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Desc">A színek és betűtípusok maradnak a régiek.</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Name">1 éves a ClickyKeys</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Desc">Évfordulós témánk: arany sötét tengerészkéken.</sys:String>
+    <sys:String x:Key="Styles_Dark_Name">Sötét</sys:String>
+    <sys:String x:Key="Styles_Dark_Desc">Nyugodt, sötét panelek bármilyen játékhoz.</sys:String>
+    <sys:String x:Key="Styles_Cream_Name">Krém</sys:String>
+    <sys:String x:Key="Styles_Cream_Desc">Meleg, világos árnyalatok, kíméletesek a szemnek.</sys:String>
+    <sys:String x:Key="Styles_Blue_Name">Kék</sys:String>
+    <sys:String x:Key="Styles_Blue_Desc">Világos panelek erős kék háttéren.</sys:String>
+    <sys:String x:Key="Styles_Orange_Name">Narancs</sys:String>
+    <sys:String x:Key="Styles_Orange_Desc">Világos panelek élénk narancs háttéren.</sys:String>
+    <sys:String x:Key="Styles_Neon_Name">Neon</sys:String>
+    <sys:String x:Key="Styles_Neon_Desc">Élénk cián és rózsaszín feketén — átfedésként is jól olvasható.</sys:String>
+    <sys:String x:Key="Styles_Chroma_Name">Krómazöld</sys:String>
+    <sys:String x:Key="Styles_Chroma_Desc">Egyszínű zöld háttér, kész a chroma keyhez az OBS-ben.</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Name">Szivárvány</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Desc">Animált szivárványos háttér sötét panelek mögött.</sys:String>
+    <sys:String x:Key="Appearance_BrowseStyles">Stílusok böngészése</sys:String>
 
     <!-- Appearance tabs + profile picker -->
     <sys:String x:Key="Appearance_TabLayout">Elrendezés</sys:String>

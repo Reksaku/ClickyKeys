@@ -1193,18 +1193,19 @@ namespace ClickyKeys
         /// user saved: editable, reloadable from the Appearance window, and the
         /// previously active profiles stay on disk untouched.
         /// </summary>
-        public void ApplyTemplate(PanelTemplate template)
+        public void ApplyTemplate(PanelTemplate template, StylePreset? style)
         {
             try
             {
-                if (template.Theme != null)
+                if (style != null)
                 {
-                    // Themed template: its own appearance profile (colours).
-                    var themePath = Path.Combine(
+                    // The style becomes its own appearance profile, built on the
+                    // current one so panel size and opacity settings carry over.
+                    var stylePath = Path.Combine(
                         Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData),
-                        "ClickyKeys", "settings", template.ThemeFileName);
-                    new AppearanceService(template.ThemeFileName).Save(template.Theme);
-                    ApplyAppearanceProfile(themePath);
+                        "ClickyKeys", "settings", style.FileName);
+                    new AppearanceService(style.FileName).Save(style.ApplyTo(_appearanceConfiguration));
+                    ApplyAppearanceProfile(stylePath);
                 }
 
                 // The grid travels with the panels profile, so layout-only
@@ -1216,6 +1217,21 @@ namespace ClickyKeys
             catch (Exception ex)
             {
                 Debug.WriteLine($"ApplyTemplate({template.Id}) failed: {ex}");
+            }
+        }
+
+        /// <summary>Active grid and panel labels, for style previews.</summary>
+        public LayoutPreview CurrentLayout
+        {
+            get
+            {
+                int rows = _appearanceConfiguration.GridRows;
+                int cols = _appearanceConfiguration.GridColumns;
+                var labels = _panel_settings.Panels
+                    .Take(rows * cols)
+                    .Select(p => p.Input == InputType.None ? "" : p.Description)
+                    .ToList();
+                return new LayoutPreview(rows, cols, labels);
             }
         }
 

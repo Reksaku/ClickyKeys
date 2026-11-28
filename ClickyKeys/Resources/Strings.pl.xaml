@@ -292,6 +292,31 @@
     <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, bumpery i spusty na dowolnym kontrolerze.</sys:String>
     <sys:String x:Key="Templates_Classic_Name">Klasyczny</sys:String>
     <sys:String x:Key="Templates_Classic_Desc">Oryginalny układ W S A D.</sys:String>
+    <sys:String x:Key="Templates_Next">Dalej</sys:String>
+    <sys:String x:Key="Templates_Back">Wstecz</sys:String>
+    <sys:String x:Key="Styles_Title">Wybierz styl</sys:String>
+    <sys:String x:Key="Styles_Subtitle">Kolory i czcionki paneli. Wszystko możesz później dopracować w Wygląd → Styl.</sys:String>
+    <sys:String x:Key="Styles_Apply">Użyj stylu</sys:String>
+    <sys:String x:Key="Styles_Hint">Styl zmienia tylko kolory, czcionki i przezroczystość paneli — układ i rozmiar paneli zostają bez zmian.</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Name">Zostaw obecny</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Desc">Kolory i czcionki pozostaną takie jak teraz.</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Name">ClickyKeys kończy rok</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Desc">Nasz rocznicowy motyw: złoto na głębokim granacie.</sys:String>
+    <sys:String x:Key="Styles_Dark_Name">Ciemny</sys:String>
+    <sys:String x:Key="Styles_Dark_Desc">Spokojne, ciemne panele pasujące do każdej gry.</sys:String>
+    <sys:String x:Key="Styles_Cream_Name">Kremowy</sys:String>
+    <sys:String x:Key="Styles_Cream_Desc">Ciepłe, jasne odcienie, przyjazne dla oczu.</sys:String>
+    <sys:String x:Key="Styles_Blue_Name">Niebieski</sys:String>
+    <sys:String x:Key="Styles_Blue_Desc">Jasne panele na mocnym niebieskim tle.</sys:String>
+    <sys:String x:Key="Styles_Orange_Name">Pomarańczowy</sys:String>
+    <sys:String x:Key="Styles_Orange_Desc">Jasne panele na żywym pomarańczowym tle.</sys:String>
+    <sys:String x:Key="Styles_Neon_Name">Neon</sys:String>
+    <sys:String x:Key="Styles_Neon_Desc">Jaskrawy cyjan i róż na czerni — czytelny jako nakładka.</sys:String>
+    <sys:String x:Key="Styles_Chroma_Name">Zielone tło (chroma)</sys:String>
+    <sys:String x:Key="Styles_Chroma_Desc">Jednolite zielone tło, gotowe do kluczowania chroma w OBS.</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Name">Tęcza</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Desc">Animowane tęczowe tło za ciemnymi panelami.</sys:String>
+    <sys:String x:Key="Appearance_BrowseStyles">Przeglądaj style</sys:String>
 
     <!-- Appearance tabs + profile picker -->
     <sys:String x:Key="Appearance_TabLayout">Układ</sys:String>

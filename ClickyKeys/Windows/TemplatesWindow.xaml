@@ -6,7 +6,7 @@
         xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
         mc:Ignorable="d"
         Title="{DynamicResource Templates_Title}"
-        Height="640" Width="660" MinWidth="520" MinHeight="420"
+        Height="660" Width="700" MinWidth="560" MinHeight="440"
         WindowStartupLocation="CenterOwner"
         Background="{DynamicResource MaterialDesignPaper}"
         TextElement.FontFamily="Segoe UI"
@@ -27,7 +27,8 @@
                 <TextBlock x:Name="HeaderText"
                            Text="{DynamicResource Templates_Title}"
                            FontSize="24" FontWeight="Bold"/>
-                <TextBlock Text="{DynamicResource Templates_Subtitle}"
+                <TextBlock x:Name="SubtitleText"
+                           Text="{DynamicResource Templates_Subtitle}"
                            FontSize="13" TextWrapping="Wrap"
                            Foreground="{DynamicResource MaterialDesignBodyLight}"/>
             </StackPanel>
@@ -45,9 +46,16 @@
                     Margin="8,0,0,0"
                     x:Name="ApplyButton"
                     IsEnabled="False"
-                    Content="{DynamicResource Templates_Apply}"
+                    Content="{DynamicResource Templates_Next}"
                     Style="{StaticResource MaterialDesignRaisedButton}"
                     Click="Click_Apply"/>
+            <Button DockPanel.Dock="Right"
+                    Margin="8,0,0,0"
+                    x:Name="BackButton"
+                    Visibility="Collapsed"
+                    Content="{DynamicResource Templates_Back}"
+                    Style="{StaticResource MaterialDesignFlatButton}"
+                    Click="Click_Back"/>
             <Button DockPanel.Dock="Right"
                     Margin="8,0,0,0"
                     x:Name="SkipButton"
@@ -55,7 +63,8 @@
                     Style="{StaticResource MaterialDesignFlatButton}"
                     IsCancel="True"
                     Click="Click_Skip"/>
-            <TextBlock Text="{DynamicResource Templates_Hint}"
+            <TextBlock x:Name="HintText"
+                       Text="{DynamicResource Templates_Hint}"
                        FontSize="11" TextWrapping="Wrap" VerticalAlignment="Center"
                        Foreground="{DynamicResource MaterialDesignBodyLight}"/>
         </DockPanel>

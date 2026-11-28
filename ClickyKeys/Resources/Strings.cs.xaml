@@ -292,6 +292,31 @@
     <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, bumpery a spouště na jakémkoli ovladači.</sys:String>
     <sys:String x:Key="Templates_Classic_Name">Klasické</sys:String>
     <sys:String x:Key="Templates_Classic_Desc">Původní rozložení W S A D.</sys:String>
+    <sys:String x:Key="Templates_Next">Další</sys:String>
+    <sys:String x:Key="Templates_Back">Zpět</sys:String>
+    <sys:String x:Key="Styles_Title">Vyberte styl</sys:String>
+    <sys:String x:Key="Styles_Subtitle">Barvy a písma panelů. Vše můžete později doladit ve Vzhled → Styl.</sys:String>
+    <sys:String x:Key="Styles_Apply">Použít styl</sys:String>
+    <sys:String x:Key="Styles_Hint">Styl mění jen barvy, písma a průhlednost panelů — rozložení a velikost panelů zůstávají stejné.</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Name">Ponechat současný</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Desc">Barvy a písma zůstanou tak, jak jsou.</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Name">ClickyKeys slaví 1 rok</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Desc">Naše výroční téma: zlatá na tmavě námořnické modré.</sys:String>
+    <sys:String x:Key="Styles_Dark_Name">Tmavý</sys:String>
+    <sys:String x:Key="Styles_Dark_Desc">Klidné tmavé panely, které se hodí ke každé hře.</sys:String>
+    <sys:String x:Key="Styles_Cream_Name">Krémový</sys:String>
+    <sys:String x:Key="Styles_Cream_Desc">Teplé světlé odstíny, šetrné k očím.</sys:String>
+    <sys:String x:Key="Styles_Blue_Name">Modrý</sys:String>
+    <sys:String x:Key="Styles_Blue_Desc">Světlé panely na sytě modrém pozadí.</sys:String>
+    <sys:String x:Key="Styles_Orange_Name">Oranžový</sys:String>
+    <sys:String x:Key="Styles_Orange_Desc">Světlé panely na zářivě oranžovém pozadí.</sys:String>
+    <sys:String x:Key="Styles_Neon_Name">Neon</sys:String>
+    <sys:String x:Key="Styles_Neon_Desc">Jasná azurová a růžová na černé — dobře čitelné jako překryv.</sys:String>
+    <sys:String x:Key="Styles_Chroma_Name">Zelené plátno</sys:String>
+    <sys:String x:Key="Styles_Chroma_Desc">Jednolité zelené pozadí připravené pro chroma key v OBS.</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Name">Duha</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Desc">Animované duhové pozadí za tmavými panely.</sys:String>
+    <sys:String x:Key="Appearance_BrowseStyles">Procházet styly</sys:String>
 
     <!-- Appearance tabs + profile picker -->
     <sys:String x:Key="Appearance_TabLayout">Rozložení</sys:String>

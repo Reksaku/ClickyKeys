@@ -293,6 +293,31 @@
     <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, gâchettes hautes et basses sur n'importe quelle manette.</sys:String>
     <sys:String x:Key="Templates_Classic_Name">Classique</sys:String>
     <sys:String x:Key="Templates_Classic_Desc">La disposition W S A D d'origine.</sys:String>
+    <sys:String x:Key="Templates_Next">Suivant</sys:String>
+    <sys:String x:Key="Templates_Back">Retour</sys:String>
+    <sys:String x:Key="Styles_Title">Choisissez un style</sys:String>
+    <sys:String x:Key="Styles_Subtitle">Couleurs et polices de vos panneaux. Vous pourrez tout ajuster plus tard dans Apparence → Style.</sys:String>
+    <sys:String x:Key="Styles_Apply">Utiliser le style</sys:String>
+    <sys:String x:Key="Styles_Hint">Un style ne change que les couleurs, les polices et l’opacité des panneaux — la disposition et la taille des panneaux restent identiques.</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Name">Garder l’actuel</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Desc">Conserver les couleurs et les polices actuelles.</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Name">ClickyKeys fête ses 1 an</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Desc">Notre thème anniversaire : or sur bleu marine profond.</sys:String>
+    <sys:String x:Key="Styles_Dark_Name">Sombre</sys:String>
+    <sys:String x:Key="Styles_Dark_Desc">Des panneaux sombres et sobres, adaptés à tous les jeux.</sys:String>
+    <sys:String x:Key="Styles_Cream_Name">Crème</sys:String>
+    <sys:String x:Key="Styles_Cream_Desc">Des tons clairs et chaleureux, doux pour les yeux.</sys:String>
+    <sys:String x:Key="Styles_Blue_Name">Bleu</sys:String>
+    <sys:String x:Key="Styles_Blue_Desc">Panneaux clairs sur un fond bleu intense.</sys:String>
+    <sys:String x:Key="Styles_Orange_Name">Orange</sys:String>
+    <sys:String x:Key="Styles_Orange_Desc">Panneaux clairs sur un fond orange vif.</sys:String>
+    <sys:String x:Key="Styles_Neon_Name">Néon</sys:String>
+    <sys:String x:Key="Styles_Neon_Desc">Cyan et rose vifs sur noir — bien lisible en overlay.</sys:String>
+    <sys:String x:Key="Styles_Chroma_Name">Fond vert (chroma)</sys:String>
+    <sys:String x:Key="Styles_Chroma_Desc">Fond vert uni, prêt pour l’incrustation chroma dans OBS.</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Name">Arc-en-ciel</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Desc">Fond arc-en-ciel animé derrière des panneaux sombres.</sys:String>
+    <sys:String x:Key="Appearance_BrowseStyles">Parcourir les styles</sys:String>
 
     <!-- Appearance tabs + profile picker -->
     <sys:String x:Key="Appearance_TabLayout">Disposition</sys:String>

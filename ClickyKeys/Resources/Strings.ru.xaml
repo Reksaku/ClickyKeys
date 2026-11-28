@@ -292,6 +292,31 @@
     <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, бамперы и триггеры на любом контроллере.</sys:String>
     <sys:String x:Key="Templates_Classic_Name">Классика</sys:String>
     <sys:String x:Key="Templates_Classic_Desc">Исходная раскладка W S A D.</sys:String>
+    <sys:String x:Key="Templates_Next">Далее</sys:String>
+    <sys:String x:Key="Templates_Back">Назад</sys:String>
+    <sys:String x:Key="Styles_Title">Выберите стиль</sys:String>
+    <sys:String x:Key="Styles_Subtitle">Цвета и шрифты панелей. Всё можно настроить позже в разделе «Внешний вид → Стиль».</sys:String>
+    <sys:String x:Key="Styles_Apply">Применить стиль</sys:String>
+    <sys:String x:Key="Styles_Hint">Стиль меняет только цвета, шрифты и прозрачность панелей — раскладка и размер панелей остаются прежними.</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Name">Оставить текущий</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Desc">Цвета и шрифты останутся как есть.</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Name">ClickyKeys исполнился год</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Desc">Наша юбилейная тема: золото на тёмно-синем.</sys:String>
+    <sys:String x:Key="Styles_Dark_Name">Тёмный</sys:String>
+    <sys:String x:Key="Styles_Dark_Desc">Спокойные тёмные панели для любой игры.</sys:String>
+    <sys:String x:Key="Styles_Cream_Name">Кремовый</sys:String>
+    <sys:String x:Key="Styles_Cream_Desc">Тёплые светлые тона, приятные для глаз.</sys:String>
+    <sys:String x:Key="Styles_Blue_Name">Синий</sys:String>
+    <sys:String x:Key="Styles_Blue_Desc">Светлые панели на насыщенном синем фоне.</sys:String>
+    <sys:String x:Key="Styles_Orange_Name">Оранжевый</sys:String>
+    <sys:String x:Key="Styles_Orange_Desc">Светлые панели на ярком оранжевом фоне.</sys:String>
+    <sys:String x:Key="Styles_Neon_Name">Неон</sys:String>
+    <sys:String x:Key="Styles_Neon_Desc">Яркие голубой и розовый на чёрном — хорошо читается как оверлей.</sys:String>
+    <sys:String x:Key="Styles_Chroma_Name">Хромакей</sys:String>
+    <sys:String x:Key="Styles_Chroma_Desc">Однотонный зелёный фон, готовый для хромакея в OBS.</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Name">Радуга</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Desc">Анимированный радужный фон за тёмными панелями.</sys:String>
+    <sys:String x:Key="Appearance_BrowseStyles">Обзор стилей</sys:String>
 
     <!-- Appearance tabs + profile picker -->
     <sys:String x:Key="Appearance_TabLayout">Раскладка</sys:String>

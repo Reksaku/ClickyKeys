@@ -292,6 +292,31 @@
     <sys:String x:Key="Templates_Gamepad_Desc">어떤 컨트롤러든 A B X Y, 범퍼, 트리거.</sys:String>
     <sys:String x:Key="Templates_Classic_Name">클래식</sys:String>
     <sys:String x:Key="Templates_Classic_Desc">원래의 W S A D 레이아웃.</sys:String>
+    <sys:String x:Key="Templates_Next">다음</sys:String>
+    <sys:String x:Key="Templates_Back">뒤로</sys:String>
+    <sys:String x:Key="Styles_Title">스타일 선택</sys:String>
+    <sys:String x:Key="Styles_Subtitle">패널의 색상과 글꼴입니다. 나중에 모양 → 스타일에서 세부 조정할 수 있습니다.</sys:String>
+    <sys:String x:Key="Styles_Apply">스타일 사용</sys:String>
+    <sys:String x:Key="Styles_Hint">스타일은 색상, 글꼴, 패널 불투명도만 바꿉니다. 레이아웃과 패널 크기는 그대로 유지됩니다.</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Name">현재 유지</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Desc">색상과 글꼴을 지금 그대로 둡니다.</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Name">ClickyKeys 1주년</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Desc">1주년 테마: 짙은 네이비 위의 골드.</sys:String>
+    <sys:String x:Key="Styles_Dark_Name">다크</sys:String>
+    <sys:String x:Key="Styles_Dark_Desc">어떤 게임에도 어울리는 차분한 어두운 패널.</sys:String>
+    <sys:String x:Key="Styles_Cream_Name">크림</sys:String>
+    <sys:String x:Key="Styles_Cream_Desc">눈이 편안한 따뜻하고 밝은 색조.</sys:String>
+    <sys:String x:Key="Styles_Blue_Name">블루</sys:String>
+    <sys:String x:Key="Styles_Blue_Desc">강렬한 파란 배경 위의 밝은 패널.</sys:String>
+    <sys:String x:Key="Styles_Orange_Name">오렌지</sys:String>
+    <sys:String x:Key="Styles_Orange_Desc">선명한 주황 배경 위의 밝은 패널.</sys:String>
+    <sys:String x:Key="Styles_Neon_Name">네온</sys:String>
+    <sys:String x:Key="Styles_Neon_Desc">검정 바탕의 밝은 청록색과 분홍색. 오버레이로도 잘 보입니다.</sys:String>
+    <sys:String x:Key="Styles_Chroma_Name">크로마 그린</sys:String>
+    <sys:String x:Key="Styles_Chroma_Desc">단색 초록 배경으로 OBS 크로마 키에 바로 사용할 수 있습니다.</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Name">레인보우</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Desc">어두운 패널 뒤로 움직이는 무지개 배경.</sys:String>
+    <sys:String x:Key="Appearance_BrowseStyles">스타일 둘러보기</sys:String>
 
     <!-- Appearance tabs + profile picker -->
     <sys:String x:Key="Appearance_TabLayout">레이아웃</sys:String>

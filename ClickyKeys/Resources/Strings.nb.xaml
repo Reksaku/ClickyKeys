@@ -293,6 +293,31 @@
     <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, skulderknapper og avtrekkere på hvilken som helst kontroller.</sys:String>
     <sys:String x:Key="Templates_Classic_Name">Klassisk</sys:String>
     <sys:String x:Key="Templates_Classic_Desc">Det opprinnelige W S A D-oppsettet.</sys:String>
+    <sys:String x:Key="Templates_Next">Neste</sys:String>
+    <sys:String x:Key="Templates_Back">Tilbake</sys:String>
+    <sys:String x:Key="Styles_Title">Velg en stil</sys:String>
+    <sys:String x:Key="Styles_Subtitle">Farger og skrifter for panelene. Du kan finjustere alt senere under Utseende → Stil.</sys:String>
+    <sys:String x:Key="Styles_Apply">Bruk stil</sys:String>
+    <sys:String x:Key="Styles_Hint">En stil endrer bare farger, skrifter og panelgjennomsiktighet — oppsettet og panelstørrelsen forblir uendret.</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Name">Behold nåværende</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Desc">La farger og skrifter være som nå.</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Name">ClickyKeys fyller 1</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Desc">Jubileumstemaet vårt: gull på dyp marineblå.</sys:String>
+    <sys:String x:Key="Styles_Dark_Name">Mørk</sys:String>
+    <sys:String x:Key="Styles_Dark_Desc">Rolige mørke paneler som passer til alle spill.</sys:String>
+    <sys:String x:Key="Styles_Cream_Name">Krem</sys:String>
+    <sys:String x:Key="Styles_Cream_Desc">Varme, lyse toner som er skånsomme for øynene.</sys:String>
+    <sys:String x:Key="Styles_Blue_Name">Blå</sys:String>
+    <sys:String x:Key="Styles_Blue_Desc">Lyse paneler på sterk blå bakgrunn.</sys:String>
+    <sys:String x:Key="Styles_Orange_Name">Oransje</sys:String>
+    <sys:String x:Key="Styles_Orange_Desc">Lyse paneler på livlig oransje bakgrunn.</sys:String>
+    <sys:String x:Key="Styles_Neon_Name">Neon</sys:String>
+    <sys:String x:Key="Styles_Neon_Desc">Skarp cyan og rosa på svart — lett å lese som overlegg.</sys:String>
+    <sys:String x:Key="Styles_Chroma_Name">Chroma-grønn</sys:String>
+    <sys:String x:Key="Styles_Chroma_Desc">Ensfarget grønn bakgrunn, klar for chroma key i OBS.</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Name">Regnbue</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Desc">Animert regnbuebakgrunn bak mørke paneler.</sys:String>
+    <sys:String x:Key="Appearance_BrowseStyles">Bla gjennom stiler</sys:String>
 
     <!-- Appearance tabs + profile picker -->
     <sys:String x:Key="Appearance_TabLayout">Oppsett</sys:String>

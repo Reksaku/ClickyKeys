@@ -48,20 +48,17 @@ namespace ClickyKeys.Tests
         }
 
         [Fact]
-        public void ExactlyOneFeaturedThemedAnniversaryTemplate()
+        public void ExactlyOneFeaturedTemplateAndItPreselectsTheAnniversaryStyle()
         {
             var featured = Assert.Single(PanelTemplates.All, t => t.Featured);
-            Assert.NotNull(featured.Theme);
+            Assert.Equal(StylePresets.AnniversaryId, featured.StyleId);
         }
 
         [Fact]
-        public void ThemedTemplatesStoreTheirOwnGridSize()
+        public void EveryTemplateStyleIdNamesAnExistingStyle()
         {
-            foreach (var template in PanelTemplates.All.Where(t => t.Theme != null))
-            {
-                Assert.Equal(template.Rows, template.Theme!.GridRows);
-                Assert.Equal(template.Columns, template.Theme.GridColumns);
-            }
+            foreach (var template in PanelTemplates.All.Where(t => t.StyleId != null))
+                Assert.NotNull(StylePresets.Find(template.StyleId));
         }
     }
 }

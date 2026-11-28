@@ -293,6 +293,31 @@
     <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, botones superiores y gatillos en cualquier mando.</sys:String>
     <sys:String x:Key="Templates_Classic_Name">Clásico</sys:String>
     <sys:String x:Key="Templates_Classic_Desc">La distribución W S A D original.</sys:String>
+    <sys:String x:Key="Templates_Next">Siguiente</sys:String>
+    <sys:String x:Key="Templates_Back">Atrás</sys:String>
+    <sys:String x:Key="Styles_Title">Elige un estilo</sys:String>
+    <sys:String x:Key="Styles_Subtitle">Colores y fuentes para tus paneles. Puedes ajustarlo todo después en Apariencia → Estilo.</sys:String>
+    <sys:String x:Key="Styles_Apply">Usar estilo</sys:String>
+    <sys:String x:Key="Styles_Hint">Un estilo solo cambia colores, fuentes y opacidad de los paneles: la disposición y el tamaño de los paneles no cambian.</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Name">Mantener actual</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Desc">Deja los colores y las fuentes como están.</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Name">ClickyKeys cumple 1 año</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Desc">Nuestro tema de aniversario: dorado sobre azul marino.</sys:String>
+    <sys:String x:Key="Styles_Dark_Name">Oscuro</sys:String>
+    <sys:String x:Key="Styles_Dark_Desc">Paneles oscuros y sobrios para cualquier juego.</sys:String>
+    <sys:String x:Key="Styles_Cream_Name">Crema</sys:String>
+    <sys:String x:Key="Styles_Cream_Desc">Tonos claros y cálidos, agradables a la vista.</sys:String>
+    <sys:String x:Key="Styles_Blue_Name">Azul</sys:String>
+    <sys:String x:Key="Styles_Blue_Desc">Paneles claros sobre un fondo azul intenso.</sys:String>
+    <sys:String x:Key="Styles_Orange_Name">Naranja</sys:String>
+    <sys:String x:Key="Styles_Orange_Desc">Paneles claros sobre un fondo naranja vivo.</sys:String>
+    <sys:String x:Key="Styles_Neon_Name">Neón</sys:String>
+    <sys:String x:Key="Styles_Neon_Desc">Cian y rosa brillantes sobre negro: fácil de leer como superposición.</sys:String>
+    <sys:String x:Key="Styles_Chroma_Name">Verde croma</sys:String>
+    <sys:String x:Key="Styles_Chroma_Desc">Fondo verde liso, listo para la clave de croma en OBS.</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Name">Arcoíris</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Desc">Fondo arcoíris animado detrás de paneles oscuros.</sys:String>
+    <sys:String x:Key="Appearance_BrowseStyles">Ver estilos</sys:String>
 
     <!-- Appearance tabs + profile picker -->
     <sys:String x:Key="Appearance_TabLayout">Diseño</sys:String>

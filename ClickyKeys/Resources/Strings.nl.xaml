@@ -293,6 +293,31 @@
     <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, bumpers en triggers op elke controller.</sys:String>
     <sys:String x:Key="Templates_Classic_Name">Klassiek</sys:String>
     <sys:String x:Key="Templates_Classic_Desc">De oorspronkelijke W S A D-indeling.</sys:String>
+    <sys:String x:Key="Templates_Next">Volgende</sys:String>
+    <sys:String x:Key="Templates_Back">Terug</sys:String>
+    <sys:String x:Key="Styles_Title">Kies een stijl</sys:String>
+    <sys:String x:Key="Styles_Subtitle">Kleuren en lettertypen voor je panelen. Je kunt alles later verfijnen via Weergave → Stijl.</sys:String>
+    <sys:String x:Key="Styles_Apply">Stijl gebruiken</sys:String>
+    <sys:String x:Key="Styles_Hint">Een stijl wijzigt alleen kleuren, lettertypen en paneeldekking — je indeling en paneelgrootte blijven zoals ze zijn.</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Name">Huidige behouden</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Desc">Laat kleuren en lettertypen zoals ze nu zijn.</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Name">ClickyKeys wordt 1</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Desc">Ons jubileumthema: goud op diep marineblauw.</sys:String>
+    <sys:String x:Key="Styles_Dark_Name">Donker</sys:String>
+    <sys:String x:Key="Styles_Dark_Desc">Rustige donkere panelen die bij elke game passen.</sys:String>
+    <sys:String x:Key="Styles_Cream_Name">Crème</sys:String>
+    <sys:String x:Key="Styles_Cream_Desc">Warme, lichte tinten die prettig zijn voor de ogen.</sys:String>
+    <sys:String x:Key="Styles_Blue_Name">Blauw</sys:String>
+    <sys:String x:Key="Styles_Blue_Desc">Lichte panelen op een krachtige blauwe achtergrond.</sys:String>
+    <sys:String x:Key="Styles_Orange_Name">Oranje</sys:String>
+    <sys:String x:Key="Styles_Orange_Desc">Lichte panelen op een felle oranje achtergrond.</sys:String>
+    <sys:String x:Key="Styles_Neon_Name">Neon</sys:String>
+    <sys:String x:Key="Styles_Neon_Desc">Fel cyaan en roze op zwart — goed leesbaar als overlay.</sys:String>
+    <sys:String x:Key="Styles_Chroma_Name">Chroma-groen</sys:String>
+    <sys:String x:Key="Styles_Chroma_Desc">Effen groene achtergrond, klaar voor chroma key in OBS.</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Name">Regenboog</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Desc">Geanimeerde regenboogachtergrond achter donkere panelen.</sys:String>
+    <sys:String x:Key="Appearance_BrowseStyles">Stijlen bekijken</sys:String>
 
     <!-- Appearance tabs + profile picker -->
     <sys:String x:Key="Appearance_TabLayout">Indeling</sys:String>

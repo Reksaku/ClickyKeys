@@ -242,6 +242,11 @@
                                     Content="{DynamicResource Common_Load}"
                                     Style="{StaticResource MaterialDesignFlatButton}"
                                     Click="Click_Load"/>
+                            <Button DockPanel.Dock="Left"
+                                    x:Name="BrowseStylesButton"
+                                    Content="{DynamicResource Appearance_BrowseStyles}"
+                                    Style="{StaticResource MaterialDesignOutlinedButton}"
+                                    Click="Click_BrowseStyles"/>
                         </DockPanel>
                         </StackPanel>
                     </Expander>

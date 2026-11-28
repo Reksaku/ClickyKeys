@@ -292,6 +292,31 @@
     <sys:String x:Key="Templates_Gamepad_Desc">任意手柄上的 A B X Y、肩键和扳机键。</sys:String>
     <sys:String x:Key="Templates_Classic_Name">经典</sys:String>
     <sys:String x:Key="Templates_Classic_Desc">最初的 W S A D 布局。</sys:String>
+    <sys:String x:Key="Templates_Next">下一步</sys:String>
+    <sys:String x:Key="Templates_Back">返回</sys:String>
+    <sys:String x:Key="Styles_Title">选择样式</sys:String>
+    <sys:String x:Key="Styles_Subtitle">面板的颜色和字体。之后可以随时在“外观 → 样式”中细调。</sys:String>
+    <sys:String x:Key="Styles_Apply">使用样式</sys:String>
+    <sys:String x:Key="Styles_Hint">样式只会更改颜色、字体和面板不透明度，布局和面板大小保持不变。</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Name">保持当前</sys:String>
+    <sys:String x:Key="Styles_KeepCurrent_Desc">颜色和字体保持现状。</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Name">ClickyKeys 一周年</sys:String>
+    <sys:String x:Key="Styles_Anniversary_Desc">我们的周年主题：深海军蓝上的金色。</sys:String>
+    <sys:String x:Key="Styles_Dark_Name">深色</sys:String>
+    <sys:String x:Key="Styles_Dark_Desc">沉稳的深色面板，适合任何游戏。</sys:String>
+    <sys:String x:Key="Styles_Cream_Name">奶油</sys:String>
+    <sys:String x:Key="Styles_Cream_Desc">温暖柔和的浅色调，看着舒服。</sys:String>
+    <sys:String x:Key="Styles_Blue_Name">蓝色</sys:String>
+    <sys:String x:Key="Styles_Blue_Desc">浓郁蓝色背景上的浅色面板。</sys:String>
+    <sys:String x:Key="Styles_Orange_Name">橙色</sys:String>
+    <sys:String x:Key="Styles_Orange_Desc">鲜艳橙色背景上的浅色面板。</sys:String>
+    <sys:String x:Key="Styles_Neon_Name">霓虹</sys:String>
+    <sys:String x:Key="Styles_Neon_Desc">黑底上的亮青色和粉色，作为叠加层也清晰易读。</sys:String>
+    <sys:String x:Key="Styles_Chroma_Name">绿幕</sys:String>
+    <sys:String x:Key="Styles_Chroma_Desc">纯绿色背景，可直接在 OBS 中抠像。</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Name">彩虹</sys:String>
+    <sys:String x:Key="Styles_Rainbow_Desc">深色面板后方的动态彩虹背景。</sys:String>
+    <sys:String x:Key="Appearance_BrowseStyles">浏览样式</sys:String>
 
     <!-- Appearance tabs + profile picker -->
     <sys:String x:Key="Appearance_TabLayout">布局</sys:String>

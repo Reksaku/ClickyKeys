@@ -8,8 +8,9 @@ namespace ClickyKeys
     /// <summary>
     /// A ready-made starting layout shown in the template gallery
     /// (<see cref="TemplatesWindow"/>). Applying it writes a regular panels
-    /// profile (and, for themed templates, a regular appearance profile), so
-    /// the result can be edited, saved and reloaded like any other profile.
+    /// profile, so the result can be edited, saved and reloaded like any
+    /// other profile. Colours come from the separate style step
+    /// (<see cref="StylePresets"/>).
     /// </summary>
     public sealed class PanelTemplate
     {
@@ -29,18 +30,15 @@ namespace ClickyKeys
         /// <see cref="Rows"/> × <see cref="Columns"/>.</summary>
         public required IReadOnlyList<PanelsSettings> Panels { get; init; }
 
-        /// <summary>Optional colour theme. Null = keep the user's current
-        /// appearance and only change the grid.</summary>
-        public AppearanceConfiguration? Theme { get; init; }
+        /// <summary>Id of the <see cref="StylePreset"/> preselected in the
+        /// gallery's style step. Null = "Keep current" is preselected.</summary>
+        public string? StyleId { get; init; }
 
         /// <summary>Highlighted in the gallery (e.g. the anniversary theme).</summary>
         public bool Featured { get; init; }
 
         /// <summary>File name of the panels profile this template writes.</summary>
         public string PanelsFileName => $"Template - {Id}.json";
-
-        /// <summary>File name of the appearance profile a themed template writes.</summary>
-        public string ThemeFileName => $"Template - {Id}.json";
 
         /// <summary>
         /// Builds a full <see cref="PanelState"/> padded to
@@ -103,19 +101,6 @@ namespace ClickyKeys
         private static PanelsSettings G(int code, string label) =>
             new() { Input = InputType.Gamepad, KeyCode = Key.None, GamepadButton = code, Description = label };
 
-        /// <summary>The one-year anniversary colour theme (gold on deep navy).</summary>
-        private static AppearanceConfiguration AnniversaryTheme() => new()
-        {
-            Version = BuildInfo.Version,
-            GridRows = 2,
-            GridColumns = 4,
-            BackgroundColor = "#FF1B1933",
-            PanelsColor = "#FF2E2A57",
-            KeysTextColor = "#FFFFC94D",
-            ValuesTextColor = "#FFFFF4D6",
-            PanelOpacity = 90,
-        };
-
         public static IReadOnlyList<PanelTemplate> All { get; } =
         [
             new PanelTemplate
@@ -125,7 +110,7 @@ namespace ClickyKeys
                 DescriptionKey = "Templates_Anniversary_Desc",
                 Rows = 2, Columns = 4,
                 Featured = true,
-                Theme = AnniversaryTheme(),
+                StyleId = StylePresets.AnniversaryId,
                 Panels =
                 [
                     K(Key.W, "W"), K(Key.A, "A"), K(Key.S, "S"), K(Key.D, "D"),
