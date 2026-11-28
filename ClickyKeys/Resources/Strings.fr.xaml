@@ -227,9 +227,9 @@
     <sys:String x:Key="Tutorial_S6_Body">Ouvrez l'onglet Apparence pour personnaliser les couleurs, la taille de la grille, la taille du panneau, les polices et bien plus.</sys:String>
     <sys:String x:Key="Tutorial_S6_Hint">👆 Bouton Apparence</sys:String>
     <sys:String x:Key="Tutorial_S7_Title">Appliquer les modifications</sys:String>
-    <sys:String x:Key="Tutorial_S7_Body">Cliquez sur Enregistrer en bas d'Apparence pour enregistrer votre disposition actuelle et remplacer le profil actuel.\nLes modifications non enregistrées seront annulées après la fermeture de l'onglet Apparence.</sys:String>
+    <sys:String x:Key="Tutorial_S7_Body">Les modifications de disposition (panneaux et grille) sont enregistrées immédiatement. Les modifications de style le sont en cliquant sur Enregistrer en bas d'Apparence.\nLes modifications de style non enregistrées sont perdues à la fermeture d'Apparence.</sys:String>
     <sys:String x:Key="Tutorial_S8_Title">Créer une nouvelle disposition</sys:String>
-    <sys:String x:Key="Tutorial_S8_Body">Cliquez sur Enregistrer sous en bas d'Apparence pour enregistrer votre disposition sous un nouveau nom. Saisissez un nouveau nom de profil et cliquez sur Enregistrer.\nLes profils enregistrés peuvent être chargés depuis l'onglet Charger.</sys:String>
+    <sys:String x:Key="Tutorial_S8_Body">Pour garder une version sous un autre nom, cliquez sur Enregistrer sous dans l'onglet Disposition ou Style, saisissez un nom et cliquez sur Enregistrer.\nLes profils enregistrés se chargent avec le bouton Charger à côté.</sys:String>
     <sys:String x:Key="Tutorial_S9_Title">Réinitialiser</sys:String>
     <sys:String x:Key="Tutorial_S9_Body">Le bouton Réinitialiser {0} remet à zéro tous les compteurs des panneaux sans modifier leur configuration ni leur disposition.</sys:String>
     <sys:String x:Key="Tutorial_S9_Hint">👆 Bouton Réinitialiser</sys:String>
@@ -293,4 +293,17 @@
     <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, gâchettes hautes et basses sur n'importe quelle manette.</sys:String>
     <sys:String x:Key="Templates_Classic_Name">Classique</sys:String>
     <sys:String x:Key="Templates_Classic_Desc">La disposition W S A D d'origine.</sys:String>
+
+    <!-- Appearance tabs + profile picker -->
+    <sys:String x:Key="Appearance_TabLayout">Disposition</sys:String>
+    <sys:String x:Key="Appearance_TabStyle">Style</sys:String>
+    <sys:String x:Key="Appearance_StyleProfile">Profil de style</sys:String>
+    <sys:String x:Key="Appearance_StyleProfileDesc">Couleurs, polices, taille des panneaux et opacité. Chargez un style enregistré ou enregistrez l'actuel comme nouveau profil.</sys:String>
+    <sys:String x:Key="Appearance_LayoutAutoSave">Les modifications de cet onglet (panneaux et grille) sont enregistrées immédiatement dans le profil de panneaux.</sys:String>
+    <sys:String x:Key="Appearance_PanelSize">Taille des panneaux</sys:String>
+    <sys:String x:Key="Appearance_PanelSizeDesc">Définissez la largeur et la hauteur de chaque panneau.</sys:String>
+    <sys:String x:Key="ProfileLoader_StyleTitle">Charger un profil de style</sys:String>
+    <sys:String x:Key="ProfileLoader_LayoutTitle">Charger un profil de panneaux</sys:String>
+    <sys:String x:Key="ProfileLoader_Subtitle">Cliquez sur un profil pour le prévisualiser, puis sur Charger pour le garder.</sys:String>
+    <sys:String x:Key="ProfileLoader_Active">(actif)</sys:String>
 </ResourceDictionary>

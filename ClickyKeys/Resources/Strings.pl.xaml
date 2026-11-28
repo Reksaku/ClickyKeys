@@ -226,9 +226,9 @@
     <sys:String x:Key="Tutorial_S6_Body">Otwórz kartę Wygląd, aby dostosować kolory, rozmiar siatki, rozmiar panelu, czcionki i więcej.</sys:String>
     <sys:String x:Key="Tutorial_S6_Hint">👆 Przycisk Wygląd</sys:String>
     <sys:String x:Key="Tutorial_S7_Title">Stosowanie zmian</sys:String>
-    <sys:String x:Key="Tutorial_S7_Body">Kliknij Zapisz na dole karty Wygląd, aby zapisać bieżący układ i nadpisać aktualny profil.\nNiezapisane zmiany zostaną odrzucone po zamknięciu karty Wygląd.</sys:String>
+    <sys:String x:Key="Tutorial_S7_Body">Zmiany układu (panele i siatka) zapisują się od razu. Zmiany stylu zapisujesz przyciskiem Zapisz na dole okna Wygląd.\nNiezapisane zmiany stylu zostaną odrzucone po zamknięciu okna Wygląd.</sys:String>
     <sys:String x:Key="Tutorial_S8_Title">Tworzenie nowego układu</sys:String>
-    <sys:String x:Key="Tutorial_S8_Body">Kliknij Zapisz jako na dole karty Wygląd, aby zapisać układ pod nową nazwą. Wpisz nazwę nowego profilu i kliknij Zapisz.\nZapisane profile można wczytać z karty Wczytaj.</sys:String>
+    <sys:String x:Key="Tutorial_S8_Body">Aby zachować wersję pod nową nazwą, kliknij Zapisz jako w zakładce Układ lub Styl, wpisz nazwę i kliknij Zapisz.\nZapisane profile wczytasz przyciskiem Wczytaj obok.</sys:String>
     <sys:String x:Key="Tutorial_S9_Title">Reset</sys:String>
     <sys:String x:Key="Tutorial_S9_Body">Przycisk Reset {0} zeruje wszystkie liczniki paneli, nie zmieniając ich konfiguracji ani układu.</sys:String>
     <sys:String x:Key="Tutorial_S9_Hint">👆 Przycisk Reset</sys:String>
@@ -292,4 +292,17 @@
     <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, bumpery i spusty na dowolnym kontrolerze.</sys:String>
     <sys:String x:Key="Templates_Classic_Name">Klasyczny</sys:String>
     <sys:String x:Key="Templates_Classic_Desc">Oryginalny układ W S A D.</sys:String>
+
+    <!-- Appearance tabs + profile picker -->
+    <sys:String x:Key="Appearance_TabLayout">Układ</sys:String>
+    <sys:String x:Key="Appearance_TabStyle">Styl</sys:String>
+    <sys:String x:Key="Appearance_StyleProfile">Profil wyglądu</sys:String>
+    <sys:String x:Key="Appearance_StyleProfileDesc">Kolory, czcionki, rozmiar paneli i przezroczystość. Wczytaj zapisany styl lub zapisz bieżący jako nowy profil.</sys:String>
+    <sys:String x:Key="Appearance_LayoutAutoSave">Zmiany w tej zakładce (panele i siatka) zapisują się w profilu paneli od razu.</sys:String>
+    <sys:String x:Key="Appearance_PanelSize">Rozmiar paneli</sys:String>
+    <sys:String x:Key="Appearance_PanelSizeDesc">Ustaw szerokość i wysokość każdego panelu.</sys:String>
+    <sys:String x:Key="ProfileLoader_StyleTitle">Wczytaj profil wyglądu</sys:String>
+    <sys:String x:Key="ProfileLoader_LayoutTitle">Wczytaj profil paneli</sys:String>
+    <sys:String x:Key="ProfileLoader_Subtitle">Kliknij profil, aby zobaczyć podgląd, a potem Wczytaj, aby go zachować.</sys:String>
+    <sys:String x:Key="ProfileLoader_Active">(aktywny)</sys:String>
 </ResourceDictionary>

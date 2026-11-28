@@ -229,9 +229,9 @@
     <sys:String x:Key="Tutorial_S6_Body">Abra o separador Aspeto para personalizar cores, tamanho da grelha, tamanho do painel, tipos de letra e muito mais.</sys:String>
     <sys:String x:Key="Tutorial_S6_Hint">👆 Botão Aspeto</sys:String>
     <sys:String x:Key="Tutorial_S7_Title">Aplicar alterações</sys:String>
-    <sys:String x:Key="Tutorial_S7_Body">Clique em Guardar na parte inferior de Aspeto para guardar o esquema atual e substituir o perfil atual.\nAs alterações não guardadas serão descartadas após fechar o separador Aspeto.</sys:String>
+    <sys:String x:Key="Tutorial_S7_Body">As alterações do esquema (painéis e grelha) são guardadas de imediato. As alterações de estilo são guardadas ao clicar em Guardar, na parte inferior de Aparência.\nAs alterações de estilo não guardadas são descartadas ao fechar Aparência.</sys:String>
     <sys:String x:Key="Tutorial_S8_Title">Criar um novo esquema</sys:String>
-    <sys:String x:Key="Tutorial_S8_Body">Clique em Guardar como na parte inferior de Aspeto para guardar o esquema com um novo nome. Introduza um novo nome de perfil e clique em Guardar.\nOs perfis guardados podem ser carregados no separador Carregar.</sys:String>
+    <sys:String x:Key="Tutorial_S8_Body">Para manter uma versão com outro nome, clique em Guardar como no separador Esquema ou Estilo, escreva um nome e clique em Guardar.\nOs perfis guardados carregam-se com o botão Carregar ao lado.</sys:String>
     <sys:String x:Key="Tutorial_S9_Title">Repor</sys:String>
     <sys:String x:Key="Tutorial_S9_Body">O botão Repor {0} coloca a zero todos os contadores dos painéis sem alterar a sua configuração ou disposição.</sys:String>
     <sys:String x:Key="Tutorial_S9_Hint">👆 Botão Repor</sys:String>
@@ -295,4 +295,17 @@
     <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, botões superiores e gatilhos em qualquer comando.</sys:String>
     <sys:String x:Key="Templates_Classic_Name">Clássico</sys:String>
     <sys:String x:Key="Templates_Classic_Desc">O esquema W S A D original.</sys:String>
+
+    <!-- Appearance tabs + profile picker -->
+    <sys:String x:Key="Appearance_TabLayout">Esquema</sys:String>
+    <sys:String x:Key="Appearance_TabStyle">Estilo</sys:String>
+    <sys:String x:Key="Appearance_StyleProfile">Perfil de estilo</sys:String>
+    <sys:String x:Key="Appearance_StyleProfileDesc">Cores, tipos de letra, tamanho dos painéis e opacidade. Carregue um estilo guardado ou guarde o atual como um novo perfil.</sys:String>
+    <sys:String x:Key="Appearance_LayoutAutoSave">As alterações neste separador (painéis e grelha) são guardadas no perfil de painéis de imediato.</sys:String>
+    <sys:String x:Key="Appearance_PanelSize">Tamanho dos painéis</sys:String>
+    <sys:String x:Key="Appearance_PanelSizeDesc">Defina a largura e a altura de cada painel.</sys:String>
+    <sys:String x:Key="ProfileLoader_StyleTitle">Carregar perfil de estilo</sys:String>
+    <sys:String x:Key="ProfileLoader_LayoutTitle">Carregar perfil de painéis</sys:String>
+    <sys:String x:Key="ProfileLoader_Subtitle">Clique num perfil para o pré-visualizar e depois em Carregar para o manter.</sys:String>
+    <sys:String x:Key="ProfileLoader_Active">(ativo)</sys:String>
 </ResourceDictionary>

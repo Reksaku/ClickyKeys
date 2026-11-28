@@ -226,9 +226,9 @@
     <sys:String x:Key="Tutorial_S6_Body">Open the Appearance tab to customise colours, grid size, panel size, fonts, and more.</sys:String>
     <sys:String x:Key="Tutorial_S6_Hint">👆 Appearance button</sys:String>
     <sys:String x:Key="Tutorial_S7_Title">Applying changes</sys:String>
-    <sys:String x:Key="Tutorial_S7_Body">Click Save at the bottom of Appearance to save your current layout and override current profile.\nUnsaved changes will be discarded after closing Appearance tab.</sys:String>
+    <sys:String x:Key="Tutorial_S7_Body">Layout changes (panels and grid) are saved right away. Style changes are saved when you click Save at the bottom of Appearance.\nUnsaved style changes are discarded when you close Appearance.</sys:String>
     <sys:String x:Key="Tutorial_S8_Title">Creating a new layout</sys:String>
-    <sys:String x:Key="Tutorial_S8_Body">Click Save As at the bottom of Appearance to save your layout under a new name. Enter a new profile name and click Save.\nSaved profiles can be loaded from the Load tab.</sys:String>
+    <sys:String x:Key="Tutorial_S8_Body">To keep a version under a new name, click Save As in the Layout or Style tab, enter a name and click Save.\nSaved profiles can be loaded with the Load button next to it.</sys:String>
     <sys:String x:Key="Tutorial_S9_Title">Reset</sys:String>
     <sys:String x:Key="Tutorial_S9_Body">The Reset button {0} clears all panel counters without changing their configuration or layout.</sys:String>
     <sys:String x:Key="Tutorial_S9_Hint">👆 Reset button</sys:String>
@@ -292,4 +292,17 @@
     <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, bumpers and triggers on any controller.</sys:String>
     <sys:String x:Key="Templates_Classic_Name">Classic</sys:String>
     <sys:String x:Key="Templates_Classic_Desc">The original W S A D layout.</sys:String>
+
+    <!-- Appearance tabs + profile picker -->
+    <sys:String x:Key="Appearance_TabLayout">Layout</sys:String>
+    <sys:String x:Key="Appearance_TabStyle">Style</sys:String>
+    <sys:String x:Key="Appearance_StyleProfile">Style profile</sys:String>
+    <sys:String x:Key="Appearance_StyleProfileDesc">Colours, fonts, panel size and opacity. Load a saved style or save the current one as a new profile.</sys:String>
+    <sys:String x:Key="Appearance_LayoutAutoSave">Changes in this tab (panels and grid) are saved to the panels profile right away.</sys:String>
+    <sys:String x:Key="Appearance_PanelSize">Panel size</sys:String>
+    <sys:String x:Key="Appearance_PanelSizeDesc">Set the width and height of each panel.</sys:String>
+    <sys:String x:Key="ProfileLoader_StyleTitle">Load style profile</sys:String>
+    <sys:String x:Key="ProfileLoader_LayoutTitle">Load panels profile</sys:String>
+    <sys:String x:Key="ProfileLoader_Subtitle">Click a profile to preview it, then Load to keep it.</sys:String>
+    <sys:String x:Key="ProfileLoader_Active">(active)</sys:String>
 </ResourceDictionary>

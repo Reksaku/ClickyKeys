@@ -227,9 +227,9 @@
     <sys:String x:Key="Tutorial_S6_Body">Åpne Utseende-fanen for å tilpasse farger, rutenettstørrelse, panelstørrelse, skrifttyper og mer.</sys:String>
     <sys:String x:Key="Tutorial_S6_Hint">👆 Utseende-knappen</sys:String>
     <sys:String x:Key="Tutorial_S7_Title">Bruke endringer</sys:String>
-    <sys:String x:Key="Tutorial_S7_Body">Klikk Lagre nederst i Utseende for å lagre det gjeldende oppsettet og overskrive gjeldende profil.\nUlagrede endringer forkastes etter at Utseende-fanen lukkes.</sys:String>
+    <sys:String x:Key="Tutorial_S7_Body">Endringer i oppsettet (paneler og rutenett) lagres med en gang. Stilendringer lagres når du klikker Lagre nederst i Utseende.\nUlagrede stilendringer forkastes når du lukker Utseende.</sys:String>
     <sys:String x:Key="Tutorial_S8_Title">Opprette et nytt oppsett</sys:String>
-    <sys:String x:Key="Tutorial_S8_Body">Klikk Lagre som nederst i Utseende for å lagre oppsettet under et nytt navn. Skriv inn et nytt profilnavn og klikk Lagre.\nLagrede profiler kan lastes inn fra Last inn-fanen.</sys:String>
+    <sys:String x:Key="Tutorial_S8_Body">For å beholde en versjon under et nytt navn klikker du Lagre som i fanen Oppsett eller Stil, skriver inn et navn og klikker Lagre.\nLagrede profiler lastes inn med Last inn-knappen ved siden av.</sys:String>
     <sys:String x:Key="Tutorial_S9_Title">Tilbakestill</sys:String>
     <sys:String x:Key="Tutorial_S9_Body">Knappen Tilbakestill {0} nullstiller alle panel-tellere uten å endre konfigurasjonen eller oppsettet deres.</sys:String>
     <sys:String x:Key="Tutorial_S9_Hint">👆 Knappen Tilbakestill</sys:String>
@@ -293,4 +293,17 @@
     <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, skulderknapper og avtrekkere på hvilken som helst kontroller.</sys:String>
     <sys:String x:Key="Templates_Classic_Name">Klassisk</sys:String>
     <sys:String x:Key="Templates_Classic_Desc">Det opprinnelige W S A D-oppsettet.</sys:String>
+
+    <!-- Appearance tabs + profile picker -->
+    <sys:String x:Key="Appearance_TabLayout">Oppsett</sys:String>
+    <sys:String x:Key="Appearance_TabStyle">Stil</sys:String>
+    <sys:String x:Key="Appearance_StyleProfile">Stilprofil</sys:String>
+    <sys:String x:Key="Appearance_StyleProfileDesc">Farger, skrifttyper, panelstørrelse og gjennomsiktighet. Last inn en lagret stil eller lagre den nåværende som en ny profil.</sys:String>
+    <sys:String x:Key="Appearance_LayoutAutoSave">Endringer i denne fanen (paneler og rutenett) lagres i panelprofilen med en gang.</sys:String>
+    <sys:String x:Key="Appearance_PanelSize">Panelstørrelse</sys:String>
+    <sys:String x:Key="Appearance_PanelSizeDesc">Angi bredden og høyden på hvert panel.</sys:String>
+    <sys:String x:Key="ProfileLoader_StyleTitle">Last inn stilprofil</sys:String>
+    <sys:String x:Key="ProfileLoader_LayoutTitle">Last inn panelprofil</sys:String>
+    <sys:String x:Key="ProfileLoader_Subtitle">Klikk på en profil for forhåndsvisning, og deretter Last inn for å beholde den.</sys:String>
+    <sys:String x:Key="ProfileLoader_Active">(aktiv)</sys:String>
 </ResourceDictionary>

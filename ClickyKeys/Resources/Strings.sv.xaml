@@ -227,9 +227,9 @@
     <sys:String x:Key="Tutorial_S6_Body">Öppna fliken Utseende för att anpassa färger, rutnätsstorlek, panelstorlek, teckensnitt och mer.</sys:String>
     <sys:String x:Key="Tutorial_S6_Hint">👆 Knappen Utseende</sys:String>
     <sys:String x:Key="Tutorial_S7_Title">Tillämpa ändringar</sys:String>
-    <sys:String x:Key="Tutorial_S7_Body">Klicka på Spara längst ner i Utseende för att spara din nuvarande layout och skriva över den aktuella profilen.\nOsparade ändringar kasseras när fliken Utseende stängs.</sys:String>
+    <sys:String x:Key="Tutorial_S7_Body">Layoutändringar (paneler och rutnät) sparas direkt. Stiländringar sparas när du klickar på Spara längst ned i Utseende.\nOsparade stiländringar försvinner när du stänger Utseende.</sys:String>
     <sys:String x:Key="Tutorial_S8_Title">Skapa en ny layout</sys:String>
-    <sys:String x:Key="Tutorial_S8_Body">Klicka på Spara som längst ner i Utseende för att spara din layout under ett nytt namn. Ange ett nytt profilnamn och klicka på Spara.\nSparade profiler kan läsas in från fliken Läs in.</sys:String>
+    <sys:String x:Key="Tutorial_S8_Body">För att behålla en version under ett nytt namn klickar du på Spara som på fliken Layout eller Stil, anger ett namn och klickar på Spara.\nSparade profiler laddas med knappen Ladda bredvid.</sys:String>
     <sys:String x:Key="Tutorial_S9_Title">Återställ</sys:String>
     <sys:String x:Key="Tutorial_S9_Body">Knappen Återställ {0} nollställer alla panelräknare utan att ändra deras konfiguration eller layout.</sys:String>
     <sys:String x:Key="Tutorial_S9_Hint">👆 Knappen Återställ</sys:String>
@@ -293,4 +293,17 @@
     <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, axelknappar och avtryckare på valfri handkontroll.</sys:String>
     <sys:String x:Key="Templates_Classic_Name">Klassisk</sys:String>
     <sys:String x:Key="Templates_Classic_Desc">Den ursprungliga W S A D-layouten.</sys:String>
+
+    <!-- Appearance tabs + profile picker -->
+    <sys:String x:Key="Appearance_TabLayout">Layout</sys:String>
+    <sys:String x:Key="Appearance_TabStyle">Stil</sys:String>
+    <sys:String x:Key="Appearance_StyleProfile">Stilprofil</sys:String>
+    <sys:String x:Key="Appearance_StyleProfileDesc">Färger, typsnitt, panelstorlek och opacitet. Ladda en sparad stil eller spara den nuvarande som en ny profil.</sys:String>
+    <sys:String x:Key="Appearance_LayoutAutoSave">Ändringar på den här fliken (paneler och rutnät) sparas direkt i panelprofilen.</sys:String>
+    <sys:String x:Key="Appearance_PanelSize">Panelstorlek</sys:String>
+    <sys:String x:Key="Appearance_PanelSizeDesc">Ange bredd och höjd för varje panel.</sys:String>
+    <sys:String x:Key="ProfileLoader_StyleTitle">Ladda stilprofil</sys:String>
+    <sys:String x:Key="ProfileLoader_LayoutTitle">Ladda panelprofil</sys:String>
+    <sys:String x:Key="ProfileLoader_Subtitle">Klicka på en profil för förhandsvisning och sedan på Ladda för att behålla den.</sys:String>
+    <sys:String x:Key="ProfileLoader_Active">(aktiv)</sys:String>
 </ResourceDictionary>

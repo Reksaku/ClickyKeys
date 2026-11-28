@@ -20,7 +20,7 @@
             <RowDefinition Height="Auto"/>
         </Grid.RowDefinitions>
 
-        <!-- Header: icon + title + subtitle, matching PanelLoader / Appearance. -->
+        <!-- Header: icon + title + subtitle, matching ProfileLoader / Appearance. -->
         <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,12" VerticalAlignment="Top">
             <Image Width="60" Height="60" Source="/Resources/Buttons/appearance_icon.png" Margin="0,-5,12,0"/>
             <StackPanel VerticalAlignment="Center" MaxWidth="540">

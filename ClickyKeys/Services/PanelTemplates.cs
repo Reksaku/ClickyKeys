@@ -49,7 +49,12 @@ namespace ClickyKeys
         /// </summary>
         public PanelState BuildPanelState()
         {
-            var state = new PanelState { Version = BuildInfo.Version };
+            var state = new PanelState
+            {
+                Version = BuildInfo.Version,
+                GridRows = Rows,
+                GridColumns = Columns,
+            };
             for (int i = 0; i < PanelTemplates.PanelSlots; i++)
             {
                 if (i < Panels.Count)

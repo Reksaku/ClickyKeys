@@ -1,4 +1,4 @@
-<Window
+﻿<Window
     x:Class="ClickyKeys.Appearance"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
@@ -11,7 +11,7 @@
     mc:Ignorable="d"
     Closing="Window_Closed"
     Title="{DynamicResource Appearance_Title}"
-    Width="510" 
+    Width="530"
     SizeToContent="Height"
     MaxHeight="1035"
     WindowStartupLocation="CenterOwner"
@@ -98,18 +98,19 @@
             </StackPanel>
         </StackPanel>
 
-        <!-- Main content. MaxHeight caps how tall the window grows: below it the
-             window shrink-wraps the expanded panels; above it the content
-             scrolls here instead of pushing the window off-screen. -->
-        <ScrollViewer x:Name="ContentScroller"
-                      Grid.Row="1" VerticalScrollBarVisibility="Auto" Grid.ColumnSpan="2"
-                      MaxHeight="820"
-                      ScrollChanged="ContentScroller_ScrollChanged">
-            <!-- Right margin keeps a 5px gap between the cards and the
-                 vertical scrollbar. -->
-            <StackPanel Margin="0,10,5,8">
+        <!-- Two tabs: Layout (panels profile + its grid, saved immediately)
+             and Style (appearance profile, saved with the footer's Save).
+             Each tab scrolls on its own; MaxHeight caps how tall the window
+             grows so tall content scrolls instead of leaving the screen. -->
+        <TabControl x:Name="Tabs" Grid.Row="1" Grid.ColumnSpan="2" Margin="0,10,0,0"
+                    Background="Transparent" BorderThickness="0">
 
-                <!-- ===================== Grid size ===================== -->
+            <!-- ======================= Layout ======================= -->
+            <TabItem x:Name="LayoutTab" Header="{DynamicResource Appearance_TabLayout}">
+                <ScrollViewer VerticalScrollBarVisibility="Auto" MaxHeight="780"
+                              ScrollChanged="ContentScroller_ScrollChanged">
+                    <StackPanel Margin="0,10,5,8">
+
                 <materialDesign:Card Margin="0,0,0,12" Padding="12">
                     <Expander IsExpanded="True" Background="Transparent" Padding="0">
                         <Expander.Header>
@@ -122,36 +123,34 @@
                             </StackPanel>
                         </Expander.Header>
                         <StackPanel Margin="0,8,0,0">
-
                         <Label x:Name="PanelsProfilesLabel"
-                           Content="{DynamicResource Appearance_Profile}"
-                           Padding="0"
-                           FontSize="13"
-                           Foreground="{DynamicResource MaterialDesignBodyLight}"/>
-
-                        <DockPanel Grid.Row="2" Margin="0,8,0,0" LastChildFill="False" Grid.ColumnSpan="2">
-
+                               Padding="0"
+                               FontSize="13"
+                               Foreground="{DynamicResource MaterialDesignBodyLight}"/>
+                        <DockPanel Margin="0,8,0,0" LastChildFill="False">
                             <Button x:Name="PanelsProfile_SaveAsButton"
-                                DockPanel.Dock="Right"
-                                Margin="8,0,0,0"
-                                Content="{DynamicResource Common_SaveAs}"
-                                Style="{StaticResource MaterialDesignFlatButton}"
-                                Click="Click_SaveAsPanelsProfile"/>
+                                    DockPanel.Dock="Right"
+                                    Margin="8,0,0,0"
+                                    Content="{DynamicResource Common_SaveAs}"
+                                    Style="{StaticResource MaterialDesignFlatButton}"
+                                    Click="Click_SaveAsPanelsProfile"/>
                             <Button DockPanel.Dock="Right"
-                                Margin="8,0,0,0"
-                                Content="{DynamicResource Common_Load}"
-                                Style="{StaticResource MaterialDesignFlatButton}"
-                                Click="Click_LoadPanelsProfile"/>
+                                    Margin="8,0,0,0"
+                                    Content="{DynamicResource Common_Load}"
+                                    Style="{StaticResource MaterialDesignFlatButton}"
+                                    Click="Click_LoadPanelsProfile"/>
                         </DockPanel>
+                        <TextBlock Text="{DynamicResource Appearance_LayoutAutoSave}"
+                                   FontSize="11" Margin="0,8,0,0" TextWrapping="Wrap"
+                                   Foreground="{DynamicResource MaterialDesignBodyLight}"/>
 
                         </StackPanel>
                     </Expander>
                 </materialDesign:Card>
 
-
                 <!-- ===================== Grid size ===================== -->
                 <materialDesign:Card Margin="0,0,0,12" Padding="12">
-                    <Expander IsExpanded="False" Background="Transparent" Padding="0">
+                    <Expander IsExpanded="True" Background="Transparent" Padding="0">
                         <Expander.Header>
                             <StackPanel>
                                 <TextBlock Style="{StaticResource CardHeader}" Margin="0"
@@ -200,6 +199,67 @@
                                         Click="Click_GridColumns"/>
                             </StackPanel>
                         </Grid>
+                        </StackPanel>
+                    </Expander>
+                </materialDesign:Card>
+
+                    </StackPanel>
+                </ScrollViewer>
+            </TabItem>
+
+            <!-- ======================= Style ======================= -->
+            <TabItem x:Name="StyleTab" Header="{DynamicResource Appearance_TabStyle}">
+                <ScrollViewer x:Name="ContentScroller"
+                              VerticalScrollBarVisibility="Auto" MaxHeight="780"
+                              ScrollChanged="ContentScroller_ScrollChanged">
+                    <StackPanel Margin="0,10,5,8">
+
+                <materialDesign:Card Margin="0,0,0,12" Padding="12">
+                    <Expander IsExpanded="True" Background="Transparent" Padding="0">
+                        <Expander.Header>
+                            <StackPanel>
+                                <TextBlock Style="{StaticResource CardHeader}" Margin="0"
+                                           Text="{DynamicResource Appearance_StyleProfile}"/>
+                                <TextBlock Text="{DynamicResource Appearance_StyleProfileDesc}"
+                                           FontSize="12" Margin="0,2,0,0" TextWrapping="Wrap"
+                                           Foreground="{DynamicResource MaterialDesignBodyLight}"/>
+                            </StackPanel>
+                        </Expander.Header>
+                        <StackPanel Margin="0,8,0,0">
+                        <Label x:Name="StyleProfileLabel"
+                               Padding="0"
+                               FontSize="13"
+                               Foreground="{DynamicResource MaterialDesignBodyLight}"/>
+                        <DockPanel Margin="0,8,0,0" LastChildFill="False">
+                            <Button x:Name="SaveAsButton"
+                                    DockPanel.Dock="Right"
+                                    Margin="8,0,0,0"
+                                    Content="{DynamicResource Common_SaveAs}"
+                                    Style="{StaticResource MaterialDesignFlatButton}"
+                                    Click="Click_SaveAs"/>
+                            <Button DockPanel.Dock="Right"
+                                    Margin="8,0,0,0"
+                                    Content="{DynamicResource Common_Load}"
+                                    Style="{StaticResource MaterialDesignFlatButton}"
+                                    Click="Click_Load"/>
+                        </DockPanel>
+                        </StackPanel>
+                    </Expander>
+                </materialDesign:Card>
+
+                <!-- ===================== Panel size ===================== -->
+                <materialDesign:Card Margin="0,0,0,12" Padding="12">
+                    <Expander IsExpanded="False" Background="Transparent" Padding="0">
+                        <Expander.Header>
+                            <StackPanel>
+                                <TextBlock Style="{StaticResource CardHeader}" Margin="0"
+                                           Text="{DynamicResource Appearance_PanelSize}"/>
+                                <TextBlock Text="{DynamicResource Appearance_PanelSizeDesc}"
+                                           FontSize="12" Margin="0,2,0,0" TextWrapping="Wrap"
+                                           Foreground="{DynamicResource MaterialDesignBodyLight}"/>
+                            </StackPanel>
+                        </Expander.Header>
+                        <StackPanel Margin="0,8,0,0">
 
                         <Grid Style="{StaticResource SettingRowGrid}">
                             <Grid.ColumnDefinitions>
@@ -741,8 +801,10 @@
                     </Expander>
                 </materialDesign:Card>
 
-            </StackPanel>
-        </ScrollViewer>
+                    </StackPanel>
+                </ScrollViewer>
+            </TabItem>
+        </TabControl>
 
         <!-- Footer -->
         <DockPanel Grid.Row="2" Margin="0,8,0,0" LastChildFill="False" Grid.ColumnSpan="2">
@@ -757,17 +819,6 @@
                     Content="{DynamicResource Common_Save}"
                     Style="{StaticResource MaterialDesignRaisedButton}"
                     Click="Click_SaveAndClose"/>
-            <Button x:Name="SaveAsButton"
-                    DockPanel.Dock="Right"
-                    Margin="8,0,0,0"
-                    Content="{DynamicResource Common_SaveAs}"
-                    Style="{StaticResource MaterialDesignFlatButton}"
-                    Click="Click_SaveAs"/>
-            <Button DockPanel.Dock="Right"
-                    Margin="8,0,0,0"
-                    Content="{DynamicResource Common_Load}"
-                    Style="{StaticResource MaterialDesignFlatButton}"
-                    Click="Click_Load"/>
         </DockPanel>
 
         <!-- "Save As" popup: a modal in-window overlay where the user types the

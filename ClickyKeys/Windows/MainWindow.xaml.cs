@@ -28,6 +28,10 @@ namespace ClickyKeys
         void SavePanelConfiguration(PanelsSettings state);
         void OnAppearanceClose(string appearancePath);
         void OnGridChange(AppearanceConfiguration settings);
+
+        /// <summary>Changes the grid of the ACTIVE panels profile (saved
+        /// immediately, like panel bindings) and applies it live.</summary>
+        void SetPanelsGrid(int rows, int columns);
         public void OnInfoClose();
         public void OnStatsClose();
         public void OnSettingsClose();
@@ -701,8 +705,40 @@ namespace ClickyKeys
         {
             // loading panels preset
             _panel_settings = _panelsService.Load();
-            // loading panels configuration 
+            // The master owns the file; the transparent sub-window only reads.
+            if (!_transparent)
+                EnsurePanelsGrid();
+            ApplyPanelsGrid(_appearanceConfiguration);
+            // loading panels configuration
             _counter.LoadPanels(_panel_settings);
+        }
+
+        /// <summary>
+        /// Copies the active panels profile's grid onto <paramref name="target"/>
+        /// (the grid lives in the panels profile; the appearance profile's own
+        /// grid_rows/grid_columns are only a fallback for legacy layouts).
+        /// </summary>
+        private void ApplyPanelsGrid(AppearanceConfiguration target)
+        {
+            if (!_panel_settings.HasGrid)
+                return;
+            target.GridRows = _panel_settings.GridRows!.Value;
+            target.GridColumns = _panel_settings.GridColumns!.Value;
+        }
+
+        /// <summary>
+        /// Legacy panels profile (written before the grid moved here): adopt
+        /// the grid currently shown and save it into the profile, so from now
+        /// on the layout remembers its own shape.
+        /// </summary>
+        private void EnsurePanelsGrid()
+        {
+            if (_panel_settings.HasGrid)
+                return;
+            _panel_settings.GridRows = Math.Clamp(_appearanceConfiguration.GridRows, PanelState.MinGrid, PanelState.MaxGrid);
+            _panel_settings.GridColumns = Math.Clamp(_appearanceConfiguration.GridColumns, PanelState.MinGrid, PanelState.MaxGrid);
+            try { _panelsService.Save(_panel_settings); }
+            catch (Exception ex) { Debug.WriteLine($"EnsurePanelsGrid save failed: {ex}"); }
         }
 
 
@@ -1015,6 +1051,7 @@ namespace ClickyKeys
                             // The transparent window shares the parent's
                             // counter, so we do NOT reload it here (the
                             // parent already did).
+                            ApplyPanelsGrid(_appearanceConfiguration);
                             SetGrid(_appearanceConfiguration);
                             UpdateButtonLayout();
                         });
@@ -1130,23 +1167,16 @@ namespace ClickyKeys
             {
                 if (template.Theme != null)
                 {
-                    // Themed template: its own appearance profile (colours + grid).
+                    // Themed template: its own appearance profile (colours).
                     var themePath = Path.Combine(
                         Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData),
                         "ClickyKeys", "settings", template.ThemeFileName);
                     new AppearanceService(template.ThemeFileName).Save(template.Theme);
                     ApplyAppearanceProfile(themePath);
                 }
-                else
-                {
-                    // Layout-only template: keep the user's colours and fonts,
-                    // change only the grid of the active appearance profile.
-                    _appearanceConfiguration.GridRows = template.Rows;
-                    _appearanceConfiguration.GridColumns = template.Columns;
-                    _appearanceService.Save(_appearanceConfiguration);
-                    _transparentWindow?.ApplyAppearanceFromMaster(_appearanceConfiguration);
-                }
 
+                // The grid travels with the panels profile, so layout-only
+                // templates leave the user's appearance profile untouched.
                 var panelsPath = Path.Combine(PanelsService.PanelsDirectory, template.PanelsFileName);
                 _panelsService.SaveToPath(template.BuildPanelState(), panelsPath);
                 SelectPanelsFile(panelsPath);
@@ -1333,6 +1363,7 @@ namespace ClickyKeys
             appearanceFileName = appearancePath;
             SaveProfileToConfig(appearanceFileName);
             _appearanceConfiguration = _appearanceService.Load();
+            ApplyPanelsGrid(_appearanceConfiguration);
             LoadBackgroundFromSettings();
             UpdateRainbowState();
             SetGrid(_appearanceConfiguration);
@@ -1767,8 +1798,8 @@ namespace ClickyKeys
                         new JsonSerializerOptions { PropertyNameCaseInsensitive = true })
                             ?? new Configuration();
 
-                    string[] names = Regex.Split(profile, @"ClickyKeys\\settings\\");
-                    config.AppearanceProfile = names[1];
+                    // Accepts a bare file name or a full path.
+                    config.AppearanceProfile = Path.GetFileName(profile);
 
                     var options = new JsonSerializerOptions { WriteIndented = true };
                     json = JsonSerializer.Serialize(config, options);
@@ -1831,6 +1862,8 @@ namespace ClickyKeys
 
         public void OnGridChange(AppearanceConfiguration settings)
         {
+            // Style edits (panel size, fonts) must not override the layout grid.
+            ApplyPanelsGrid(settings);
             SetGrid(settings);
             UpdateButtonLayout();
             // Mirror grid/size/font changes onto the open transparent overlay so
@@ -2170,6 +2203,7 @@ namespace ClickyKeys
             ConfigStore.Update(c => c.PanelsProfile = _activePanelsProfile);
 
             _panel_settings = _panelsService.Load();
+            EnsurePanelsGrid();
             ApplyLoadedPanels();
         }
 
@@ -2205,6 +2239,21 @@ namespace ClickyKeys
         private void ApplyLoadedPanels()
         {
             _counter.LoadPanels(_panel_settings);
+            ApplyPanelsGrid(_appearanceConfiguration);
+            SetGrid(_appearanceConfiguration);
+            UpdateButtonLayout();
+            WeakReferenceMessenger.Default.Send(
+                new PanelsChangedMessage(_panel_settings));
+        }
+
+        /// <inheritdoc/>
+        public void SetPanelsGrid(int rows, int columns)
+        {
+            _panel_settings.GridRows = Math.Clamp(rows, PanelState.MinGrid, PanelState.MaxGrid);
+            _panel_settings.GridColumns = Math.Clamp(columns, PanelState.MinGrid, PanelState.MaxGrid);
+            _panelsService.SaveDebounced(_panel_settings);
+
+            ApplyPanelsGrid(_appearanceConfiguration);
             SetGrid(_appearanceConfiguration);
             UpdateButtonLayout();
             WeakReferenceMessenger.Default.Send(

@@ -257,6 +257,29 @@ namespace ClickyKeys
 
         [JsonPropertyName("panels")]
         public List<PanelsSettings> Panels { get; set; } = new();
+
+        // Grid size that belongs to this layout. It used to live only in the
+        // appearance profile, so a layout like "CS 3x2" didn't remember its own
+        // shape. Null = legacy file written before the move: the app keeps the
+        // current grid and stamps it into the profile once it becomes active
+        // (see MainWindow.EnsurePanelsGrid). The appearance profile still
+        // carries grid_rows/grid_columns so older builds keep working.
+        [JsonPropertyName("grid_rows")]
+        [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+        public int? GridRows { get; set; }
+
+        [JsonPropertyName("grid_columns")]
+        [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+        public int? GridColumns { get; set; }
+
+        public const int MinGrid = 1;
+        public const int MaxGrid = 10;
+
+        /// <summary>True when this profile carries a usable grid size.</summary>
+        [JsonIgnore]
+        public bool HasGrid =>
+            GridRows is >= MinGrid and <= MaxGrid &&
+            GridColumns is >= MinGrid and <= MaxGrid;
     }
 
     public class hsvColor

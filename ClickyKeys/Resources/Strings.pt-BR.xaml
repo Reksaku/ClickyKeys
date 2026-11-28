@@ -227,9 +227,9 @@
     <sys:String x:Key="Tutorial_S6_Body">Abra a aba Aparência para personalizar cores, tamanho da grade, tamanho do painel, fontes e muito mais.</sys:String>
     <sys:String x:Key="Tutorial_S6_Hint">👆 Botão Aparência</sys:String>
     <sys:String x:Key="Tutorial_S7_Title">Aplicar alterações</sys:String>
-    <sys:String x:Key="Tutorial_S7_Body">Clique em Salvar na parte inferior de Aparência para salvar o layout atual e substituir o perfil atual.\nAs alterações não salvas serão descartadas ao fechar a aba Aparência.</sys:String>
+    <sys:String x:Key="Tutorial_S7_Body">Alterações de layout (painéis e grade) são salvas na hora. Alterações de estilo são salvas ao clicar em Salvar, na parte inferior de Aparência.\nAlterações de estilo não salvas são descartadas ao fechar Aparência.</sys:String>
     <sys:String x:Key="Tutorial_S8_Title">Criar um novo layout</sys:String>
-    <sys:String x:Key="Tutorial_S8_Body">Clique em Salvar como na parte inferior de Aparência para salvar o layout com um novo nome. Digite um novo nome de perfil e clique em Salvar.\nOs perfis salvos podem ser carregados na aba Carregar.</sys:String>
+    <sys:String x:Key="Tutorial_S8_Body">Para manter uma versão com outro nome, clique em Salvar como na aba Layout ou Estilo, digite um nome e clique em Salvar.\nPerfis salvos são carregados pelo botão Carregar ao lado.</sys:String>
     <sys:String x:Key="Tutorial_S9_Title">Redefinir</sys:String>
     <sys:String x:Key="Tutorial_S9_Body">O botão Redefinir {0} zera todos os contadores dos painéis sem alterar sua configuração ou disposição.</sys:String>
     <sys:String x:Key="Tutorial_S9_Hint">👆 Botão Redefinir</sys:String>
@@ -293,4 +293,17 @@
     <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, bumpers e gatilhos em qualquer controle.</sys:String>
     <sys:String x:Key="Templates_Classic_Name">Clássico</sys:String>
     <sys:String x:Key="Templates_Classic_Desc">O layout W S A D original.</sys:String>
+
+    <!-- Appearance tabs + profile picker -->
+    <sys:String x:Key="Appearance_TabLayout">Layout</sys:String>
+    <sys:String x:Key="Appearance_TabStyle">Estilo</sys:String>
+    <sys:String x:Key="Appearance_StyleProfile">Perfil de estilo</sys:String>
+    <sys:String x:Key="Appearance_StyleProfileDesc">Cores, fontes, tamanho dos painéis e opacidade. Carregue um estilo salvo ou salve o atual como um novo perfil.</sys:String>
+    <sys:String x:Key="Appearance_LayoutAutoSave">As alterações nesta aba (painéis e grade) são salvas no perfil de painéis na hora.</sys:String>
+    <sys:String x:Key="Appearance_PanelSize">Tamanho dos painéis</sys:String>
+    <sys:String x:Key="Appearance_PanelSizeDesc">Defina a largura e a altura de cada painel.</sys:String>
+    <sys:String x:Key="ProfileLoader_StyleTitle">Carregar perfil de estilo</sys:String>
+    <sys:String x:Key="ProfileLoader_LayoutTitle">Carregar perfil de painéis</sys:String>
+    <sys:String x:Key="ProfileLoader_Subtitle">Clique em um perfil para pré-visualizá-lo e depois em Carregar para mantê-lo.</sys:String>
+    <sys:String x:Key="ProfileLoader_Active">(ativo)</sys:String>
 </ResourceDictionary>

@@ -227,9 +227,9 @@
     <sys:String x:Key="Tutorial_S6_Body">Öffne den Tab Darstellung, um Farben, Rastergröße, Panelgröße, Schriftarten und mehr anzupassen.</sys:String>
     <sys:String x:Key="Tutorial_S6_Hint">👆 Schaltfläche Darstellung</sys:String>
     <sys:String x:Key="Tutorial_S7_Title">Änderungen anwenden</sys:String>
-    <sys:String x:Key="Tutorial_S7_Body">Klicke unten in Darstellung auf Speichern, um dein aktuelles Layout zu speichern und das aktuelle Profil zu überschreiben.\nNicht gespeicherte Änderungen werden nach dem Schließen des Tabs Darstellung verworfen.</sys:String>
+    <sys:String x:Key="Tutorial_S7_Body">Layout-Änderungen (Panels und Raster) werden sofort gespeichert. Stil-Änderungen speicherst du mit Speichern unten in Darstellung.\nNicht gespeicherte Stil-Änderungen werden beim Schließen von Darstellung verworfen.</sys:String>
     <sys:String x:Key="Tutorial_S8_Title">Ein neues Layout erstellen</sys:String>
-    <sys:String x:Key="Tutorial_S8_Body">Klicke unten in Darstellung auf Speichern unter, um dein Layout unter einem neuen Namen zu speichern. Gib einen neuen Profilnamen ein und klicke auf Speichern.\nGespeicherte Profile können über den Tab Laden geladen werden.</sys:String>
+    <sys:String x:Key="Tutorial_S8_Body">Um eine Version unter neuem Namen zu behalten, klicke im Tab Layout oder Stil auf Speichern unter, gib einen Namen ein und klicke auf Speichern.\nGespeicherte Profile lädst du mit der Schaltfläche Laden daneben.</sys:String>
     <sys:String x:Key="Tutorial_S9_Title">Zurücksetzen</sys:String>
     <sys:String x:Key="Tutorial_S9_Body">Die Schaltfläche Zurücksetzen {0} setzt alle Panel-Zähler zurück, ohne deren Konfiguration oder Layout zu ändern.</sys:String>
     <sys:String x:Key="Tutorial_S9_Hint">👆 Schaltfläche Zurücksetzen</sys:String>
@@ -293,4 +293,17 @@
     <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, Schultertasten und Trigger auf jedem Controller.</sys:String>
     <sys:String x:Key="Templates_Classic_Name">Klassisch</sys:String>
     <sys:String x:Key="Templates_Classic_Desc">Das ursprüngliche W-S-A-D-Layout.</sys:String>
+
+    <!-- Appearance tabs + profile picker -->
+    <sys:String x:Key="Appearance_TabLayout">Layout</sys:String>
+    <sys:String x:Key="Appearance_TabStyle">Stil</sys:String>
+    <sys:String x:Key="Appearance_StyleProfile">Stilprofil</sys:String>
+    <sys:String x:Key="Appearance_StyleProfileDesc">Farben, Schriftarten, Panelgröße und Deckkraft. Lade einen gespeicherten Stil oder speichere den aktuellen als neues Profil.</sys:String>
+    <sys:String x:Key="Appearance_LayoutAutoSave">Änderungen in diesem Tab (Panels und Raster) werden sofort im Panelprofil gespeichert.</sys:String>
+    <sys:String x:Key="Appearance_PanelSize">Panelgröße</sys:String>
+    <sys:String x:Key="Appearance_PanelSizeDesc">Lege Breite und Höhe jedes Panels fest.</sys:String>
+    <sys:String x:Key="ProfileLoader_StyleTitle">Stilprofil laden</sys:String>
+    <sys:String x:Key="ProfileLoader_LayoutTitle">Panelprofil laden</sys:String>
+    <sys:String x:Key="ProfileLoader_Subtitle">Klicke auf ein Profil für die Vorschau und dann auf Laden, um es zu übernehmen.</sys:String>
+    <sys:String x:Key="ProfileLoader_Active">(aktiv)</sys:String>
 </ResourceDictionary>

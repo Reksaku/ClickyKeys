@@ -96,7 +96,6 @@ namespace ClickyKeys
             this.Closed += OnClosedDetachHandlers;
 
             SetOnStart();
-            UpdatePanelsProfileLabel();
             this.Tag = "idle";
 
             // Remember the design width so we can widen by exactly the
@@ -140,27 +139,40 @@ namespace ClickyKeys
             KeysFontPicker.AppearanceParameter = _appearance.KeysFontAppearance;
             ValuesFontPicker.AppearanceParameter = _appearance.ValuesFontAppearance;
 
-
-            string name = string.Empty;
-            if (_temporaryAppearanceProfile != string.Empty)
-                name = _temporaryAppearanceProfile;
-            else 
-                name = _selectedAppearanceProfile;
-
-            try
-            {
-                string[] names = Regex.Split(name, @"ClickyKeys\\settings\\");
-                name = Regex.Replace(names[1], @".json", " ");
-            }
-            catch (Exception)
-            {
-                name = Regex.Replace(name, @".json", "");
-            }
-
-            ProfilesLabel.Content = $"Profile: {name}";
+            UpdateProfileLabels();
 
             // Controls now mirror the profile; user interaction may apply again.
             _suppressSliderApply = false;
+        }
+
+        private static string SettingsDirectory => System.IO.Path.Combine(
+            Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "ClickyKeys", "settings");
+
+        /// <summary>Full path of the style profile currently shown (a profile
+        /// picked this session, otherwise the one the window opened with).</summary>
+        private string ActiveStyleProfilePath => System.IO.Path.Combine(SettingsDirectory,
+            _temporaryAppearanceProfile != string.Empty ? _temporaryAppearanceProfile : _selectedAppearanceProfile);
+
+        private string ActiveLayoutName => ((PanelOverlay)_mainOverlay).ActivePanelsProfileName;
+
+        /// <summary>Header shows both active profiles; each tab shows its own.</summary>
+        private void UpdateProfileLabels()
+        {
+            string style = System.IO.Path.GetFileNameWithoutExtension(ActiveStyleProfilePath);
+            string layout = ActiveLayoutName;
+            string prefix = LocalizationManager.T("Appearance_Profile");
+
+            ProfilesLabel.Content = $"{layout} · {style}";
+            PanelsProfilesLabel.Content = $"{prefix} {layout}";
+            StyleProfileLabel.Content = $"{prefix} {style}";
+        }
+
+        /// <summary>The grid follows the panels profile, so refresh the grid
+        /// fields after a layout was previewed, loaded or reverted.</summary>
+        private void RefreshGridControls()
+        {
+            RowsCount.Value = _appearance.GridRows;
+            ColumnsCount.Value = _appearance.GridColumns;
         }
 
         private void OnBackgroundColorChanged(object sender, EventArgs e)
@@ -362,15 +374,16 @@ namespace ClickyKeys
                 _appearance.PanelOpacity = value;
             _mainOverlay?.SetPanelOpacity(value);
         }
-        private void Click_GridRows(object? sender, EventArgs e)
+        // The grid belongs to the panels profile: saved there immediately,
+        // like panel bindings, independent of the Style tab's Save.
+        private void Click_GridRows(object? sender, EventArgs e) => ApplyGridFromControls();
+
+        private void Click_GridColumns(object? sender, EventArgs e) => ApplyGridFromControls();
+
+        private void ApplyGridFromControls()
         {
-            _appearance.GridRows = (int)RowsCount.Value;
-            _mainOverlay.OnGridChange(_appearance);
-        }
-        private void Click_GridColumns(object? sender, EventArgs e)
-        {
-            _appearance.GridColumns = (int)ColumnsCount.Value;
-            _mainOverlay.OnGridChange(_appearance);
+            _mainOverlay.SetPanelsGrid((int)RowsCount.Value, (int)ColumnsCount.Value);
+            RefreshGridControls();
         }
         private void Click_PanelWidth(object? sender, EventArgs e)
         {
@@ -388,9 +401,6 @@ namespace ClickyKeys
         // routes through here — it has its own popup (see Click_SaveAsConfirm).
         private async void Click_SaveAndClose(object? sender, EventArgs e)
         {
-            _appearance.GridColumns = (int)ColumnsCount.Value;
-            _mainOverlay.OnGridChange(_appearance);
-
             if (_temporaryAppearanceProfile != string.Empty)
                 _selectedAppearanceProfile = _temporaryAppearanceProfile;
 
@@ -408,8 +418,8 @@ namespace ClickyKeys
             AppearanceService _appearanceService = new(_selectedAppearanceProfile);
             AppearanceConfiguration _appearanceConfiguration = _appearanceService.Load();
 
-            _appearanceConfiguration.GridColumns = (int)ColumnsCount.Value;
-            _appearanceConfiguration.GridRows = (int)RowsCount.Value;
+            // Grid rows/columns are not written here: they belong to the
+            // panels profile (Layout tab) and are saved there immediately.
             _appearanceConfiguration.PanelWidth = (int)PanelWidthCount.Value;
             _appearanceConfiguration.PanelHeight = (int)PanelHeightCount.Value;
             _appearanceConfiguration.WindowOpacity = (int)WindowOpacitySlider.Value;
@@ -441,34 +451,49 @@ namespace ClickyKeys
             _mainOverlay.OnAppearanceClose(_selectedAppearanceProfile);
             this.Close();
         }
+        // Style profile picker. Previewing applies a style live; "Load" makes it
+        // the profile the footer's Save writes to; closing otherwise reverts.
         private void Click_Load(object? sender, EventArgs e)
         {
-            if(this.Tag.ToString() != "loading")
-            {
-                SetLoader loading = new(this);
-                this.Tag = "loading";
-                loading.Show();
-            }
-
+            ShowProfileLoader(new ProfileLoader(
+                "ProfileLoader_StyleTitle",
+                SettingsDirectory,
+                ActiveStyleProfilePath,
+                preview: LoadAppearanceFile,
+                commit: SelectAppearanceFile,
+                revert: RevertAppearanceFile));
         }
 
-        // ---- Panels profile (mechanism mirrors the appearance profile) ----
+        // ---- Panels profile (Layout tab) ----
 
-        // Opens the panels-profile picker (PanelLoader). Selecting/loading a
-        // profile there applies it live and persists it via MainWindow
-        // (PanelOverlay) — no Save needed on this card. The label refreshes
-        // once the picker closes.
+        // Panels profile picker. Loading applies the layout (with its grid)
+        // and persists the choice via MainWindow immediately — no Save needed.
         private void Click_LoadPanelsProfile(object? sender, RoutedEventArgs e)
+        {
+            var panels = (PanelOverlay)_mainOverlay;
+            ShowProfileLoader(new ProfileLoader(
+                "ProfileLoader_LayoutTitle",
+                PanelsService.PanelsDirectory,
+                System.IO.Path.Combine(PanelsService.PanelsDirectory, panels.ActivePanelsProfileName + ".json"),
+                preview: path => { panels.LoadPanelsFile(path); RefreshGridControls(); },
+                commit: panels.SelectPanelsFile,
+                revert: panels.RevertPanelsFile));
+        }
+
+        /// <summary>Opens one picker at a time and refreshes the labels and
+        /// grid fields once it closes.</summary>
+        private void ShowProfileLoader(ProfileLoader loader)
         {
             if (this.Tag?.ToString() == "loading")
                 return;
 
-            var loader = new PanelLoader((PanelOverlay)_mainOverlay) { Owner = this };
+            loader.Owner = this;
             this.Tag = "loading";
             loader.Closed += (_, __) =>
             {
                 this.Tag = "idle";
-                UpdatePanelsProfileLabel();
+                RefreshGridControls();
+                UpdateProfileLabels();
             };
             loader.Show();
         }
@@ -484,19 +509,17 @@ namespace ClickyKeys
             SaveAsNameTextBox.Focus();
         }
 
-        private void UpdatePanelsProfileLabel()
-        {
-            PanelsProfilesLabel.Content =
-                $"Profile: {((PanelOverlay)_mainOverlay).ActivePanelsProfileName}";
-        }
-
-        // Fires on any extent/viewport change (expanding a section, etc.). When
-        // the vertical scrollbar's computed visibility flips, grow/shrink the
-        // window by the scrollbar width so the content area width is unchanged.
+        // Fires on any extent/viewport change (expanding a section, switching
+        // tab, etc.). When the vertical scrollbar's computed visibility flips,
+        // grow/shrink the window by the scrollbar width so the content area
+        // width is unchanged. Shared by both tabs' scroll viewers.
         private void ContentScroller_ScrollChanged(object sender, ScrollChangedEventArgs e)
         {
+            if (sender is not ScrollViewer scroller || !scroller.IsVisible)
+                return;
+
             bool visible =
-                ContentScroller.ComputedVerticalScrollBarVisibility == Visibility.Visible;
+                scroller.ComputedVerticalScrollBarVisibility == Visibility.Visible;
 
             if (visible == _widenedForScrollbar)
                 return;
@@ -543,7 +566,7 @@ namespace ClickyKeys
                 // Save current panel layout under the new name and make it
                 // active immediately; keep the Appearance window open.
                 ((PanelOverlay)_mainOverlay).SavePanelsProfileAs(name);
-                UpdatePanelsProfileLabel();
+                UpdateProfileLabels();
                 return;
             }
 
@@ -608,7 +631,8 @@ namespace ClickyKeys
         }
         public void SelectAppearanceFile(string file)
         {
-            _temporaryAppearanceProfile = file;
+            // Stored as a bare file name; ActiveStyleProfilePath resolves it.
+            _temporaryAppearanceProfile = System.IO.Path.GetFileName(file);
 
             SetOnStart();
 
@@ -617,17 +641,23 @@ namespace ClickyKeys
         }
         public void RevertAppearanceFile()
         {
-            AppearanceService appearanceService = new AppearanceService(_selectedAppearanceProfile);
-            _appearance = appearanceService.Load();
-            SetOnStart();
+            string profile = _temporaryAppearanceProfile != string.Empty
+                ? _temporaryAppearanceProfile
+                : _selectedAppearanceProfile;
+            AppearanceService appearanceService = new AppearanceService(profile);
+            // Copy into the shared instance (MainWindow holds the same object)
+            // instead of replacing it, so the layout grid stays in sync.
+            CopyAppearance(_appearance, appearanceService.Load());
             _mainOverlay.OnGridChange(_appearance);
+            SetOnStart();
+            ForceColorChange();
             this.Tag = "idle";
         }
 
+        /// <summary>Copies the STYLE part of a profile. Grid rows/columns are
+        /// deliberately left out: they belong to the panels profile.</summary>
         private static void CopyAppearance(AppearanceConfiguration target, AppearanceConfiguration source)
         {
-            target.GridRows = source.GridRows;
-            target.GridColumns = source.GridColumns;
             target.PanelWidth = source.PanelWidth;
             target.PanelHeight = source.PanelHeight;
             target.WindowOpacity = source.WindowOpacity;

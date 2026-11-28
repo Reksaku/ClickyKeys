@@ -227,9 +227,9 @@
     <sys:String x:Key="Tutorial_S6_Body">Abre la pestaña Apariencia para personalizar colores, tamaño de la cuadrícula, tamaño del panel, fuentes y mucho más.</sys:String>
     <sys:String x:Key="Tutorial_S6_Hint">👆 Botón Apariencia</sys:String>
     <sys:String x:Key="Tutorial_S7_Title">Aplicar cambios</sys:String>
-    <sys:String x:Key="Tutorial_S7_Body">Haz clic en Guardar en la parte inferior de Apariencia para guardar tu diseño actual y sobrescribir el perfil actual.\nLos cambios no guardados se descartarán al cerrar la pestaña Apariencia.</sys:String>
+    <sys:String x:Key="Tutorial_S7_Body">Los cambios de diseño (paneles y cuadrícula) se guardan al instante. Los cambios de estilo se guardan con Guardar, abajo en Apariencia.\nLos cambios de estilo sin guardar se descartan al cerrar Apariencia.</sys:String>
     <sys:String x:Key="Tutorial_S8_Title">Crear un nuevo diseño</sys:String>
-    <sys:String x:Key="Tutorial_S8_Body">Haz clic en Guardar como en la parte inferior de Apariencia para guardar tu diseño con un nombre nuevo. Introduce un nombre de perfil y haz clic en Guardar.\nLos perfiles guardados se pueden cargar desde la pestaña Cargar.</sys:String>
+    <sys:String x:Key="Tutorial_S8_Body">Para conservar una versión con otro nombre, haz clic en Guardar como en la pestaña Diseño o Estilo, escribe un nombre y haz clic en Guardar.\nLos perfiles guardados se cargan con el botón Cargar de al lado.</sys:String>
     <sys:String x:Key="Tutorial_S9_Title">Restablecer</sys:String>
     <sys:String x:Key="Tutorial_S9_Body">El botón Restablecer {0} pone a cero todos los contadores de los paneles sin cambiar su configuración ni su disposición.</sys:String>
     <sys:String x:Key="Tutorial_S9_Hint">👆 Botón Restablecer</sys:String>
@@ -293,4 +293,17 @@
     <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, botones superiores y gatillos en cualquier mando.</sys:String>
     <sys:String x:Key="Templates_Classic_Name">Clásico</sys:String>
     <sys:String x:Key="Templates_Classic_Desc">La distribución W S A D original.</sys:String>
+
+    <!-- Appearance tabs + profile picker -->
+    <sys:String x:Key="Appearance_TabLayout">Diseño</sys:String>
+    <sys:String x:Key="Appearance_TabStyle">Estilo</sys:String>
+    <sys:String x:Key="Appearance_StyleProfile">Perfil de estilo</sys:String>
+    <sys:String x:Key="Appearance_StyleProfileDesc">Colores, fuentes, tamaño de los paneles y opacidad. Carga un estilo guardado o guarda el actual como un perfil nuevo.</sys:String>
+    <sys:String x:Key="Appearance_LayoutAutoSave">Los cambios de esta pestaña (paneles y cuadrícula) se guardan en el perfil de paneles al instante.</sys:String>
+    <sys:String x:Key="Appearance_PanelSize">Tamaño de los paneles</sys:String>
+    <sys:String x:Key="Appearance_PanelSizeDesc">Define el ancho y el alto de cada panel.</sys:String>
+    <sys:String x:Key="ProfileLoader_StyleTitle">Cargar perfil de estilo</sys:String>
+    <sys:String x:Key="ProfileLoader_LayoutTitle">Cargar perfil de paneles</sys:String>
+    <sys:String x:Key="ProfileLoader_Subtitle">Haz clic en un perfil para previsualizarlo y luego en Cargar para conservarlo.</sys:String>
+    <sys:String x:Key="ProfileLoader_Active">(activo)</sys:String>
 </ResourceDictionary>

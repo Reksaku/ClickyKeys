@@ -227,9 +227,9 @@
     <sys:String x:Key="Tutorial_S6_Body">Open het tabblad Weergave om kleuren, rastergrootte, paneelgrootte, lettertypen en meer aan te passen.</sys:String>
     <sys:String x:Key="Tutorial_S6_Hint">👆 Knop Weergave</sys:String>
     <sys:String x:Key="Tutorial_S7_Title">Wijzigingen toepassen</sys:String>
-    <sys:String x:Key="Tutorial_S7_Body">Klik op Opslaan onderaan Weergave om je huidige indeling op te slaan en het huidige profiel te overschrijven.\nNiet-opgeslagen wijzigingen worden verwijderd nadat het tabblad Weergave is gesloten.</sys:String>
+    <sys:String x:Key="Tutorial_S7_Body">Wijzigingen in de indeling (panelen en raster) worden direct opgeslagen. Stijlwijzigingen sla je op met Opslaan onderaan Uiterlijk.\nNiet-opgeslagen stijlwijzigingen gaan verloren als je Uiterlijk sluit.</sys:String>
     <sys:String x:Key="Tutorial_S8_Title">Een nieuwe indeling maken</sys:String>
-    <sys:String x:Key="Tutorial_S8_Body">Klik op Opslaan als onderaan Weergave om je indeling onder een nieuwe naam op te slaan. Voer een nieuwe profielnaam in en klik op Opslaan.\nOpgeslagen profielen kunnen worden geladen via het tabblad Laden.</sys:String>
+    <sys:String x:Key="Tutorial_S8_Body">Om een versie onder een nieuwe naam te bewaren, klik je op Opslaan als op het tabblad Indeling of Stijl, voer je een naam in en klik je op Opslaan.\nOpgeslagen profielen laad je met de knop Laden ernaast.</sys:String>
     <sys:String x:Key="Tutorial_S9_Title">Opnieuw instellen</sys:String>
     <sys:String x:Key="Tutorial_S9_Body">De knop Opnieuw instellen {0} zet alle paneeltellers op nul zonder de configuratie of indeling te wijzigen.</sys:String>
     <sys:String x:Key="Tutorial_S9_Hint">👆 Knop Opnieuw instellen</sys:String>
@@ -293,4 +293,17 @@
     <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, bumpers en triggers op elke controller.</sys:String>
     <sys:String x:Key="Templates_Classic_Name">Klassiek</sys:String>
     <sys:String x:Key="Templates_Classic_Desc">De oorspronkelijke W S A D-indeling.</sys:String>
+
+    <!-- Appearance tabs + profile picker -->
+    <sys:String x:Key="Appearance_TabLayout">Indeling</sys:String>
+    <sys:String x:Key="Appearance_TabStyle">Stijl</sys:String>
+    <sys:String x:Key="Appearance_StyleProfile">Stijlprofiel</sys:String>
+    <sys:String x:Key="Appearance_StyleProfileDesc">Kleuren, lettertypen, paneelgrootte en dekking. Laad een opgeslagen stijl of sla de huidige op als nieuw profiel.</sys:String>
+    <sys:String x:Key="Appearance_LayoutAutoSave">Wijzigingen op dit tabblad (panelen en raster) worden direct in het panelenprofiel opgeslagen.</sys:String>
+    <sys:String x:Key="Appearance_PanelSize">Paneelgrootte</sys:String>
+    <sys:String x:Key="Appearance_PanelSizeDesc">Stel de breedte en hoogte van elk paneel in.</sys:String>
+    <sys:String x:Key="ProfileLoader_StyleTitle">Stijlprofiel laden</sys:String>
+    <sys:String x:Key="ProfileLoader_LayoutTitle">Panelenprofiel laden</sys:String>
+    <sys:String x:Key="ProfileLoader_Subtitle">Klik op een profiel voor een voorbeeld en daarna op Laden om het te houden.</sys:String>
+    <sys:String x:Key="ProfileLoader_Active">(actief)</sys:String>
 </ResourceDictionary>

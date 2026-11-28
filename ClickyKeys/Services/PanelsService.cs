@@ -23,7 +23,7 @@ namespace ClickyKeys
 
         /// <summary>
         /// Folder holding every panels profile (.json). Created on first
-        /// access. Shared by <see cref="PanelLoader"/> and MainWindow so they
+        /// access. Shared by <see cref="ProfileLoader"/> and MainWindow so they
         /// resolve the same location.
         /// </summary>
         public static string PanelsDirectory

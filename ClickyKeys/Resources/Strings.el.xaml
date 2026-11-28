@@ -227,9 +227,9 @@
     <sys:String x:Key="Tutorial_S6_Body">Ανοίξτε την καρτέλα Εμφάνιση για να προσαρμόσετε χρώματα, μέγεθος πλέγματος, μέγεθος πίνακα, γραμματοσειρές και άλλα.</sys:String>
     <sys:String x:Key="Tutorial_S6_Hint">👆 Κουμπί Εμφάνιση</sys:String>
     <sys:String x:Key="Tutorial_S7_Title">Εφαρμογή αλλαγών</sys:String>
-    <sys:String x:Key="Tutorial_S7_Body">Κάντε κλικ στο Αποθήκευση στο κάτω μέρος της Εμφάνισης για να αποθηκεύσετε την τρέχουσα διάταξη και να αντικαταστήσετε το τρέχον προφίλ.\nΟι μη αποθηκευμένες αλλαγές θα απορριφθούν μετά το κλείσιμο της καρτέλας Εμφάνιση.</sys:String>
+    <sys:String x:Key="Tutorial_S7_Body">Οι αλλαγές διάταξης (πάνελ και πλέγμα) αποθηκεύονται αμέσως. Οι αλλαγές στυλ αποθηκεύονται με το Αποθήκευση στο κάτω μέρος της Εμφάνισης.\nΟι μη αποθηκευμένες αλλαγές στυλ απορρίπτονται όταν κλείσετε την Εμφάνιση.</sys:String>
     <sys:String x:Key="Tutorial_S8_Title">Δημιουργία νέας διάταξης</sys:String>
-    <sys:String x:Key="Tutorial_S8_Body">Κάντε κλικ στο Αποθήκευση ως στο κάτω μέρος της Εμφάνισης για να αποθηκεύσετε τη διάταξή σας με νέο όνομα. Εισαγάγετε ένα νέο όνομα προφίλ και κάντε κλικ στο Αποθήκευση.\nΤα αποθηκευμένα προφίλ μπορούν να φορτωθούν από την καρτέλα Φόρτωση.</sys:String>
+    <sys:String x:Key="Tutorial_S8_Body">Για να κρατήσετε μια έκδοση με νέο όνομα, κάντε κλικ στο Αποθήκευση ως στην καρτέλα Διάταξη ή Στυλ, πληκτρολογήστε όνομα και κάντε κλικ στο Αποθήκευση.\nΤα αποθηκευμένα προφίλ φορτώνονται με το κουμπί Φόρτωση δίπλα.</sys:String>
     <sys:String x:Key="Tutorial_S9_Title">Επαναφορά</sys:String>
     <sys:String x:Key="Tutorial_S9_Body">Το κουμπί Επαναφορά {0} μηδενίζει όλους τους μετρητές των πλαισίων, χωρίς να αλλάζει τη διαμόρφωση ή τη διάταξή τους.</sys:String>
     <sys:String x:Key="Tutorial_S9_Hint">👆 Κουμπί Επαναφορά</sys:String>
@@ -293,4 +293,17 @@
     <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, bumpers και σκανδάλες σε οποιοδήποτε χειριστήριο.</sys:String>
     <sys:String x:Key="Templates_Classic_Name">Κλασικό</sys:String>
     <sys:String x:Key="Templates_Classic_Desc">Η αρχική διάταξη W S A D.</sys:String>
+
+    <!-- Appearance tabs + profile picker -->
+    <sys:String x:Key="Appearance_TabLayout">Διάταξη</sys:String>
+    <sys:String x:Key="Appearance_TabStyle">Στυλ</sys:String>
+    <sys:String x:Key="Appearance_StyleProfile">Προφίλ στυλ</sys:String>
+    <sys:String x:Key="Appearance_StyleProfileDesc">Χρώματα, γραμματοσειρές, μέγεθος πάνελ και αδιαφάνεια. Φορτώστε ένα αποθηκευμένο στυλ ή αποθηκεύστε το τρέχον ως νέο προφίλ.</sys:String>
+    <sys:String x:Key="Appearance_LayoutAutoSave">Οι αλλαγές σε αυτή την καρτέλα (πάνελ και πλέγμα) αποθηκεύονται αμέσως στο προφίλ πάνελ.</sys:String>
+    <sys:String x:Key="Appearance_PanelSize">Μέγεθος πάνελ</sys:String>
+    <sys:String x:Key="Appearance_PanelSizeDesc">Ορίστε το πλάτος και το ύψος κάθε πάνελ.</sys:String>
+    <sys:String x:Key="ProfileLoader_StyleTitle">Φόρτωση προφίλ στυλ</sys:String>
+    <sys:String x:Key="ProfileLoader_LayoutTitle">Φόρτωση προφίλ πάνελ</sys:String>
+    <sys:String x:Key="ProfileLoader_Subtitle">Κάντε κλικ σε ένα προφίλ για προεπισκόπηση και μετά στο Φόρτωση για να το κρατήσετε.</sys:String>
+    <sys:String x:Key="ProfileLoader_Active">(ενεργό)</sys:String>
 </ResourceDictionary>

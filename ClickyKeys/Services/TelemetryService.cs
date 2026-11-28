@@ -239,6 +239,14 @@ namespace ClickyKeys
                 var panels = panelsService.Load();
                 var configured = panels.Panels.Where(p => p.Input != InputType.None).ToList();
 
+                // The grid now belongs to the panels profile; legacy profiles
+                // without one keep the appearance-profile value set above.
+                if (panels.HasGrid)
+                {
+                    snapshot.GridRows = panels.GridRows!.Value;
+                    snapshot.GridColumns = panels.GridColumns!.Value;
+                }
+
                 snapshot.PanelsConfiguredCount = configured.Count;
                 snapshot.PanelsUsingKeyInput = configured.Count(p => p.Input == InputType.Key);
                 snapshot.PanelsUsingMouseInput = configured.Count(p =>

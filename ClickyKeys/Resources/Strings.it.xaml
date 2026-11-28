@@ -227,9 +227,9 @@
     <sys:String x:Key="Tutorial_S6_Body">Apri la scheda Aspetto per personalizzare colori, dimensione della griglia, dimensione del pannello, caratteri e altro.</sys:String>
     <sys:String x:Key="Tutorial_S6_Hint">👆 Pulsante Aspetto</sys:String>
     <sys:String x:Key="Tutorial_S7_Title">Applicare le modifiche</sys:String>
-    <sys:String x:Key="Tutorial_S7_Body">Fai clic su Salva in fondo ad Aspetto per salvare il layout attuale e sovrascrivere il profilo corrente.\nLe modifiche non salvate verranno annullate dopo la chiusura della scheda Aspetto.</sys:String>
+    <sys:String x:Key="Tutorial_S7_Body">Le modifiche al layout (pannelli e griglia) vengono salvate subito. Le modifiche allo stile si salvano con Salva in fondo ad Aspetto.\nLe modifiche allo stile non salvate vengono scartate alla chiusura di Aspetto.</sys:String>
     <sys:String x:Key="Tutorial_S8_Title">Creare un nuovo layout</sys:String>
-    <sys:String x:Key="Tutorial_S8_Body">Fai clic su Salva con nome in fondo ad Aspetto per salvare il layout con un nuovo nome. Inserisci un nuovo nome di profilo e fai clic su Salva.\nI profili salvati possono essere caricati dalla scheda Carica.</sys:String>
+    <sys:String x:Key="Tutorial_S8_Body">Per tenere una versione con un nuovo nome, clicca Salva con nome nella scheda Layout o Stile, inserisci un nome e clicca Salva.\nI profili salvati si caricano con il pulsante Carica accanto.</sys:String>
     <sys:String x:Key="Tutorial_S9_Title">Reimposta</sys:String>
     <sys:String x:Key="Tutorial_S9_Body">Il pulsante Reimposta {0} azzera tutti i contatori dei pannelli senza modificarne la configurazione o la disposizione.</sys:String>
     <sys:String x:Key="Tutorial_S9_Hint">👆 Pulsante Reimposta</sys:String>
@@ -293,4 +293,17 @@
     <sys:String x:Key="Templates_Gamepad_Desc">A B X Y, dorsali e grilletti su qualsiasi controller.</sys:String>
     <sys:String x:Key="Templates_Classic_Name">Classico</sys:String>
     <sys:String x:Key="Templates_Classic_Desc">Il layout W S A D originale.</sys:String>
+
+    <!-- Appearance tabs + profile picker -->
+    <sys:String x:Key="Appearance_TabLayout">Layout</sys:String>
+    <sys:String x:Key="Appearance_TabStyle">Stile</sys:String>
+    <sys:String x:Key="Appearance_StyleProfile">Profilo di stile</sys:String>
+    <sys:String x:Key="Appearance_StyleProfileDesc">Colori, caratteri, dimensione dei pannelli e opacità. Carica uno stile salvato o salva quello attuale come nuovo profilo.</sys:String>
+    <sys:String x:Key="Appearance_LayoutAutoSave">Le modifiche in questa scheda (pannelli e griglia) vengono salvate subito nel profilo dei pannelli.</sys:String>
+    <sys:String x:Key="Appearance_PanelSize">Dimensione dei pannelli</sys:String>
+    <sys:String x:Key="Appearance_PanelSizeDesc">Imposta larghezza e altezza di ogni pannello.</sys:String>
+    <sys:String x:Key="ProfileLoader_StyleTitle">Carica profilo di stile</sys:String>
+    <sys:String x:Key="ProfileLoader_LayoutTitle">Carica profilo dei pannelli</sys:String>
+    <sys:String x:Key="ProfileLoader_Subtitle">Clicca un profilo per vederne l'anteprima, poi Carica per mantenerlo.</sys:String>
+    <sys:String x:Key="ProfileLoader_Active">(attivo)</sys:String>
 </ResourceDictionary>
