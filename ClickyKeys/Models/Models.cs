@@ -66,6 +66,12 @@ namespace ClickyKeys
         [JsonPropertyName("templates_offered")]
         public bool TemplatesOffered { get; set; } = false;
 
+        // Ids of milestone badges the user has already seen in the Stats
+        // window. Badges themselves are computed from the local statistics;
+        // this list only drives the "new" highlight and toolbar dot.
+        [JsonPropertyName("seen_milestones")]
+        public List<string> SeenMilestones { get; set; } = new();
+
         // When true the app realizes its window and then immediately tucks it
         // away to the system tray on launch (see App.OnStartup +
         // MainWindow.MinimizeToTaskbarAtStartup). Persisted here so the choice is

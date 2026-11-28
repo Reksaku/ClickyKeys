@@ -1,4 +1,4 @@
-<Window x:Class="ClickyKeys.Stats"
+﻿<Window x:Class="ClickyKeys.Stats"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
@@ -7,7 +7,7 @@
         mc:Ignorable="d"
         xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
         Title="{DynamicResource Stats_Title}"
-        Width="490"
+        Width="520"
         SizeToContent="Height"
         MaxHeight="880"
         WindowStartupLocation="CenterOwner"
@@ -91,6 +91,30 @@
                                    Foreground="{DynamicResource MaterialDesignBodyLight}"
                                    FontStyle="Italic"
                                    Visibility="Collapsed"/>
+                    </StackPanel>
+                </materialDesign:Card>
+
+                <!-- Year in review + milestone badges (1st anniversary).
+                     Badges are computed from the same local counters; the
+                     card stays visible when key-stats collection is off since
+                     the uptime badges still apply. -->
+                <materialDesign:Card Margin="0,0,0,12" Padding="12">
+                    <StackPanel>
+                        <DockPanel Margin="0,0,0,8">
+                            <Button DockPanel.Dock="Right"
+                                    Content="{DynamicResource Stats_YearButton}"
+                                    Style="{StaticResource MaterialDesignRaisedButton}"
+                                    Click="Click_YearInReview"/>
+                            <StackPanel VerticalAlignment="Center">
+                                <TextBlock x:Name="BadgesHeaderText"
+                                           FontWeight="Bold"
+                                           FontSize="14"/>
+                                <TextBlock Text="{DynamicResource Stats_BadgesHint}"
+                                           FontSize="11" TextWrapping="Wrap"
+                                           Foreground="{DynamicResource MaterialDesignBodyLight}"/>
+                            </StackPanel>
+                        </DockPanel>
+                        <WrapPanel x:Name="BadgesPanel"/>
                     </StackPanel>
                 </materialDesign:Card>
 

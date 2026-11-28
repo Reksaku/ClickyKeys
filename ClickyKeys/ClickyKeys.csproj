@@ -63,6 +63,7 @@
 	<Resource Include="Resources\Buttons\stats_icon.png" />
 	<Resource Include="Resources\Buttons\transparent_icon.png" />
     <Resource Include="Resources\Icon.ico" />
+    <Resource Include="Resources\Icon.png" />
     <Resource Include="Resources\X_button.png" />
     <Resource Include="Resources\Y_button.png" />
   </ItemGroup>

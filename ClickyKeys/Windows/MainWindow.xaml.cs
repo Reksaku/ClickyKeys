@@ -522,6 +522,38 @@ namespace ClickyKeys
                 Loaded += (_, __) => RefreshMessagesBadge();
             }
 
+            // Milestone badges: a gold dot on Stats when a badge was unlocked
+            // since the user last looked. Checked on start and every 10 min.
+            if (!_transparent)
+            {
+                Loaded += (_, __) => RefreshMilestonesBadge();
+                _milestonesTimer = new DispatcherTimer { Interval = TimeSpan.FromMinutes(10) };
+                _milestonesTimer.Tick += (_, __) => RefreshMilestonesBadge();
+                _milestonesTimer.Start();
+                Closed += (_, __) => _milestonesTimer.Stop();
+            }
+
+        }
+
+        private DispatcherTimer? _milestonesTimer;
+
+        /// <summary>Shows how many unlocked badges the user hasn't seen yet.</summary>
+        private void RefreshMilestonesBadge()
+        {
+            try
+            {
+                var statuses = Milestones.Evaluate(YearSummary.LoadCurrent());
+                int fresh = Milestones.NewlyUnlocked(statuses, ConfigStore.Load().SeenMilestones).Count;
+                if (StatsBadge != null)
+                {
+                    StatsBadgeText.Text = fresh > 9 ? "9+" : fresh.ToString();
+                    StatsBadge.Visibility = fresh > 0 ? Visibility.Visible : Visibility.Collapsed;
+                }
+            }
+            catch (Exception ex)
+            {
+                Debug.WriteLine($"RefreshMilestonesBadge failed: {ex}");
+            }
         }
 
         //-------------------------
@@ -1699,6 +1731,8 @@ namespace ClickyKeys
         public void OnStatsClose()
         {
             OpenedStats = false;
+            // The Stats window marks new badges as seen.
+            RefreshMilestonesBadge();
         }
 
         // Settings window — exact mirror of the Info/Stats pattern:

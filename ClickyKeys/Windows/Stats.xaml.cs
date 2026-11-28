@@ -59,6 +59,10 @@ namespace ClickyKeys
             // toggle, so render it first and always.
             RenderUptime();
 
+            // Badges also stay visible when key-stats collection is off: the
+            // uptime/time-based ones still apply.
+            RenderBadges();
+
             // Respect the "Collect key-press statistics" setting. Prefer the
             // live collector's state (the source of truth while running); fall
             // back to the persisted flag if the service isn't available. When
@@ -281,6 +285,42 @@ namespace ClickyKeys
             double scrollbarWidth = SystemParameters.VerticalScrollBarWidth;
             Width = visible ? _baseWidth + scrollbarWidth : _baseWidth;
             _widenedForScrollbar = visible;
+        }
+
+        /// <summary>
+        /// Milestone badges: unlocked ones in colour, the rest with progress.
+        /// Badges unlocked since the last visit get a "new" marker, and are
+        /// then remembered as seen (config seen_milestones).
+        /// </summary>
+        private void RenderBadges()
+        {
+            var summary = YearSummary.LoadCurrent();
+            var statuses = Milestones.Evaluate(summary);
+            var config = ConfigStore.Load();
+            var fresh = new HashSet<string>(Milestones.NewlyUnlocked(statuses, config.SeenMilestones));
+
+            int unlocked = statuses.Count(s => s.Unlocked);
+            BadgesHeaderText.Text = LocalizationManager.Format("Stats_Badges", unlocked, statuses.Count);
+
+            var accent = new System.Windows.Media.SolidColorBrush(
+                System.Windows.Media.Color.FromRgb(0xE0, 0xA4, 0x1B));
+            var text = (System.Windows.Media.Brush)FindResource("MaterialDesignBody");
+
+            BadgesPanel.Children.Clear();
+            foreach (var status in statuses.OrderByDescending(s => s.Unlocked).ThenByDescending(s => s.Progress))
+            {
+                BadgesPanel.Children.Add(MilestoneBadge.Create(
+                    status, accent, System.Windows.Media.Brushes.White, text,
+                    compact: false, isNew: fresh.Contains(status.Milestone.Id)));
+            }
+
+            if (fresh.Count > 0)
+                ConfigStore.Update(c => c.SeenMilestones = c.SeenMilestones.Union(fresh).ToList());
+        }
+
+        private void Click_YearInReview(object sender, RoutedEventArgs e)
+        {
+            new YearInReview(YearSummary.LoadCurrent()) { Owner = this }.ShowDialog();
         }
 
         private void Click_Close(object sender, RoutedEventArgs e) => Close();

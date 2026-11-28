@@ -149,12 +149,31 @@
                                 VerticalAlignment="Center"
                                 Orientation="{Binding ButtonOrientation,
                                     RelativeSource={RelativeSource AncestorType=Window}}">
-                        <Image Source="/Resources/Buttons/stats_icon.png"
-                               Width="{Binding ButtonOrientation, RelativeSource={RelativeSource AncestorType=Window}, Converter={StaticResource OrientationToSizeConverter}}"
-                               Height="{Binding ButtonOrientation, RelativeSource={RelativeSource AncestorType=Window}, Converter={StaticResource OrientationToSizeConverter}}"
-                               Margin="{Binding ButtonOrientation,
+                        <!-- Icon wrapped in a Grid so the "new badge" dot can
+                             overlay it (RefreshMilestonesBadge). -->
+                        <Grid Margin="{Binding ButtonOrientation,
                                    RelativeSource={RelativeSource AncestorType=Window},
-                                   Converter={StaticResource OrientationToMarginConverter}}"/>
+                                   Converter={StaticResource OrientationToMarginConverter}}">
+                            <Image Source="/Resources/Buttons/stats_icon.png"
+                                   Width="{Binding ButtonOrientation, RelativeSource={RelativeSource AncestorType=Window}, Converter={StaticResource OrientationToSizeConverter}}"
+                                   Height="{Binding ButtonOrientation, RelativeSource={RelativeSource AncestorType=Window}, Converter={StaticResource OrientationToSizeConverter}}"/>
+                            <Border x:Name="StatsBadge"
+                                    Visibility="Collapsed"
+                                    Background="#FFC94D"
+                                    BorderBrush="White" BorderThickness="1"
+                                    CornerRadius="8"
+                                    MinWidth="16" Height="16"
+                                    Padding="3,0"
+                                    HorizontalAlignment="Right" VerticalAlignment="Top"
+                                    Margin="0,-4,-6,0">
+                                <TextBlock x:Name="StatsBadgeText"
+                                           Text="0"
+                                           FontSize="10" FontWeight="Bold"
+                                           Foreground="#1B1933"
+                                           HorizontalAlignment="Center"
+                                           VerticalAlignment="Center"/>
+                            </Border>
+                        </Grid>
                         <TextBlock Text="{DynamicResource Main_Stats}" FontSize="13"
                                    HorizontalAlignment="Center"
                                    VerticalAlignment="Center"
