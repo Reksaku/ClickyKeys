@@ -35,7 +35,7 @@ namespace ClickyKeys
             e.Handled = true;
         }
 
-        private const string ContactEmail = "contact@clickykeys.fun";
+        private const string ContactEmail = "contact@hobbyclickies.com";
 
         // Copies the contact address to the clipboard and briefly swaps the
         // button label to a "copied" confirmation so the user gets feedback

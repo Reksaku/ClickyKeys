@@ -17,6 +17,10 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <InternalsVisibleTo Include="ClickyKeys.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
     <None Remove="Resources\Buttons\always_on_top_icon.png" />
     <None Remove="Resources\Buttons\appearance_icon.png" />
     <None Remove="Resources\Buttons\click_throught_icon.png" />

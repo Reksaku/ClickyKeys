@@ -107,7 +107,7 @@
     <sys:String x:Key="Info_ContactText1">Γενική επικοινωνία: </sys:String>
     <sys:String x:Key="Info_CopyEmail">Αντιγραφή</sys:String>
     <sys:String x:Key="Info_EmailCopied">Αντιγράφηκε!</sys:String>
-    <sys:String x:Key="Info_ContactText2">Βρήκες σφάλμα ή σκέφτεσαι μια νέα δυνατότητα; Άνοιξε ένα GitHub issue ή γράψε στο contact@clickykeys.fun</sys:String>
+    <sys:String x:Key="Info_ContactText2">Βρήκες σφάλμα ή σκέφτεσαι μια νέα δυνατότητα; Άνοιξε ένα GitHub issue ή γράψε στο contact@hobbyclickies.com</sys:String>
     <sys:String x:Key="Info_ShowTutorial">Εμφάνιση οδηγού</sys:String>
 
     <!-- Main window toolbar -->

@@ -166,7 +166,7 @@ Colors, fonts, grid layout — everything is yours to configure.
 |------|------|--------|
 | <img src="./Resources/Images/screenshot-dark.png" width="250"> | <img src="./Resources/Images/screenshot-blue.png" width="250"> | <img src="./Resources/Images/screenshot-orange.png" width="250"> |
 
-<!-- Add screenshots to ./Resources/Images/ — originals available at https://clickykeys.fun -->
+<!-- Add screenshots to ./Resources/Images/ — originals available at https://hobbyclickies.com/clickykeys -->
 
 </div>
 

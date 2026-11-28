@@ -1,9 +1,6 @@
 using System;
 using System.Diagnostics;
 using System.Linq;
-using System.Net.Http;
-using System.Net.Http.Headers;
-using System.Text.Json;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Input;
@@ -33,35 +30,15 @@ namespace ClickyKeys
             Loaded += async (_, __) => await FetchAndDisplayAsync();
         }
 
-        private static readonly string Endpoint = ResolveEndpoint();
-        private static string ResolveEndpoint()
-        {
-            var host = BuildInfo.Distribution == DistributionType.dev
-                ? "https://staging.clickykeys.fun"
-                : "https://clickykeys.fun";
-            return host + "/api/changelog.php";
-        }
-
         private async System.Threading.Tasks.Task FetchAndDisplayAsync()
         {
-            string url = Endpoint + $"?since={Uri.EscapeDataString(_sinceVersion)}";
+            string path = $"/api/changelog.php?since={Uri.EscapeDataString(_sinceVersion)}";
 
             try
             {
-                using var http = new HttpClient();
-                http.DefaultRequestHeaders.UserAgent.Add(
-                    new ProductInfoHeaderValue("ClickyKeysApp", BuildInfo.Version));
-                http.DefaultRequestHeaders.UserAgent.Add(
-                    new ProductInfoHeaderValue("Distro", BuildInfo.Distribution.ToString()));
-                http.DefaultRequestHeaders.UserAgent.Add(
-                    new ProductInfoHeaderValue("Type", "application"));
+                var response = await ApiClient.Default.GetJsonAsync<ChangelogResponse>(path);
 
-                var json = await http.GetStringAsync(url);
-
-                var options = new JsonSerializerOptions { PropertyNameCaseInsensitive = true };
-                var response = JsonSerializer.Deserialize<ChangelogResponse>(json, options);
-
-                if (response == null || response.Entries.Count == 0)
+                if (response.Entries.Count == 0)
                 {
                     ShowError(LocalizationManager.T("Changelog_NoEntries"));
                     return;

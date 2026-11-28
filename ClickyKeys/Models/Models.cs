@@ -309,7 +309,7 @@ namespace ClickyKeys
     // ── Messages / Inbox API ───────────────────────────────────────────────────
     //
     // Announcements & news, fetched incrementally from
-    // clickykeys.fun/api/messages.php. The client stores an opaque, server-
+    // hobbyclickies.com/clickykeys/api/messages.php. The client stores an opaque, server-
     // signed cursor and echoes it back so it only ever receives messages newer
     // than its last successful check (see MessagesService + MESSAGES_PLAN.md).
 

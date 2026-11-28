@@ -28,7 +28,7 @@ Examples of unacceptable behaviour:
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behaviour may be reported through the contact form at [clickykeys.fun](https://clickykeys.fun). All complaints will be reviewed and investigated promptly and fairly.
+Instances of abusive, harassing, or otherwise unacceptable behaviour may be reported through the contact form at [hobbyclickies.com/clickykeys](https://hobbyclickies.com/clickykeys). All complaints will be reviewed and investigated promptly and fairly.
 
 The maintainer is obligated to maintain confidentiality with regard to the reporter of an incident.
 

@@ -2,24 +2,20 @@ using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Linq;
-using System.Net.Http;
-using System.Net.Http.Headers;
-using System.Text.Json;
 using System.Threading.Tasks;
 
 namespace ClickyKeys
 {
     /// <summary>
     /// Fetches announcements/news incrementally from
-    /// <c>clickykeys.fun/api/messages.php</c> and maintains the local inbox
+    /// <c>hobbyclickies.com/clickykeys/api/messages.php</c> and maintains the local inbox
     /// state via <see cref="MessagesStore"/>.
     ///
     /// <para>
-    /// Modelled on <see cref="SponsorshipService"/> / TelemetryService: one
-    /// long-lived <see cref="HttpClient"/> carrying the same User-Agent tokens
-    /// as the other API clients, a fire-and-forget entry point safe to call at
-    /// startup, and total exception-swallowing — the inbox must never surface
-    /// an error to the user or affect app behaviour.
+    /// Modelled on <see cref="SponsorshipService"/> / TelemetryService: requests
+    /// go through <see cref="ApiClient"/>, with a fire-and-forget entry point
+    /// safe to call at startup, and total exception-swallowing — the inbox must
+    /// never surface an error to the user or affect app behaviour.
     /// </para>
     ///
     /// <para>
@@ -37,23 +33,6 @@ namespace ClickyKeys
     /// </summary>
     public sealed class MessagesService
     {
-        // Endpoint is chosen by build channel, not hardcoded: dev builds talk to
-        // staging (for testing), while real store/github builds hit production.
-        // This mirrors how the distribution channel itself is a compile-time
-        // constant in BuildInfo, so a shipped build can't accidentally point at
-        // staging and the choice can't be flipped from config.json.
-        private static readonly string Endpoint = ResolveEndpoint();
-
-        private static string ResolveEndpoint()
-        {
-            var host = BuildInfo.Distribution == DistributionType.dev
-                ? "https://staging.clickykeys.fun"
-                : "https://clickykeys.fun";
-            return host + "/api/messages.php";
-        }
-
-        private static readonly HttpClient _http = BuildHttpClient();
-
         /// <summary>
         /// Raised after each successful fetch (including ones that added
         /// nothing), with the number of NEW messages added. Fires on the
@@ -62,26 +41,6 @@ namespace ClickyKeys
         /// a message is received, without waiting for user interaction.
         /// </summary>
         public event Action<int>? Updated;
-
-        private static HttpClient BuildHttpClient()
-        {
-            var http = new HttpClient { Timeout = TimeSpan.FromSeconds(10) };
-
-            // Same identity flags the other endpoints see. Distribution and
-            // version drive server-side targeting, so they must be present and
-            // must come from BuildInfo (not config.json, which the user can
-            // edit) — matching RequestReleasesAPI.
-            http.DefaultRequestHeaders.UserAgent.Add(
-                new ProductInfoHeaderValue("ClickyKeysApp", BuildInfo.Version));
-            http.DefaultRequestHeaders.UserAgent.Add(
-                new ProductInfoHeaderValue("Distro", BuildInfo.Distribution.ToString()));
-            http.DefaultRequestHeaders.UserAgent.Add(
-                new ProductInfoHeaderValue("Type", "application"));
-            http.DefaultRequestHeaders.UserAgent.Add(
-                new ProductInfoHeaderValue("Trigger", App.LaunchTrigger));
-
-            return http;
-        }
 
         /// <summary>
         /// Fire-and-forget fetch, safe to call unconditionally from
@@ -109,18 +68,13 @@ namespace ClickyKeys
             {
                 var state = MessagesStore.Load();
 
-                var url = Endpoint;
+                var path = "/api/messages.php";
                 if (!string.IsNullOrEmpty(state.Cursor))
-                    url += "?cursor=" + Uri.EscapeDataString(state.Cursor);
+                    path += "?cursor=" + Uri.EscapeDataString(state.Cursor);
 
-                var json = await _http.GetStringAsync(url).ConfigureAwait(false);
-                if (string.IsNullOrWhiteSpace(json))
-                    return 0;
-
-                var options = new JsonSerializerOptions { PropertyNameCaseInsensitive = true };
-                var response = JsonSerializer.Deserialize<MessagesResponse>(json, options);
-                if (response == null)
-                    return 0;
+                var response = await ApiClient.Default
+                    .GetJsonAsync<MessagesResponse>(path, includeTrigger: true)
+                    .ConfigureAwait(false);
 
                 var existingIds = new HashSet<int>(state.Cache.Select(m => m.Id));
                 int added = 0;

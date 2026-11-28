@@ -2,9 +2,6 @@ using System;
 using System.Diagnostics;
 using System.IO;
 using System.Linq;
-using System.Net.Http;
-using System.Net.Http.Headers;
-using System.Text;
 using System.Text.Json;
 using System.Text.Json.Serialization;
 using System.Threading.Tasks;
@@ -65,21 +62,6 @@ namespace ClickyKeys
     /// </summary>
     public sealed class TelemetryService
     {
-        // DRAFT endpoint — mirrors the existing releases.php / sponsorship.php
-        // convention on the same host. See TELEMETRY_BACKEND.md for the
-        // server-side plan (accepts an optional "feature" object for Full).
-        private static readonly string Endpoint = ResolveEndpoint();
-
-        private static string ResolveEndpoint()
-        {
-            var host = BuildInfo.Distribution == DistributionType.dev
-                ? "https://staging.clickykeys.fun"
-                : "https://clickykeys.fun";
-            return host + "/api/telemetry.php";
-        }
-
-        private static readonly HttpClient _http = BuildHttpClient();
-
         // Seeded once from config at startup (App.OnStartup), then flipped
         // live by Settings whenever the user changes the level. volatile so
         // a change made on the UI thread is visible to the fire-and-forget
@@ -159,10 +141,11 @@ namespace ClickyKeys
 
                     var json = JsonSerializer.Serialize(payload,
                         new JsonSerializerOptions { DefaultIgnoreCondition = JsonIgnoreCondition.WhenWritingNull });
-                    using var content = new StringContent(json, Encoding.UTF8, "application/json");
-                    using var response = await _http.PostAsync(Endpoint, content).ConfigureAwait(false);
-                    if (!response.IsSuccessStatusCode)
-                        Debug.WriteLine($"TelemetryService: server returned {(int)response.StatusCode}");
+
+                    // DRAFT endpoint — see TELEMETRY_BACKEND.md for the
+                    // server-side plan (accepts an optional "feature" object
+                    // for Full).
+                    await ApiClient.Default.PostJsonAsync("/api/telemetry.php", json).ConfigureAwait(false);
                 }
                 catch (Exception ex)
                 {
@@ -345,23 +328,6 @@ namespace ClickyKeys
                 Debug.WriteLine($"TelemetryService.ReadUptimeTotalSeconds failed: {ex}");
                 return 0;
             }
-        }
-
-        private static HttpClient BuildHttpClient()
-        {
-            var http = new HttpClient { Timeout = TimeSpan.FromSeconds(10) };
-
-            // Same User-Agent identity convention as RequestReleasesAPI /
-            // SponsorshipService, so the backend sees one consistent client
-            // fingerprint across every endpoint.
-            http.DefaultRequestHeaders.UserAgent.Add(
-                new ProductInfoHeaderValue("ClickyKeysApp", BuildInfo.Version));
-            http.DefaultRequestHeaders.UserAgent.Add(
-                new ProductInfoHeaderValue("Distro", BuildInfo.Distribution.ToString()));
-            http.DefaultRequestHeaders.UserAgent.Add(
-                new ProductInfoHeaderValue("Type", "application"));
-
-            return http;
         }
     }
 

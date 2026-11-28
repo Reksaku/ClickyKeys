@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClickyKeys", "ClickyKeys\Cl
 EndProject
 Project("{C7167F0D-BC9F-4E6E-AFE1-012C56B48DB5}") = "ClickyKeys.Packaging", "ClickyKeys.Packaging\ClickyKeys.Packaging.wapproj", "{6A2EE04B-C8D9-4398-A245-A7A753287FC6}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClickyKeys.Tests", "ClickyKeys.Tests\ClickyKeys.Tests.csproj", "{7D96221D-ADBF-46F8-B50D-A477E54BDBF7}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -71,6 +73,26 @@ Global
 		{6A2EE04B-C8D9-4398-A245-A7A753287FC6}.Release|x86.ActiveCfg = Release|x86
 		{6A2EE04B-C8D9-4398-A245-A7A753287FC6}.Release|x86.Build.0 = Release|x86
 		{6A2EE04B-C8D9-4398-A245-A7A753287FC6}.Release|x86.Deploy.0 = Release|x86
+		{7D96221D-ADBF-46F8-B50D-A477E54BDBF7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D96221D-ADBF-46F8-B50D-A477E54BDBF7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D96221D-ADBF-46F8-B50D-A477E54BDBF7}.Debug|ARM.ActiveCfg = Debug|Any CPU
+		{7D96221D-ADBF-46F8-B50D-A477E54BDBF7}.Debug|ARM.Build.0 = Debug|Any CPU
+		{7D96221D-ADBF-46F8-B50D-A477E54BDBF7}.Debug|ARM64.ActiveCfg = Debug|Any CPU
+		{7D96221D-ADBF-46F8-B50D-A477E54BDBF7}.Debug|ARM64.Build.0 = Debug|Any CPU
+		{7D96221D-ADBF-46F8-B50D-A477E54BDBF7}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{7D96221D-ADBF-46F8-B50D-A477E54BDBF7}.Debug|x64.Build.0 = Debug|Any CPU
+		{7D96221D-ADBF-46F8-B50D-A477E54BDBF7}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{7D96221D-ADBF-46F8-B50D-A477E54BDBF7}.Debug|x86.Build.0 = Debug|Any CPU
+		{7D96221D-ADBF-46F8-B50D-A477E54BDBF7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D96221D-ADBF-46F8-B50D-A477E54BDBF7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7D96221D-ADBF-46F8-B50D-A477E54BDBF7}.Release|ARM.ActiveCfg = Release|Any CPU
+		{7D96221D-ADBF-46F8-B50D-A477E54BDBF7}.Release|ARM.Build.0 = Release|Any CPU
+		{7D96221D-ADBF-46F8-B50D-A477E54BDBF7}.Release|ARM64.ActiveCfg = Release|Any CPU
+		{7D96221D-ADBF-46F8-B50D-A477E54BDBF7}.Release|ARM64.Build.0 = Release|Any CPU
+		{7D96221D-ADBF-46F8-B50D-A477E54BDBF7}.Release|x64.ActiveCfg = Release|Any CPU
+		{7D96221D-ADBF-46F8-B50D-A477E54BDBF7}.Release|x64.Build.0 = Release|Any CPU
+		{7D96221D-ADBF-46F8-B50D-A477E54BDBF7}.Release|x86.ActiveCfg = Release|Any CPU
+		{7D96221D-ADBF-46F8-B50D-A477E54BDBF7}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

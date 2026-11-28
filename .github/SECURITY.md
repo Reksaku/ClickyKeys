@@ -21,7 +21,7 @@ ClickyKeys monitors keyboard and mouse input by design. Any vulnerability that c
 
 Use **[GitHub Security Advisories](https://github.com/Reksaku/ClickyKeys/security/advisories/new)** to submit a private report. You will need a GitHub account.
 
-Alternatively, you can reach the maintainer directly through the contact form at [clickykeys.fun](https://clickykeys.fun).
+Alternatively, you can reach the maintainer directly through the contact form at [hobbyclickies.com/clickykeys](https://hobbyclickies.com/clickykeys).
 
 ### What to Include
 
@@ -58,4 +58,4 @@ Issues considered out of scope:
 
 ## A Note on Privacy
 
-ClickyKeys is a keyboard and mouse monitoring application. The source code is publicly available so that anyone can verify exactly what data is collected and where it goes. If you have concerns about data handling rather than a security vulnerability, please open a regular issue or visit [clickykeys.fun](https://clickykeys.fun).
+ClickyKeys is a keyboard and mouse monitoring application. The source code is publicly available so that anyone can verify exactly what data is collected and where it goes. If you have concerns about data handling rather than a security vulnerability, please open a regular issue or visit [hobbyclickies.com/clickykeys](https://hobbyclickies.com/clickykeys).

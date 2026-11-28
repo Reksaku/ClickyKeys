@@ -107,7 +107,7 @@
     <sys:String x:Key="Info_ContactText1">Algemeen contact: </sys:String>
     <sys:String x:Key="Info_CopyEmail">Kopiëren</sys:String>
     <sys:String x:Key="Info_EmailCopied">Gekopieerd!</sys:String>
-    <sys:String x:Key="Info_ContactText2">Een bug gevonden of een idee voor een functie? Open een GitHub-issue of stuur een bericht naar contact@clickykeys.fun</sys:String>
+    <sys:String x:Key="Info_ContactText2">Een bug gevonden of een idee voor een functie? Open een GitHub-issue of stuur een bericht naar contact@hobbyclickies.com</sys:String>
     <sys:String x:Key="Info_ShowTutorial">Tutorial tonen</sys:String>
 
     <!-- Main window toolbar -->

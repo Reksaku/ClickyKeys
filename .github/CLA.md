@@ -86,7 +86,7 @@ Your Contributions are provided **"as is"**, without warranty of any kind, expre
 
 This Agreement is accepted automatically when you submit a Contribution to the ClickyKeys repository. By opening a pull request, you confirm that you have read, understood, and agreed to the terms above.
 
-For corporate contributors or contributions made on behalf of an employer, please contact the Project Owner directly before submitting: [clickykeys.fun](https://clickykeys.fun)
+For corporate contributors or contributions made on behalf of an employer, please contact the Project Owner directly before submitting: [hobbyclickies.com/clickykeys](https://hobbyclickies.com/clickykeys)
 
 ---
 

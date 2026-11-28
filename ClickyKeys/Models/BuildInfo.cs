@@ -41,5 +41,26 @@ namespace ClickyKeys
         /// </para>
         /// </summary>
         public const bool ForceTutorialOnUpdate = true;
+
+        /// <summary>
+        /// API base URLs in priority order: <see cref="ApiClient"/> starts with
+        /// the first one and falls back to the next when it stops responding.
+        /// Each is a scheme, a host and an optional path prefix, with no
+        /// trailing slash; endpoint paths such as <c>/api/releases.php</c> are
+        /// appended to it.
+        /// Baked in here rather than read from <c>config.json</c> so a user
+        /// can't redirect the app's traffic, and chosen by build channel so a
+        /// shipped build can't accidentally point at staging.
+        ///
+        /// <para>
+        /// The old clickykeys.fun domain stays here as the fallback on purpose.
+        /// Every host listed must serve the same backend and database and share
+        /// the same <c>MESSAGES_CURSOR_SECRET</c>. Never let a domain on this
+        /// list lapse: its next owner would receive this build's API traffic.
+        /// </para>
+        /// </summary>
+        public static readonly string[] ApiBaseUrls = Distribution == DistributionType.dev
+            ? ["https://staging.hobbyclickies.com/clickykeys", "https://staging.clickykeys.fun"]
+            : ["https://hobbyclickies.com/clickykeys", "https://clickykeys.fun"];
     }
 }

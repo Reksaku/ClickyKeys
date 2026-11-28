@@ -133,8 +133,6 @@ namespace ClickyKeys
 
         private readonly object _lock = new();
 
-        private readonly RequestReleasesAPI _releasesApiClient = new RequestReleasesAPI();
-
         private string defaultAppearancePath;
 
         // Timer odwlekający zamknięcie DisplayPopup, aby mysz mogła
@@ -1157,13 +1155,6 @@ namespace ClickyKeys
         /// </summary>
         private async void VerifyVersion()
         {
-                    
-            var host = BuildInfo.Distribution == DistributionType.dev
-                ? "https://staging.clickykeys.fun"
-                : "https://clickykeys.fun";
-
-            string url = host + "/api/releases.php";
-
             try
             {
                 // Compare against the RUNNING build, not cfg.Version. On the
@@ -1177,10 +1168,10 @@ namespace ClickyKeys
                     return;
 
 
-                var data = await _releasesApiClient
-                    .GetJsonAsync<MyReleasesResponse[]>(url);
+                var data = await ApiClient.Default
+                    .GetJsonAsync<MyReleasesResponse[]>("/api/releases.php", includeTrigger: true);
 
-                if (data == null || data.Length == 0)
+                if (data.Length == 0)
                     return;
 
                 // Only consider releases tagged for this build's channel so
@@ -1868,7 +1859,7 @@ namespace ClickyKeys
             {
                 DistributionType.store => "https://apps.microsoft.com/detail/9PJT83WPC06K",
                 DistributionType.github => "https://github.com/Reksaku/ClickyKeys/releases",
-                _ => "https://clickykeys.fun"
+                _ => "https://hobbyclickies.com/clickykeys"
             };
             try
             {

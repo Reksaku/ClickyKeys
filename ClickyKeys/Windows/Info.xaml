@@ -90,9 +90,9 @@
                                    Margin="0,0,0,6"/>
 
                         <TextBlock Margin="0,0,0,4"><Run Text="{DynamicResource Info_WebsiteLabel}"/>
-                            <Hyperlink NavigateUri="https://clickykeys.fun/about"
+                            <Hyperlink NavigateUri="https://hobbyclickies.com/clickykeys/about"
                                        RequestNavigate="Hyperlink_RequestNavigate">
-                                https://clickykeys.fun
+                                https://hobbyclickies.com/clickykeys
                             </Hyperlink>
                         </TextBlock>
                         <TextBlock Margin="0,0,0,4"><Run Text="{DynamicResource Info_GitHubLabel}"/>
@@ -102,9 +102,9 @@
                             </Hyperlink>
                         </TextBlock>
                         <TextBlock Margin="0,0,0,4"><Run Text="{DynamicResource Info_PrivacyPolicyLabel}"/>
-                            <Hyperlink NavigateUri="https://clickykeys.fun/privacy/"
+                            <Hyperlink NavigateUri="https://hobbyclickies.com/clickykeys/privacy/"
                                        RequestNavigate="Hyperlink_RequestNavigate">
-                                https://clickykeys.fun/privacy/
+                                https://hobbyclickies.com/clickykeys/privacy/
                             </Hyperlink>
                         </TextBlock>
 
@@ -119,8 +119,8 @@
                                    FontSize="14"
                                    Margin="0,0,0,6"/>
                         <StackPanel Orientation="Horizontal" Margin="0,0,0,4" VerticalAlignment="Center">
-                            <TextBlock TextWrapping="Wrap" VerticalAlignment="Center"><Run Text="{DynamicResource Info_ContactText1}"/><Run Text=" "/><Hyperlink NavigateUri="mailto:contact@clickykeys.fun"
-                                           RequestNavigate="Hyperlink_RequestNavigate">contact@clickykeys.fun</Hyperlink></TextBlock>
+                            <TextBlock TextWrapping="Wrap" VerticalAlignment="Center"><Run Text="{DynamicResource Info_ContactText1}"/><Run Text=" "/><Hyperlink NavigateUri="mailto:contact@hobbyclickies.com"
+                                           RequestNavigate="Hyperlink_RequestNavigate">contact@hobbyclickies.com</Hyperlink></TextBlock>
                             <Button x:Name="CopyEmailButton"
                                     Content="{DynamicResource Info_CopyEmail}"
                                     Style="{StaticResource MaterialDesignFlatButton}"

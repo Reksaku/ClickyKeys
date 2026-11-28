@@ -1,9 +1,6 @@
 using System;
 using System.Collections.Generic;
 using System.Diagnostics;
-using System.Net.Http;
-using System.Net.Http.Headers;
-using System.Text.Json;
 using System.Text.Json.Serialization;
 using System.Threading.Tasks;
 
@@ -11,7 +8,7 @@ namespace ClickyKeys
 {
     /// <summary>
     /// A single entry of the sponsorship feed returned by
-    /// <c>clickykeys.fun/api/sponsorship.php</c>, e.g.
+    /// <c>hobbyclickies.com/clickykeys/api/sponsorship.php</c>, e.g.
     /// <code>
     /// [{"id":1,"publication_date":"2026-06-10T00:00:00",
     ///   "service":"Buy Me a Coffee","link":"https://buymeacoffee.com/reksaku"}]
@@ -39,15 +36,6 @@ namespace ClickyKeys
     /// </summary>
     public static class SponsorshipService
     {
-        private static readonly string Endpoint = ResolveEndpoint();
-        private static string ResolveEndpoint()
-        {
-            var host = BuildInfo.Distribution == DistributionType.dev
-                ? "https://staging.clickykeys.fun"
-                : "https://clickykeys.fun";
-            return host + "/api/sponsorship.php";
-        }
-
         /// <summary>
         /// Fetches the sponsorship feed and returns the first valid http(s)
         /// link from it. Returns <c>null</c> on any failure — no internet
@@ -58,25 +46,8 @@ namespace ClickyKeys
         {
             try
             {
-                using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(10) };
-
-                // Same User-Agent flags as the other API clients so the server
-                // sees a consistent identity across endpoints.
-                http.DefaultRequestHeaders.UserAgent.Add(
-                    new ProductInfoHeaderValue("ClickyKeysApp", BuildInfo.Version));
-                http.DefaultRequestHeaders.UserAgent.Add(
-                    new ProductInfoHeaderValue("Distro", BuildInfo.Distribution.ToString()));
-                http.DefaultRequestHeaders.UserAgent.Add(
-                    new ProductInfoHeaderValue("Type", "application"));
-
-                var json = await http.GetStringAsync(Endpoint);
-                if (string.IsNullOrWhiteSpace(json))
-                    return null;
-
-                var options = new JsonSerializerOptions { PropertyNameCaseInsensitive = true };
-                var entries = JsonSerializer.Deserialize<List<SponsorshipEntry>>(json, options);
-                if (entries == null)
-                    return null;
+                var entries = await ApiClient.Default
+                    .GetJsonAsync<List<SponsorshipEntry>>("/api/sponsorship.php");
 
                 // First entry whose link is a well-formed http(s) URL.
                 foreach (var entry in entries)
