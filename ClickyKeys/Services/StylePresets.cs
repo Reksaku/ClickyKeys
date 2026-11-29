@@ -175,6 +175,17 @@ namespace ClickyKeys
         public static StylePreset? Find(string? id) =>
             id == null ? null : All.FirstOrDefault(s => string.Equals(s.Id, id, StringComparison.Ordinal));
 
+        /// <summary>The style whose profile file is <paramref name="fileName"/>
+        /// ("Style - Neon.json", with or without a directory), or null for any
+        /// other appearance profile.</summary>
+        public static StylePreset? FromProfileFileName(string? fileName)
+        {
+            if (string.IsNullOrWhiteSpace(fileName))
+                return null;
+            var name = System.IO.Path.GetFileName(fileName);
+            return All.FirstOrDefault(s => string.Equals(s.FileName, name, StringComparison.OrdinalIgnoreCase));
+        }
+
         /// <summary>Self-check used by tests.</summary>
         public static IEnumerable<string> Validate()
         {

@@ -1149,6 +1149,9 @@ namespace ClickyKeys
         // Templates section
         //-------------------------
 
+        // Set by ApplyTemplate; read when the first-run gallery closes.
+        private bool _templateAppliedThisSession;
+
         private void OnShowTemplatesLoaded(object sender, RoutedEventArgs e)
         {
             Loaded -= OnShowTemplatesLoaded;
@@ -1157,7 +1160,15 @@ namespace ClickyKeys
             // doesn't offer it again on every launch.
             ConfigStore.Update(c => c.TemplatesOffered = true);
 
-            ShowTemplates(onClosed: () => ShowTutorialWindow());
+            _templateAppliedThisSession = false;
+            ShowTemplates(onClosed: () =>
+            {
+                // Onboarding funnel for telemetry: did the new user take a
+                // template or skip the gallery? Recorded once.
+                string outcome = _templateAppliedThisSession ? "applied" : "skipped";
+                ConfigStore.Update(c => c.OnboardingGallery ??= outcome);
+                ShowTutorialWindow();
+            });
         }
 
         private void Templates_Click(object sender, RoutedEventArgs e)
@@ -1195,6 +1206,9 @@ namespace ClickyKeys
         /// </summary>
         public void ApplyTemplate(PanelTemplate template, StylePreset? style)
         {
+            _templateAppliedThisSession = true;
+            ConfigStore.Update(c => c.LastTemplateId = template.Id);
+
             try
             {
                 if (style != null)

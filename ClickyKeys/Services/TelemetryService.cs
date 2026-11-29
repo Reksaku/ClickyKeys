@@ -199,25 +199,17 @@ namespace ClickyKeys
             try
             {
                 var appearance = new AppearanceService(cfg.AppearanceProfile).Load();
-                var defaults = new AppearanceConfiguration();
 
                 snapshot.GridRows = appearance.GridRows;
                 snapshot.GridColumns = appearance.GridColumns;
                 snapshot.PanelWidth = appearance.PanelWidth;
                 snapshot.PanelHeight = appearance.PanelHeight;
 
-                snapshot.ColorsCustomized =
-                    appearance.BackgroundColor != defaults.BackgroundColor ||
-                    appearance.PanelsColor != defaults.PanelsColor ||
-                    appearance.KeysTextColor != defaults.KeysTextColor ||
-                    appearance.ValuesTextColor != defaults.ValuesTextColor;
-
-                snapshot.FontsCustomized =
-                    appearance.KeysFontAppearance.FontFamily.Source != defaults.KeysFontAppearance.FontFamily.Source ||
-                    appearance.ValuesFontAppearance.FontFamily.Source != defaults.ValuesFontAppearance.FontFamily.Source ||
-                    appearance.KeysFontAppearance.IsBold != defaults.KeysFontAppearance.IsBold ||
-                    appearance.KeysFontAppearance.IsItalic != defaults.KeysFontAppearance.IsItalic ||
-                    appearance.KeysFontAppearance.IsUnderline != defaults.KeysFontAppearance.IsUnderline;
+                var described = DescribeAppearance(cfg.AppearanceProfile, appearance);
+                snapshot.ColorsCustomized = described.ColorsCustomized;
+                snapshot.FontsCustomized = described.FontsCustomized;
+                snapshot.StyleId = described.StyleId;
+                snapshot.StyleCustomized = described.StyleCustomized;
 
                 snapshot.RainbowBackgroundEnabled = appearance.IsBackgroundRainbow;
                 snapshot.RainbowSpeedSeconds = appearance.RainbowSpeedSeconds;
@@ -266,6 +258,13 @@ namespace ClickyKeys
             snapshot.ShortcutsCustomized = cfg.ResetKey != Key.F12 || cfg.ToggleToolbarKey != Key.F11;
             snapshot.TutorialCompleted = cfg.ShowTutorial == false;
 
+            // ---- Onboarding / anniversary features (2.5.0) ----------------
+            // Catalogue ids only (built-in template names), never anything
+            // the user typed; the date is day-granular, for cohorts.
+            snapshot.TemplateId = cfg.LastTemplateId;
+            snapshot.OnboardingGallery = cfg.OnboardingGallery;
+            snapshot.FirstSeenDate = ReadFirstSeenUtc()?.ToString("yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture);
+
             // ---- Aggregate counters (same privacy shape as the already
             // local-only KeyStatsService/UptimeStatsService totals — see
             // their headers). Read directly off disk so this works
@@ -278,6 +277,107 @@ namespace ClickyKeys
             snapshot.TotalUptimeSeconds = ReadUptimeTotalSeconds();
 
             return snapshot;
+        }
+
+        /// <summary>Result of <see cref="DescribeAppearance"/>.</summary>
+        internal readonly record struct AppearanceDescription(
+            bool ColorsCustomized, bool FontsCustomized, string? StyleId, bool? StyleCustomized);
+
+        /// <summary>
+        /// How the active style profile relates to the built-in looks.
+        /// <para>
+        /// <c>colors_customized</c> / <c>fonts_customized</c> keep their
+        /// pre-2.5.0 meaning, "the user changed colours / fonts themselves":
+        /// they compare against the picked built-in style when the active
+        /// profile is one ("Style - Neon.json"), otherwise against the app
+        /// defaults. Without this, merely picking a style in the gallery would
+        /// count as customising and break the before/after comparison.
+        /// </para>
+        /// <para>
+        /// <c>style_id</c> is the picked built-in style (null for any other
+        /// profile); <c>style_customized</c> says whether it was edited after
+        /// picking (colours, fonts or panel opacity).
+        /// </para>
+        /// </summary>
+        internal static AppearanceDescription DescribeAppearance(string? profileFileName, AppearanceConfiguration appearance)
+        {
+            static bool Same(string? a, string? b) => string.Equals(a, b, StringComparison.OrdinalIgnoreCase);
+
+            var keys = appearance.KeysFontAppearance ?? new FontAppearance();
+            var values = appearance.ValuesFontAppearance ?? new FontAppearance();
+            bool decorated = keys.IsItalic || keys.IsUnderline;
+
+            var preset = StylePresets.FromProfileFileName(profileFileName);
+            if (preset != null)
+            {
+                bool colors =
+                    !Same(appearance.BackgroundColor, preset.BackgroundColor) ||
+                    !Same(appearance.PanelsColor, preset.PanelsColor) ||
+                    !Same(appearance.KeysTextColor, preset.KeysTextColor) ||
+                    !Same(appearance.ValuesTextColor, preset.ValuesTextColor) ||
+                    appearance.IsBackgroundRainbow != preset.Rainbow;
+
+                bool fonts =
+                    !Same(keys.FontFamily?.Source, preset.FontFamily) ||
+                    !Same(values.FontFamily?.Source, preset.FontFamily) ||
+                    keys.IsBold != preset.Bold ||
+                    decorated;
+
+                return new AppearanceDescription(colors, fonts, preset.Id,
+                    colors || fonts || appearance.PanelOpacity != preset.PanelOpacity);
+            }
+
+            var defaults = new AppearanceConfiguration();
+            bool customColors =
+                !Same(appearance.BackgroundColor, defaults.BackgroundColor) ||
+                !Same(appearance.PanelsColor, defaults.PanelsColor) ||
+                !Same(appearance.KeysTextColor, defaults.KeysTextColor) ||
+                !Same(appearance.ValuesTextColor, defaults.ValuesTextColor);
+
+            bool customFonts =
+                !Same(keys.FontFamily?.Source, defaults.KeysFontAppearance.FontFamily.Source) ||
+                !Same(values.FontFamily?.Source, defaults.ValuesFontAppearance.FontFamily.Source) ||
+                keys.IsBold != defaults.KeysFontAppearance.IsBold ||
+                decorated;
+
+            return new AppearanceDescription(customColors, customFonts, null, null);
+        }
+
+        /// <summary>
+        /// Earliest "first recorded" date of the local statistics (the same
+        /// start date the year-in-review card uses). Read straight from disk:
+        /// this runs on a background task, so it does not touch the live
+        /// services. Null when neither file has one yet.
+        /// </summary>
+        private static DateTime? ReadFirstSeenUtc()
+        {
+            var dir = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "ClickyKeys");
+            var opts = new JsonSerializerOptions { PropertyNameCaseInsensitive = true };
+            DateTime? earliest = null;
+
+            void Consider(DateTime value)
+            {
+                if (value != default && (earliest == null || value < earliest))
+                    earliest = value;
+            }
+
+            try
+            {
+                var keys = Path.Combine(dir, "keystats.json");
+                if (File.Exists(keys))
+                    Consider(JsonSerializer.Deserialize<KeyStatsSnapshot>(File.ReadAllText(keys), opts)?.FirstRecordedUtc ?? default);
+            }
+            catch (Exception ex) { Debug.WriteLine($"TelemetryService first-seen (keys) failed: {ex.Message}"); }
+
+            try
+            {
+                var uptime = Path.Combine(dir, "uptime.json");
+                if (File.Exists(uptime))
+                    Consider(JsonSerializer.Deserialize<UptimeSnapshot>(File.ReadAllText(uptime), opts)?.FirstRecordedUtc ?? default);
+            }
+            catch (Exception ex) { Debug.WriteLine($"TelemetryService first-seen (uptime) failed: {ex.Message}"); }
+
+            return earliest;
         }
 
         private static bool SafeIsAutostartEnabled()
@@ -464,5 +564,32 @@ namespace ClickyKeys
 
         [JsonPropertyName("total_uptime_seconds")]
         public long TotalUptimeSeconds { get; set; }
+
+        // ---- Added in 2.5.0 (omitted when null) ---------------------------
+
+        /// <summary>Last built-in template applied from the gallery
+        /// (PanelTemplate.Id, e.g. "Shooter"); null = never.</summary>
+        [JsonPropertyName("template_id")]
+        public string? TemplateId { get; set; }
+
+        /// <summary>How the automatic first-run gallery ended: "applied" or
+        /// "skipped"; null = not shown automatically (pre-2.5.0 users).</summary>
+        [JsonPropertyName("onboarding_gallery")]
+        public string? OnboardingGallery { get; set; }
+
+        /// <summary>Built-in style of the active style profile
+        /// (StylePreset.Id, e.g. "Neon"); null = any other profile.</summary>
+        [JsonPropertyName("style_id")]
+        public string? StyleId { get; set; }
+
+        /// <summary>Whether the built-in style was edited after picking it;
+        /// null when <see cref="StyleId"/> is null.</summary>
+        [JsonPropertyName("style_customized")]
+        public bool? StyleCustomized { get; set; }
+
+        /// <summary>Day the local statistics started (yyyy-MM-dd, UTC), the
+        /// user's cohort; null when unknown.</summary>
+        [JsonPropertyName("first_seen_date")]
+        public string? FirstSeenDate { get; set; }
     }
 }

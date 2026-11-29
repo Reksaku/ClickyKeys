@@ -66,6 +66,17 @@ namespace ClickyKeys
         [JsonPropertyName("templates_offered")]
         public bool TemplatesOffered { get; set; } = false;
 
+        // Id of the last built-in template applied from the gallery; null =
+        // never. Reported by Full telemetry (a catalogue id, nothing typed).
+        [JsonPropertyName("last_template_id")]
+        public string? LastTemplateId { get; set; }
+
+        // How the automatic first-run gallery ended: "applied" or "skipped".
+        // Null = it was never shown automatically (e.g. users who started
+        // before 2.5.0). Reported by Full telemetry for the onboarding funnel.
+        [JsonPropertyName("onboarding_gallery")]
+        public string? OnboardingGallery { get; set; }
+
         // Ids of milestone badges the user has already seen in the Stats
         // window. Badges themselves are computed from the local statistics;
         // this list only drives the "new" highlight and toolbar dot.

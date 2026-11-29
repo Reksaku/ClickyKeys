@@ -29,7 +29,7 @@
     <sys:String x:Key="Consent_Body">ClickyKeys가 어떻게 사용되는지 이해하고 다음에 무엇을 만들지 정하기 위해 익명 사용 통계를 수집하고자 합니다. 이는 전적으로 선택 사항이며 앱 동작에 전혀 영향을 주지 않고, 언제든지 선택을 바꿀 수 있습니다.</sys:String>
     <sys:String x:Key="Consent_KeyloggerAssurance">ClickyKeys는 키로거가 아닙니다. 아래에서 어떤 옵션을 선택하든(전체를 선택하더라도) 입력한 내용, 비밀번호, 클립보드 내용, 어떤 키를 누르거나 어디를 클릭했는지는 절대 기록하지 않습니다. 사용자의 안전은 이 프로젝트에서 중요한 부분이며, 소스 코드가 모두 공개되어 있어 저희 말만 믿을 필요 없이 직접(또는 누구나) 확인할 수 있습니다. GitHub에서 보기:</sys:String>
     <sys:String x:Key="Consent_FullTitle">전체 — 사용 및 기능 통계</sys:String>
-    <sys:String x:Key="Consent_FullBody">기본의 모든 항목과 함께 기능의 설정 및 사용 방식: 패널 레이아웃과 격자 크기, 켜져 있는 표시 모드(투명, 무지개 배경), 색상·글꼴·단축키 사용자 지정 여부, 게임패드 설정, 키·마우스·실행 시간의 합계. 패널 라벨, 정확한 색상, 정확한 단축키, 입력한 내용은 절대 포함하지 않습니다.</sys:String>
+    <sys:String x:Key="Consent_FullBody">기본의 모든 항목과 함께 기능의 설정 및 사용 방식: 패널 레이아웃과 격자 크기, 켜져 있는 표시 모드(투명, 무지개 배경), 색상·글꼴·단축키 사용자 지정 여부, 게임패드 설정, 키·마우스·실행 시간의 합계. 선택한 기본 제공 템플릿과 스타일, 앱을 처음 사용한 날짜도 포함됩니다. 패널 라벨, 정확한 색상, 정확한 단축키, 입력한 내용은 절대 포함하지 않습니다.</sys:String>
     <sys:String x:Key="Consent_BasicTitle">기본 — 기본 사용 정보 및 익명 ID</sys:String>
     <sys:String x:Key="Consent_BasicBody">무작위로 생성된 ID(사용자나 PC와 연결되지 않음), 앱 버전, OS 버전, 인터페이스 언어, 그리고 전체 키 입력 수와 총 실행 시간.</sys:String>
     <sys:String x:Key="Consent_NoneTitle">없음 — 아무것도 수집하지 않음</sys:String>

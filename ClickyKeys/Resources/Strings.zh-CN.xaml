@@ -29,7 +29,7 @@
     <sys:String x:Key="Consent_Body">我们希望收集匿名使用统计数据，以了解 ClickyKeys 的使用方式并确定接下来的开发重点。这完全是可选的，绝不会影响应用的运行，你可以随时更改选择。</sys:String>
     <sys:String x:Key="Consent_KeyloggerAssurance">ClickyKeys 不是键盘记录器。无论你在下方选择哪个选项（即使是“完整”），它都不会记录你输入的内容、密码、剪贴板内容，或你具体按下了哪些键、点击了哪里。保护你的安全对本项目非常重要，而且源代码完全公开，你（或任何人）都可以亲自查证，无需只听我们说。在 GitHub 上查看：</sys:String>
     <sys:String x:Key="Consent_FullTitle">完整 — 使用和功能统计</sys:String>
-    <sys:String x:Key="Consent_FullBody">包含“基础”的全部内容，另外还有功能的配置和使用情况：面板布局和网格大小、开启了哪些显示模式（透明、彩虹背景）、是否自定义了颜色/字体/快捷键、手柄设置，以及按键/鼠标/运行时间的汇总计数。绝不包含你的面板标签、具体颜色、具体快捷键或你输入的任何内容。</sys:String>
+    <sys:String x:Key="Consent_FullBody">包含“基础”的全部内容，另外还有功能的配置和使用情况：面板布局和网格大小、开启了哪些显示模式（透明、彩虹背景）、是否自定义了颜色/字体/快捷键、手柄设置，以及按键/鼠标/运行时间的汇总计数。还包括你选择的内置模板和样式，以及你开始使用本应用的日期。绝不包含你的面板标签、具体颜色、具体快捷键或你输入的任何内容。</sys:String>
     <sys:String x:Key="Consent_BasicTitle">基础 — 基本使用和匿名身份</sys:String>
     <sys:String x:Key="Consent_BasicBody">一个随机生成的 ID（与你本人或你的电脑无关）、应用版本、操作系统版本、界面语言，以及按键总数和总运行时间。</sys:String>
     <sys:String x:Key="Consent_NoneTitle">无 — 不收集任何数据</sys:String>
