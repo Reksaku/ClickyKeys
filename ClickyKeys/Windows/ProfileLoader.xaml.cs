@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.ComponentModel;
 using System.Diagnostics;
 using System.IO;
@@ -36,10 +37,12 @@ namespace ClickyKeys
 
     /// <summary>
     /// One picker for both profile kinds (panels layouts and appearance
-    /// styles), replacing the former near-identical SetLoader / PanelLoader.
-    /// Clicking a profile previews it live; "Load" commits it; closing any
-    /// other way reverts to the profile that was active before. The active
-    /// profile is marked and cannot be deleted from here.
+    /// styles). Every saved profile is a card with a miniature preview, drawn
+    /// by the caller (a style on the current layout, a layout in the current
+    /// style). Clicking a card also previews the profile live in the main
+    /// window; "Load" commits it; closing any other way reverts to the profile
+    /// that was active before. The active profile is marked and cannot be
+    /// deleted from here.
     /// </summary>
     public partial class ProfileLoader : Window
     {
@@ -48,19 +51,24 @@ namespace ClickyKeys
         private readonly Action _revert;
         private readonly string _activeFullPath;
 
+        private readonly Dictionary<string, Border> _cards = new(StringComparer.OrdinalIgnoreCase);
+
         private string _previewed = string.Empty;
         private bool _committed;
 
         private Button? _armedDeleteButton;
-        private TextBlock? _armedConfirmLabel;
+        private FrameworkElement? _armedConfirmLabel;
 
         /// <param name="titleKey">Localized resource key for the window title.</param>
         /// <param name="directory">Folder whose *.json files are the profiles.</param>
         /// <param name="activeFullPath">Full path of the currently active profile.</param>
+        /// <param name="buildPreview">Draws the miniature for a profile file
+        /// (see <see cref="ProfilePreview"/>); called once per file.</param>
         /// <param name="preview">Apply a profile live without committing it.</param>
         /// <param name="commit">Make a profile the active one.</param>
         /// <param name="revert">Restore the active profile after a preview.</param>
         public ProfileLoader(string titleKey, string directory, string activeFullPath,
+            Func<string, FrameworkElement> buildPreview,
             Action<string> preview, Action<string> commit, Action revert)
         {
             _preview = preview;
@@ -75,29 +83,21 @@ namespace ClickyKeys
 
             PreviewMouseDown += Window_PreviewMouseDown;
 
-            FilesList.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
-            FilesList.ColumnDefinitions.Add(new ColumnDefinition { Width = GridLength.Auto });
-
             Directory.CreateDirectory(directory);
             var files = Directory.EnumerateFiles(directory, "*.json", SearchOption.TopDirectoryOnly)
                 .OrderBy(f => Path.GetFileNameWithoutExtension(f), StringComparer.CurrentCultureIgnoreCase);
 
-            int row = 0;
             foreach (var file in files)
             {
-                var confirmLabel = CreateConfirmLabel();
-                FilesList.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
-                Grid.SetRow(confirmLabel, row);
-                Grid.SetColumnSpan(confirmLabel, 2);
-                FilesList.Children.Add(confirmLabel);
-                row++;
-
-                FilesList.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
-                bool isActive = IsSamePath(file, _activeFullPath);
-                var fileButton = AddFileButton(row, file, isActive);
-                if (!isActive)
-                    AddDeleteButton(row, file, fileButton, confirmLabel);
-                row++;
+                FrameworkElement thumbnail;
+                try { thumbnail = buildPreview(file); }
+                catch (Exception ex)
+                {
+                    // A preview must never keep the picker from opening.
+                    Debug.WriteLine($"ProfileLoader preview failed for {file}: {ex}");
+                    thumbnail = ProfilePreview.BuildUnavailable();
+                }
+                CardsGrid.Children.Add(BuildCard(file, thumbnail, IsSamePath(file, _activeFullPath)));
             }
 
             WindowPlacement.CenterOverOwnerWhenSettled(this);
@@ -109,59 +109,138 @@ namespace ClickyKeys
             catch { return false; }
         }
 
-        private Button AddFileButton(int row, string fullPath, bool isActive)
+        // ---- Cards ----
+
+        private Border BuildCard(string fullPath, FrameworkElement thumbnail, bool isActive)
         {
-            var content = new StackPanel { Orientation = Orientation.Horizontal };
-            content.Children.Add(new TextBlock
+            string name = Path.GetFileNameWithoutExtension(fullPath);
+
+            var title = new TextBlock
             {
-                Text = Path.GetFileNameWithoutExtension(fullPath),
+                Text = name,
+                FontSize = 14,
+                FontWeight = FontWeights.SemiBold,
                 TextTrimming = TextTrimming.CharacterEllipsis,
-                MaxWidth = isActive ? 170 : 230,
-            });
+                VerticalAlignment = VerticalAlignment.Center,
+                ToolTip = name,
+            };
+
+            var header = new DockPanel { Margin = new Thickness(0, 8, 0, 0), LastChildFill = true };
+            FrameworkElement? confirmLabel = null;
             if (isActive)
             {
-                var badge = new TextBlock { Margin = new Thickness(6, 0, 0, 0), FontStyle = FontStyles.Italic };
+                var badge = new TextBlock
+                {
+                    Margin = new Thickness(6, 0, 0, 0),
+                    FontStyle = FontStyles.Italic,
+                    FontSize = 12,
+                    VerticalAlignment = VerticalAlignment.Center,
+                };
                 badge.SetResourceReference(TextBlock.TextProperty, "ProfileLoader_Active");
-                content.Children.Add(badge);
+                badge.SetResourceReference(TextBlock.ForegroundProperty, "MaterialDesignBodyLight");
+                DockPanel.SetDock(badge, Dock.Right);
+                header.Children.Add(badge);
             }
-
-            var btn = new Button
+            else
             {
-                Content = content,
-                Height = 40,
-                Margin = new Thickness(0, 5, 5, 5),
-                HorizontalAlignment = HorizontalAlignment.Stretch,
-                HorizontalContentAlignment = HorizontalAlignment.Center,
-                Style = (Style)FindResource("MaterialDesignOutlinedButton"),
-                ToolTip = Path.GetFileNameWithoutExtension(fullPath),
-            };
-            btn.Click += (_, _) =>
+                confirmLabel = CreateConfirmLabel();
+                var delete = CreateDeleteButton();
+                DockPanel.SetDock(delete, Dock.Right);
+                header.Children.Add(delete);
+                delete.Click += (_, _) => DeleteClicked(fullPath, delete, confirmLabel);
+            }
+            header.Children.Add(title);
+
+            // The delete confirmation is laid over the bottom of the preview
+            // rather than added as a row: a taller card would make every row
+            // of the UniformGrid taller and push the cards below it down.
+            var preview = new Grid();
+            preview.Children.Add(thumbnail);
+            if (confirmLabel != null)
+                preview.Children.Add(confirmLabel);
+
+            var stack = new StackPanel();
+            stack.Children.Add(preview);
+            stack.Children.Add(header);
+
+            var card = new Border
             {
-                _previewed = fullPath;
-                _preview(fullPath);
+                Child = stack,
+                Padding = new Thickness(10),
+                Margin = new Thickness(6),
+                CornerRadius = new CornerRadius(8),
+                BorderThickness = new Thickness(2),
+                Cursor = Cursors.Hand,
+                Background = Brushes.Transparent,
+            };
+            card.SetResourceReference(Border.BorderBrushProperty, "MaterialDesignDivider");
+
+            card.MouseLeftButtonUp += (_, e) =>
+            {
+                if (IsDeleteControl(e.OriginalSource))
+                    return;
+                PreviewProfile(fullPath);
+            };
+            card.MouseLeftButtonDown += (_, e) =>
+            {
+                if (e.ClickCount == 2 && !IsDeleteControl(e.OriginalSource))
+                {
+                    PreviewProfile(fullPath);
+                    Load();
+                }
             };
 
-            Grid.SetRow(btn, row);
-            Grid.SetColumn(btn, 0);
-            FilesList.Children.Add(btn);
-            return btn;
+            _cards[fullPath] = card;
+            return card;
         }
 
-        private static TextBlock CreateConfirmLabel()
+        private bool IsDeleteControl(object? source)
         {
-            var label = new TextBlock
+            var node = source as DependencyObject;
+            while (node != null)
             {
-                Visibility = Visibility.Collapsed,
-                Foreground = new SolidColorBrush(Color.FromRgb(0xD3, 0x2F, 0x2F)),
+                if (node is Button b && b.Tag is "delete" or "confirm")
+                    return true;
+                node = node is Visual ? VisualTreeHelper.GetParent(node) : LogicalTreeHelper.GetParent(node);
+            }
+            return false;
+        }
+
+        private void PreviewProfile(string fullPath)
+        {
+            _previewed = fullPath;
+            foreach (var (path, card) in _cards)
+            {
+                card.SetResourceReference(Border.BorderBrushProperty,
+                    IsSamePath(path, fullPath) ? "PrimaryHueMidBrush" : "MaterialDesignDivider");
+            }
+            _preview(fullPath);
+        }
+
+        /// <summary>Red banner shown over the bottom of the preview while a
+        /// deletion is armed; takes no layout space of its own.</summary>
+        private static FrameworkElement CreateConfirmLabel()
+        {
+            var text = new TextBlock
+            {
+                Foreground = Brushes.White,
                 FontSize = 12,
                 FontWeight = FontWeights.SemiBold,
-                TextAlignment = TextAlignment.Center,
-                HorizontalAlignment = HorizontalAlignment.Center,
                 TextWrapping = TextWrapping.Wrap,
-                Margin = new Thickness(0, 4, 0, 0),
+                TextAlignment = TextAlignment.Center,
             };
-            label.SetResourceReference(TextBlock.TextProperty, "SetLoader_ConfirmDelete");
-            return label;
+            text.SetResourceReference(TextBlock.TextProperty, "SetLoader_ConfirmDelete");
+
+            return new Border
+            {
+                Visibility = Visibility.Collapsed,
+                Background = new SolidColorBrush(Color.FromArgb(0xE6, 0xD3, 0x2F, 0x2F)),
+                CornerRadius = new CornerRadius(0, 0, 6, 6),
+                Padding = new Thickness(8, 5, 8, 5),
+                VerticalAlignment = VerticalAlignment.Bottom,
+                IsHitTestVisible = false,
+                Child = text,
+            };
         }
 
         /// <summary>Borderless icon button: the X/Y image is the background.</summary>
@@ -171,29 +250,23 @@ namespace ClickyKeys
                 Stretch = Stretch.Uniform
             };
 
-        private void AddDeleteButton(int row, string fullPath, Button fileButton, TextBlock confirmLabel)
+        private static Button CreateDeleteButton() => new()
         {
-            var btn = new Button
-            {
-                Width = 30,
-                Height = 30,
-                Tag = "delete",
-                Margin = new Thickness(5, 5, 0, 5),
-                Background = MakeIconBrush("X_button.png"),
-                BorderBrush = Brushes.Transparent,
-                BorderThickness = new Thickness(0),
-                Foreground = Brushes.Transparent,
-                Cursor = Cursors.Hand,
-            };
-            btn.Click += (_, _) => DeleteClicked(fullPath, btn, fileButton, confirmLabel);
-
-            Grid.SetRow(btn, row);
-            Grid.SetColumn(btn, 1);
-            FilesList.Children.Add(btn);
-        }
+            Width = 24,
+            Height = 24,
+            Tag = "delete",
+            Margin = new Thickness(6, 0, 0, 0),
+            Padding = new Thickness(0),
+            Background = MakeIconBrush("X_button.png"),
+            BorderBrush = Brushes.Transparent,
+            BorderThickness = new Thickness(0),
+            Foreground = Brushes.Transparent,
+            Cursor = Cursors.Hand,
+            VerticalAlignment = VerticalAlignment.Center,
+        };
 
         /// <summary>First click arms (green Y icon + warning), second deletes.</summary>
-        private void DeleteClicked(string fullPath, Button btn, Button fileButton, TextBlock confirmLabel)
+        private void DeleteClicked(string fullPath, Button btn, FrameworkElement confirmLabel)
         {
             if (btn.Tag as string == "delete")
             {
@@ -205,9 +278,8 @@ namespace ClickyKeys
                 return;
             }
 
-            btn.Visibility = Visibility.Collapsed;
-            fileButton.Visibility = Visibility.Collapsed;
-            confirmLabel.Visibility = Visibility.Collapsed;
+            if (_cards.Remove(fullPath, out var card))
+                card.Visibility = Visibility.Collapsed;
             _armedDeleteButton = null;
             _armedConfirmLabel = null;
 
@@ -251,7 +323,9 @@ namespace ClickyKeys
             return false;
         }
 
-        private void Click_Load(object sender, RoutedEventArgs e)
+        // ---- Footer ----
+
+        private void Load()
         {
             // Nothing previewed → keep the current profile.
             if (!string.IsNullOrEmpty(_previewed))
@@ -261,6 +335,8 @@ namespace ClickyKeys
             }
             Close();
         }
+
+        private void Click_Load(object sender, RoutedEventArgs e) => Load();
 
         private void Click_Exit(object sender, RoutedEventArgs e) => Close();
 

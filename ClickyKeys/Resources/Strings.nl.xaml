@@ -331,6 +331,7 @@
     <sys:String x:Key="ProfileLoader_LayoutTitle">Panelenprofiel laden</sys:String>
     <sys:String x:Key="ProfileLoader_Subtitle">Klik op een profiel voor een voorbeeld en daarna op Laden om het te houden.</sys:String>
     <sys:String x:Key="ProfileLoader_Active">(actief)</sys:String>
+    <sys:String x:Key="ProfileLoader_Unreadable">Kan dit profiel niet lezen — het bestand is mogelijk beschadigd.</sys:String>
 
     <!-- Year in review + milestone badges -->
     <sys:String x:Key="Year_WindowTitle">Jouw jaar met ClickyKeys</sys:String>

@@ -331,6 +331,7 @@
     <sys:String x:Key="ProfileLoader_LayoutTitle">Φόρτωση προφίλ πάνελ</sys:String>
     <sys:String x:Key="ProfileLoader_Subtitle">Κάντε κλικ σε ένα προφίλ για προεπισκόπηση και μετά στο Φόρτωση για να το κρατήσετε.</sys:String>
     <sys:String x:Key="ProfileLoader_Active">(ενεργό)</sys:String>
+    <sys:String x:Key="ProfileLoader_Unreadable">Δεν είναι δυνατή η ανάγνωση του προφίλ — το αρχείο μπορεί να είναι κατεστραμμένο.</sys:String>
 
     <!-- Year in review + milestone badges -->
     <sys:String x:Key="Year_WindowTitle">Η χρονιά σου με το ClickyKeys</sys:String>

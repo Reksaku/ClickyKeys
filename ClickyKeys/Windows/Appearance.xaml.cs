@@ -455,10 +455,18 @@ namespace ClickyKeys
         // the profile the footer's Save writes to; closing otherwise reverts.
         private void Click_Load(object? sender, EventArgs e)
         {
+            // Each saved style is drawn on the user's current layout.
+            var layout = _mainOverlay is ITemplateHost host
+                ? host.CurrentLayout
+                : new LayoutPreview(_appearance.GridRows, _appearance.GridColumns, Array.Empty<string>());
+
             ShowProfileLoader(new ProfileLoader(
                 "ProfileLoader_StyleTitle",
                 SettingsDirectory,
                 ActiveStyleProfilePath,
+                buildPreview: path => ProfilePreviewReader.TryReadStyle(path) is { } style
+                    ? ProfilePreview.Build(layout, style)
+                    : ProfilePreview.BuildUnavailable(),
                 preview: LoadAppearanceFile,
                 commit: SelectAppearanceFile,
                 revert: RevertAppearanceFile));
@@ -490,10 +498,19 @@ namespace ClickyKeys
         private void Click_LoadPanelsProfile(object? sender, RoutedEventArgs e)
         {
             var panels = (PanelOverlay)_mainOverlay;
+
+            // Each saved layout is drawn in the current style. Legacy layouts
+            // without their own grid get the current one, as on load.
+            var style = _appearance;
+            int rows = _appearance.GridRows, columns = _appearance.GridColumns;
+
             ShowProfileLoader(new ProfileLoader(
                 "ProfileLoader_LayoutTitle",
                 PanelsService.PanelsDirectory,
                 System.IO.Path.Combine(PanelsService.PanelsDirectory, panels.ActivePanelsProfileName + ".json"),
+                buildPreview: path => ProfilePreviewReader.TryReadLayout(path, rows, columns) is { } layout
+                    ? ProfilePreview.Build(layout, style)
+                    : ProfilePreview.BuildUnavailable(),
                 preview: path => { panels.LoadPanelsFile(path); RefreshGridControls(); },
                 commit: panels.SelectPanelsFile,
                 revert: panels.RevertPanelsFile));

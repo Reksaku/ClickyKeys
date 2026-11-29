@@ -330,6 +330,7 @@
     <sys:String x:Key="ProfileLoader_LayoutTitle">Загрузить профиль панелей</sys:String>
     <sys:String x:Key="ProfileLoader_Subtitle">Щёлкните по профилю для предпросмотра, затем нажмите «Загрузить», чтобы оставить его.</sys:String>
     <sys:String x:Key="ProfileLoader_Active">(активный)</sys:String>
+    <sys:String x:Key="ProfileLoader_Unreadable">Не удаётся прочитать профиль — возможно, файл повреждён.</sys:String>
 
     <!-- Year in review + milestone badges -->
     <sys:String x:Key="Year_WindowTitle">Ваш год с ClickyKeys</sys:String>

@@ -330,6 +330,7 @@
     <sys:String x:Key="ProfileLoader_LayoutTitle">패널 프로필 불러오기</sys:String>
     <sys:String x:Key="ProfileLoader_Subtitle">프로필을 클릭해 미리 보고, 불러오기를 눌러 적용하세요.</sys:String>
     <sys:String x:Key="ProfileLoader_Active">(사용 중)</sys:String>
+    <sys:String x:Key="ProfileLoader_Unreadable">이 프로필을 읽을 수 없습니다. 파일이 손상되었을 수 있습니다.</sys:String>
 
     <!-- Year in review + milestone badges -->
     <sys:String x:Key="Year_WindowTitle">ClickyKeys와 함께한 당신의 1년</sys:String>

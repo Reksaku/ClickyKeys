@@ -331,6 +331,7 @@
     <sys:String x:Key="ProfileLoader_LayoutTitle">Ladda panelprofil</sys:String>
     <sys:String x:Key="ProfileLoader_Subtitle">Klicka på en profil för förhandsvisning och sedan på Ladda för att behålla den.</sys:String>
     <sys:String x:Key="ProfileLoader_Active">(aktiv)</sys:String>
+    <sys:String x:Key="ProfileLoader_Unreadable">Det går inte att läsa profilen – filen kan vara skadad.</sys:String>
 
     <!-- Year in review + milestone badges -->
     <sys:String x:Key="Year_WindowTitle">Ditt år med ClickyKeys</sys:String>

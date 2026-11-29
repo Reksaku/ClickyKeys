@@ -330,6 +330,7 @@
     <sys:String x:Key="ProfileLoader_LayoutTitle">加载面板配置文件</sys:String>
     <sys:String x:Key="ProfileLoader_Subtitle">点击配置文件进行预览，然后点击“加载”保留它。</sys:String>
     <sys:String x:Key="ProfileLoader_Active">（当前）</sys:String>
+    <sys:String x:Key="ProfileLoader_Unreadable">无法读取此配置文件，文件可能已损坏。</sys:String>
 
     <!-- Year in review + milestone badges -->
     <sys:String x:Key="Year_WindowTitle">你的 ClickyKeys 年度回顾</sys:String>

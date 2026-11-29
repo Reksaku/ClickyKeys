@@ -330,6 +330,7 @@
     <sys:String x:Key="ProfileLoader_LayoutTitle">Load panels profile</sys:String>
     <sys:String x:Key="ProfileLoader_Subtitle">Click a profile to preview it, then Load to keep it.</sys:String>
     <sys:String x:Key="ProfileLoader_Active">(active)</sys:String>
+    <sys:String x:Key="ProfileLoader_Unreadable">Can't read this profile — the file may be damaged.</sys:String>
 
     <!-- Year in review + milestone badges -->
     <sys:String x:Key="Year_WindowTitle">Your year with ClickyKeys</sys:String>

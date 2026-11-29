@@ -1225,13 +1225,8 @@ namespace ClickyKeys
         {
             get
             {
-                int rows = _appearanceConfiguration.GridRows;
-                int cols = _appearanceConfiguration.GridColumns;
-                var labels = _panel_settings.Panels
-                    .Take(rows * cols)
-                    .Select(p => p.Input == InputType.None ? "" : p.Description)
-                    .ToList();
-                return new LayoutPreview(rows, cols, labels);
+                return LayoutPreview.From(_panel_settings,
+                    _appearanceConfiguration.GridRows, _appearanceConfiguration.GridColumns);
             }
         }
 

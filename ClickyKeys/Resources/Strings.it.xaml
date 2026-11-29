@@ -331,6 +331,7 @@
     <sys:String x:Key="ProfileLoader_LayoutTitle">Carica profilo dei pannelli</sys:String>
     <sys:String x:Key="ProfileLoader_Subtitle">Clicca un profilo per vederne l'anteprima, poi Carica per mantenerlo.</sys:String>
     <sys:String x:Key="ProfileLoader_Active">(attivo)</sys:String>
+    <sys:String x:Key="ProfileLoader_Unreadable">Impossibile leggere questo profilo: il file potrebbe essere danneggiato.</sys:String>
 
     <!-- Year in review + milestone badges -->
     <sys:String x:Key="Year_WindowTitle">Il tuo anno con ClickyKeys</sys:String>

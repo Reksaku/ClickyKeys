@@ -330,6 +330,7 @@
     <sys:String x:Key="ProfileLoader_LayoutTitle">Panel profili yükle</sys:String>
     <sys:String x:Key="ProfileLoader_Subtitle">Önizlemek için bir profile tıklayın, saklamak için Yükle'ye basın.</sys:String>
     <sys:String x:Key="ProfileLoader_Active">(etkin)</sys:String>
+    <sys:String x:Key="ProfileLoader_Unreadable">Bu profil okunamıyor; dosya bozuk olabilir.</sys:String>
 
     <!-- Year in review + milestone badges -->
     <sys:String x:Key="Year_WindowTitle">ClickyKeys ile yılınız</sys:String>
