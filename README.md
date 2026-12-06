@@ -8,7 +8,7 @@
 [![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Download-blue?logo=microsoft)](https://apps.microsoft.com/store/detail/9PJT83WPC06K?cid=DevShareMCLPCS)
 [![GitHub Release](https://img.shields.io/github/v/release/Reksaku/ClickyKeys)](https://github.com/Reksaku/ClickyKeys/releases/latest)
 [![License: ELv2](https://img.shields.io/badge/License-Elastic%20License%202.0-blue)](https://github.com/Reksaku/ClickyKeys/blob/main/LICENSE)
-![Users](https://img.shields.io/badge/Users-600%2B-brightgreen)
+![Users](https://img.shields.io/badge/Users-1500%2B-brightgreen)
 
 </div>
 
@@ -43,9 +43,9 @@ ClickyKeys counts how many times you press chosen keys or mouse buttons and disp
 **🎨 Fully customizable panel**
 
 - Choose which keys to display.
-- Resize the panels and adjust the grid layout.
-- Change text and background colors.
-- Select your favourite font and size.
+- Resize the panels and adjust the grid layout on the **Layout** tab.
+- Change text and background colors, fonts and sizes on the **Style** tab.
+- Start from one of 8 ready-made styles and tweak it from there.
 
 <br>
 
@@ -80,15 +80,30 @@ ClickyKeys counts how many times you press chosen keys or mouse buttons and disp
 
 ---
 
-## 💾 Save & load style profiles
+## 🚀 Ready in seconds: templates & styles
+
+New to ClickyKeys? On first launch, pick a starting layout and a style, and you're set.
+
+- **7 layout templates**: Shooter, MOBA, Rhythm, Mouse, Gamepad, Classic and the anniversary *ClickyKeys turns 1*.
+- **8 starter styles**: ClickyKeys turns 1, Dark, Cream, Blue, Orange, Neon, Chroma green and Rainbow.
+- Any style fits any layout, and nothing is locked in: change it all later.
+- Open the style gallery any time from **Appearance → Style → Browse styles**.
+
+---
+
+## 💾 Save & load profiles
 
 Swap profiles with a single click. Game-specific sets are always ready in your library.
+
+- Layouts (keys and grid) and styles (colours and fonts) are saved as separate profiles, so you can mix and match them.
+- Every saved profile shows a miniature preview of how it looks.
+- Click a profile to preview it live on your panel, then **Load** to keep it.
 
 <br>
 <div align="center">
   <picture>
-  <img src="./Resources/Images/screenshot-settings.png" width="40%">
-    <img src="./Resources/Images/screenshot-loader.png" width="25%">
+  <img src="./Resources/Images/screenshot-settings.png" width="35%">
+    <img src="./Resources/Images/screenshot-loader.png" width="45%">
   </picture>
 </div>
 
@@ -107,9 +122,12 @@ Bored with a static background? Enable the animated rainbow theme and bring more
 
 ---
 
-## 📊 Local key press statistics
+## 📊 Local statistics, badges & your year
 
 Track your long-term key usage with built-in local statistics. Your key-press statistics stay on your device — no cloud, no account needed.
+
+- **Badges**: earn 10 milestone badges, from *First thousand* inputs to *Legend*. Hover a badge to see what it takes; new ones are highlighted when you open Statistics.
+- **Your year**: a year-in-review card with your totals, top keys and badges, ready to save as an image and share.
 
 <br>
 <div align="center">
@@ -183,12 +201,13 @@ Colors, fonts, grid layout — everything is yours to configure.
 ## 🛠 Usage
 
 1. Download and run ClickyKeys (Microsoft Store or GitHub Releases).
-2. Click the panel and choose the keys you want to track.
-3. Set a custom label for each button (e.g. *Jump*, *Reload*).
-4. Smash your keyboard (or click around) and watch the counters go up!
-5. Reset all counters anytime with **F12** — or reassign that shortcut in Settings.
-6. *(Optional)* Open the **Display** tab to enable transparent mode, always on top or click-through.
-7. *(Optional)* In OBS, add a Window Capture source for the panel and use chroma key or transparent mode.
+2. On first launch, pick a starting layout and style, or skip to start from scratch.
+3. Click the panel and choose the keys you want to track.
+4. Set a custom label for each button (e.g. *Jump*, *Reload*).
+5. Smash your keyboard (or click around) and watch the counters go up!
+6. Reset all counters anytime with **F12** — or reassign that shortcut in Settings.
+7. *(Optional)* Open the **Display** tab to enable transparent mode, always on top or click-through.
+8. *(Optional)* In OBS, add a Window Capture source for the panel and use chroma key or transparent mode.
 
 ---
 
@@ -196,6 +215,7 @@ Colors, fonts, grid layout — everything is yours to configure.
 
 | Version | Highlights |
 |---------|-----------|
+| **v2.5.0** | 1st anniversary — starter templates & styles, profile previews, badges, your year in review and 7 new languages |
 | **v2.4.4** | Overlay upgrade — always on top, click-through, opacity controls and an interactive tutorial |
 | **v2.4.3** | Panel resizing, in-app messages and opt-in anonymous statistics |
 | **v2.4.2** | Gamepad fixes — background capture and LT/RT trigger support |
