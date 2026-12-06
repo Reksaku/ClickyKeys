@@ -173,6 +173,7 @@ namespace ClickyKeys
         private void ShowKeyStatsDisabledState()
         {
             DisabledPanel.Visibility = Visibility.Visible;
+            TotalsPanel.Visibility = Visibility.Collapsed;
             StatsContentPanel.Visibility = Visibility.Collapsed;
             LastUpdatedText.Text = LocalizationManager.T("Stats_KeyStatsDisabled");
         }
@@ -290,7 +291,8 @@ namespace ClickyKeys
         /// <summary>
         /// Milestone badges: unlocked ones in colour, the rest with progress.
         /// Badges unlocked since the last visit get a "new" marker, and are
-        /// then remembered as seen (config seen_milestones).
+        /// then remembered as seen (config seen_milestones). The card is
+        /// collapsed unless one of the badges is new.
         /// </summary>
         private void RenderBadges()
         {
@@ -313,6 +315,9 @@ namespace ClickyKeys
                     status, accent, System.Windows.Media.Brushes.White, text,
                     compact: false, isNew: fresh.Contains(status.Milestone.Id)));
             }
+
+            // Collapsed by default; opened when there is something new to see.
+            BadgesExpander.IsExpanded = fresh.Count > 0;
 
             if (fresh.Count > 0)
                 ConfigStore.Update(c => c.SeenMilestones = c.SeenMilestones.Union(fresh).ToList());

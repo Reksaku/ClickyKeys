@@ -94,30 +94,6 @@
                     </StackPanel>
                 </materialDesign:Card>
 
-                <!-- Year in review + milestone badges (1st anniversary).
-                     Badges are computed from the same local counters; the
-                     card stays visible when key-stats collection is off since
-                     the uptime badges still apply. -->
-                <materialDesign:Card Margin="0,0,0,12" Padding="12">
-                    <StackPanel>
-                        <DockPanel Margin="0,0,0,8">
-                            <Button DockPanel.Dock="Right"
-                                    Content="{DynamicResource Stats_YearButton}"
-                                    Style="{StaticResource MaterialDesignRaisedButton}"
-                                    Click="Click_YearInReview"/>
-                            <StackPanel VerticalAlignment="Center">
-                                <TextBlock x:Name="BadgesHeaderText"
-                                           FontWeight="Bold"
-                                           FontSize="14"/>
-                                <TextBlock Text="{DynamicResource Stats_BadgesHint}"
-                                           FontSize="11" TextWrapping="Wrap"
-                                           Foreground="{DynamicResource MaterialDesignBodyLight}"/>
-                            </StackPanel>
-                        </DockPanel>
-                        <WrapPanel x:Name="BadgesPanel"/>
-                    </StackPanel>
-                </materialDesign:Card>
-
                 <!-- Shown instead of the counters when input-statistics
                      collection is turned off in Settings. Visibility is driven
                      from code-behind based on the persisted CollectKeyStats
@@ -137,11 +113,9 @@
                     </StackPanel>
                 </materialDesign:Card>
 
-                <!-- All the counter cards. Hidden as a group when collection
-                     is disabled so only the notice above remains. -->
-                <StackPanel x:Name="StatsContentPanel">
-
-                <!-- Totals -->
+                <!-- Totals. Hidden with the counters below when collection
+                     is disabled. -->
+                <StackPanel x:Name="TotalsPanel">
                 <materialDesign:Card Margin="0,0,0,12" Padding="12">
                     <StackPanel>
                         <TextBlock Text="{DynamicResource Stats_Totals}"
@@ -228,6 +202,42 @@
                         </Grid>
                     </StackPanel>
                 </materialDesign:Card>
+                </StackPanel>
+
+                <!-- Year in review + milestone badges (1st anniversary).
+                     Badges are computed from the same local counters; the
+                     card stays visible when key-stats collection is off since
+                     the uptime badges still apply. Collapsed like the other
+                     cards; opened from code when a badge is new. -->
+                <materialDesign:Card Margin="0,0,0,12" Padding="12">
+                    <Expander x:Name="BadgesExpander" IsExpanded="False"
+                              Background="Transparent" Padding="0"
+                              HorizontalContentAlignment="Stretch">
+                        <Expander.Header>
+                            <DockPanel>
+                                <Button DockPanel.Dock="Right"
+                                        Margin="8,0,0,0"
+                                        Content="{DynamicResource Stats_YearButton}"
+                                        Style="{StaticResource MaterialDesignRaisedButton}"
+                                        Click="Click_YearInReview"/>
+                                <StackPanel VerticalAlignment="Center">
+                                    <TextBlock x:Name="BadgesHeaderText"
+                                               FontWeight="Bold"
+                                               FontSize="14"/>
+                                    <TextBlock Text="{DynamicResource Stats_BadgesHint}"
+                                               FontSize="11" TextWrapping="Wrap"
+                                               Foreground="{DynamicResource MaterialDesignBodyLight}"/>
+                                </StackPanel>
+                            </DockPanel>
+                        </Expander.Header>
+                        <WrapPanel x:Name="BadgesPanel" Margin="0,8,0,0"/>
+                    </Expander>
+                </materialDesign:Card>
+
+                <!-- The remaining counter cards. Hidden as a group when
+                     collection is disabled so only the notice remains. -->
+                <StackPanel x:Name="StatsContentPanel">
+
 
                 <!-- Per-key counts -->
                 <materialDesign:Card Margin="0,0,0,12" Padding="12">
