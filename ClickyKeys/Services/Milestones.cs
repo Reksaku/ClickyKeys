@@ -47,7 +47,7 @@ namespace ClickyKeys
         /// year on the market gets the "Year one" badge. Adjust if the
         /// anniversary celebration runs longer.
         /// </summary>
-        public static readonly DateTime FirstYearEndUtc = new(2026, 12, 31, 23, 59, 59, DateTimeKind.Utc);
+        public static readonly DateTime FirstYearEndUtc = new(2026, 12, 10, 23, 59, 59, DateTimeKind.Utc);
 
         public static string FormatCount(long value) => value.ToString("N0", CultureInfo.CurrentCulture);
 

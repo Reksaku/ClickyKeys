@@ -5,13 +5,18 @@
     <!-- Plain Windows TFM: gamepad input now uses XInput (xinput1_4.dll) via
          P/Invoke, which works in the background and needs no WinRT projection,
          so the large Windows-SDK projection assembly is no longer pulled in. -->
-    <TargetFramework>net8.0-windows</TargetFramework>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <!-- Restore the runtimes the MSIX package (ClickyKeys.Packaging) publishes
+         for. Without this, newer SDKs leave win-x64 out of project.assets.json
+         and the Store build fails with NETSDK1047. Restore-only: a normal
+         build stays portable. -->
+    <RuntimeIdentifiers>win-x64;win-x86</RuntimeIdentifiers>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <UseWPF>true</UseWPF>
     <ApplicationIcon>Resources\Icon.ico</ApplicationIcon>
-    <FileVersion>2.4.4</FileVersion>
-    <AssemblyVersion>2.4.4</AssemblyVersion>
+    <FileVersion>2.5.0</FileVersion>
+    <AssemblyVersion>2.5.0</AssemblyVersion>
     <Company>Hobby Clickies</Company>
     <ApplicationManifest>app.manifest</ApplicationManifest>
   </PropertyGroup>
@@ -39,13 +44,13 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
     <PackageReference Include="Hardcodet.NotifyIcon.Wpf" Version="2.0.1" />
     <PackageReference Include="MahApps.Metro" Version="2.4.11" />
-    <PackageReference Include="MaterialDesignThemes" Version="5.3.0" />
+    <PackageReference Include="MaterialDesignThemes" Version="5.4.0" />
     <!-- DPAPI (ProtectedData) for the encrypted messages.dat store. Not part
-         of the base net8.0 surface, so it comes in as a package. -->
-    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="8.0.0" />
+         of the base .NET surface, so it comes in as a package. -->
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="11.0.0" />
   </ItemGroup>
 
   <ItemGroup>
